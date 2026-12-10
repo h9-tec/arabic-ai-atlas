@@ -58,4 +58,4 @@
 
 ---
 
-_Generated 2026-12-09. Do not edit by hand._
+_Generated 2026-12-10. Do not edit by hand._

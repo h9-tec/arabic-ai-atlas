@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-11",
-  "count": 3302,
+  "count": 3303,
   "entries": [
     {
       "id": "xtts-v2",
@@ -65542,6 +65542,25 @@
       },
       "year": 2025,
       "notes": "AI-agent operating system connecting enterprise systems and automating tasks from one interface (Arabic/English).",
+      "metrics": null
+    },
+    {
+      "id": "humanpen-skill",
+      "name": "HumanPen Skill",
+      "org": "HumanPen",
+      "country": "INTL",
+      "type": "agent-skill",
+      "license": "Apache-2.0",
+      "modality": "text",
+      "tasks": [
+        "writing"
+      ],
+      "links": {
+        "github": "https://github.com/humanpen/humanpen-skill",
+        "website": "https://humanpen.net"
+      },
+      "year": 2026,
+      "notes": "Apache-2.0 Agent Skill; document rewriting uses HumanPen's commercial, credit-based cloud service in the document's language, including Arabic.",
       "metrics": null
     },
     {

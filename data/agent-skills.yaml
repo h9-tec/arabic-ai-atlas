@@ -449,11 +449,9 @@
   country: INTL
   type: agent-skill
   license: Apache-2.0
-  modality:
-    - text
+  modality: text
   tasks:
     - writing
-    - translation
   links:
     github: https://github.com/humanpen/humanpen-skill
     website: https://humanpen.net

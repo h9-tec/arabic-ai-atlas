@@ -443,3 +443,19 @@
     github: https://github.com/EngDawood/video-caption
   year: 2026
   notes: MCP server and skill that burns Arabic or translated captions into videos.
+- id: humanpen-skill
+  name: HumanPen Skill
+  org: HumanPen
+  country: INTL
+  type: agent-skill
+  license: Apache-2.0
+  modality:
+    - text
+  tasks:
+    - writing
+    - translation
+  links:
+    github: https://github.com/humanpen/humanpen-skill
+    website: https://humanpen.net
+  year: 2026
+  notes: Apache-2.0 Agent Skill; document rewriting uses HumanPen's commercial, credit-based cloud service in the document's language, including Arabic.

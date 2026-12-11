@@ -1,6 +1,6 @@
 # Arabic AI Atlas
 
-> The Arabic AI ecosystem as a map, a list, and a skill your agent can install. 3302 entries, generated 2026-12-11.
+> The Arabic AI ecosystem as a map, a list, and a skill your agent can install. 3303 entries, generated 2026-12-11.
 
 ## Models
 
@@ -163,12 +163,12 @@
 - [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp): Claude extension and MCP server for Hadith research including isnad and takhrij via Dorar.
 - [Fanar MCP Server](https://github.com/danijeun/fanar-mcp-server): MCP server exposing Fanar API tools such as Islamic RAG and image generation.
 - [Hadith MCP (ovehbe)](https://github.com/ovehbe/hadith-mcp): MCP server for searchable, citation-safe hadith text.
+- [HumanPen Skill](https://github.com/humanpen/humanpen-skill): Apache-2.0 Agent Skill; document rewriting uses HumanPen's commercial, credit-based cloud service in the document's language, including Arabic.
 - [Hurmoz](https://github.com/Moshe-ship/hurmoz): Collection of 63 Arabic skills for the Hermes Agent framework.
 - [Islamic Knowledge Skill](https://github.com/shadysalman/islamic-knowledge-skill): RAG-powered Claude skill over the Quran (6,236 ayat) and Sahih Bukhari.
 - [karem-arabic-presentation](https://github.com/karem505/karem-arabic-presentation): Claude Code skill for Arabic/English bilingual RTL HTML presentations
 - [Kazma](https://github.com/Mubder/kazma): Self-hosted agent platform, bilingual English and Arabic by design.
 - [Kivun Terminal WSL](https://github.com/noambrand/kivun-terminal-wsl): Claude Code in WSL with Hebrew, Arabic and Persian rendered correctly.
-- [MasrKit](https://github.com/asasemahmed/MasrKit): Open skills for coding agents to build products that feel Egyptian.
 
 ## Optional
 

@@ -1,4 +1,4 @@
-# Arabic Agent Skills (35)
+# Arabic Agent Skills (36)
 
 [← README](../../README.md) · [interactive map](https://h9-tec.github.io/arabic-ai-atlas/#type=agent-skill)
 
@@ -23,6 +23,7 @@
 | Dorar Hadith MCP | ibnsaleem29 | Claude extension and MCP server for Hadith research including isnad and takhrij via Dorar. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ibnsaleem29/dorar-hadith-mcp) |
 | Fanar MCP Server | danijeun | MCP server exposing Fanar API tools such as Islamic RAG and image generation. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/danijeun/fanar-mcp-server) |
 | Hadith MCP (ovehbe) | ovehbe | MCP server for searchable, citation-safe hadith text. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ovehbe/hadith-mcp) |
+| HumanPen Skill | HumanPen | Apache-2.0 Agent Skill; document rewriting uses HumanPen's commercial, credit-based cloud service in the document's language, including Arabic. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/humanpen/humanpen-skill) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://humanpen.net) |
 | Hurmoz | Moshe-ship | Collection of 63 Arabic skills for the Hermes Agent framework. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/Moshe-ship/hurmoz) |
 | Islamic Knowledge Skill | shadysalman | RAG-powered Claude skill over the Quran (6,236 ayat) and Sahih Bukhari. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/shadysalman/islamic-knowledge-skill) |
 | karem-arabic-presentation | karem505 | Claude Code skill for Arabic/English bilingual RTL HTML presentations | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/karem505/karem-arabic-presentation) |

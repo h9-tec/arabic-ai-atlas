@@ -33,13 +33,13 @@
     "license": "apache-2.0"
   },
   "Abdelkareem/Ara-nemotron-3.5-asr-streaming-0.6b": {
-    "downloads": 196,
+    "downloads": 197,
     "likes": 6,
     "lastModified": "2026-06-05",
     "license": "cc-by-4.0"
   },
   "AbdelrahmanHassan/whisper-large-v3-egyptian-arabic": {
-    "downloads": 401,
+    "downloads": 376,
     "likes": 13,
     "lastModified": "2025-08-04",
     "license": "apache-2.0",
@@ -297,7 +297,7 @@
     "lastModified": "2025-01-10"
   },
   "Byne/whisper-large-v3-arabic": {
-    "downloads": 100,
+    "downloads": 101,
     "likes": 6,
     "lastModified": "2025-04-20",
     "license": "apache-2.0",
@@ -483,8 +483,8 @@
     "license": "cc-by-nc-4.0"
   },
   "CohereLabs/cohere-transcribe-arabic-07-2026": {
-    "downloads": 112828,
-    "likes": 286,
+    "downloads": 112337,
+    "likes": 288,
     "lastModified": "2026-12-07",
     "license": "apache-2.0",
     "base_model": [
@@ -510,7 +510,7 @@
     ]
   },
   "DesertMindAI/ASR-hassaniya-whisper-medium-v1": {
-    "downloads": 138,
+    "downloads": 135,
     "likes": 2,
     "lastModified": "2025-09-18",
     "base_model": [
@@ -568,7 +568,7 @@
     "license": "apache-2.0"
   },
   "FaisaI/tadabur-Whisper-Small": {
-    "downloads": 95,
+    "downloads": 99,
     "likes": 18,
     "lastModified": "2026-04-24",
     "license": "cc-by-nc-4.0",
@@ -586,7 +586,7 @@
     ]
   },
   "FatimahEmadEldin/wav2vec2-xls-r-300m-iqraeval": {
-    "downloads": 337,
+    "downloads": 328,
     "likes": 4,
     "lastModified": "2026-03-01",
     "license": "apache-2.0"
@@ -630,13 +630,13 @@
     "license": "cc-by-4.0"
   },
   "Habib-HF/tarbiyah-ai-v1-1": {
-    "downloads": 28,
+    "downloads": 29,
     "likes": 3,
     "lastModified": "2025-06-25",
     "license": "mit"
   },
   "Habib-HF/tarbiyah-ai-whisper-medium-merged": {
-    "downloads": 28,
+    "downloads": 30,
     "likes": 6,
     "lastModified": "2025-11-26",
     "license": "mit",
@@ -645,7 +645,7 @@
     ]
   },
   "HamzaSidhu786/wav2vec2-base-word-by-word-quran-asr": {
-    "downloads": 831,
+    "downloads": 838,
     "likes": 5,
     "lastModified": "2024-07-23",
     "license": "apache-2.0",
@@ -672,7 +672,7 @@
     ]
   },
   "Hassen80/hassaniya-mms-asr": {
-    "downloads": 21,
+    "downloads": 22,
     "likes": 0,
     "lastModified": "2026-08-02",
     "license": "apache-2.0"
@@ -702,7 +702,7 @@
     ]
   },
   "HebArabNlpProject/WhisperLevantine": {
-    "downloads": 208,
+    "downloads": 206,
     "likes": 8,
     "lastModified": "2025-05-25",
     "license": "apache-2.0",
@@ -836,7 +836,7 @@
     ]
   },
   "IJyad/whisper-large-v3-Tarteel": {
-    "downloads": 341,
+    "downloads": 361,
     "likes": 6,
     "lastModified": "2025-06-04",
     "license": "mit",
@@ -854,7 +854,7 @@
     ]
   },
   "IbrahimAmin/code-switched-egyptian-arabic-whisper-small": {
-    "downloads": 276,
+    "downloads": 279,
     "likes": 5,
     "lastModified": "2025-05-17",
     "license": "apache-2.0",
@@ -863,7 +863,7 @@
     ]
   },
   "IbrahimAmin/egyptian-arabic-wav2vec2-xlsr-53": {
-    "downloads": 1980,
+    "downloads": 1982,
     "likes": 8,
     "lastModified": "2025-05-11",
     "license": "apache-2.0",
@@ -917,7 +917,7 @@
     ]
   },
   "IbrahimSalah/Arabic_speech_Syllables_recognition_Using_Wav2vec2": {
-    "downloads": 691,
+    "downloads": 681,
     "likes": 4,
     "lastModified": "2025-01-09"
   },
@@ -1057,7 +1057,7 @@
     ]
   },
   "MAdel121/whisper-small-egyptian-arabic": {
-    "downloads": 297,
+    "downloads": 306,
     "likes": 8,
     "lastModified": "2025-05-21",
     "license": "mit"
@@ -1126,13 +1126,13 @@
     "license": "cc-by-nc-4.0"
   },
   "MBZUAI/artst_asr_v3": {
-    "downloads": 91,
+    "downloads": 89,
     "likes": 0,
     "lastModified": "2025-09-10",
     "license": "cc-by-nc-4.0"
   },
   "MBZUAI/artst_asr_v3_qasr": {
-    "downloads": 17,
+    "downloads": 15,
     "likes": 4,
     "lastModified": "2025-09-10",
     "license": "cc-by-nc-4.0"
@@ -1167,7 +1167,7 @@
     ]
   },
   "MaddoggProduction/whisper-small-quran-lora-dataset-mix": {
-    "downloads": 32,
+    "downloads": 33,
     "likes": 4,
     "lastModified": "2026-03-23",
     "license": "apache-2.0",
@@ -1246,7 +1246,7 @@
     "license": "llama3"
   },
   "MohamedRashad/Arabic-Whisper-CodeSwitching-Edition": {
-    "downloads": 320,
+    "downloads": 314,
     "likes": 38,
     "lastModified": "2024-07-07",
     "license": "gpl-3.0"
@@ -1276,7 +1276,7 @@
     ]
   },
   "MohammedNasri/whisper-algerian-dialect": {
-    "downloads": 68,
+    "downloads": 67,
     "likes": 5,
     "lastModified": "2025-08-13",
     "license": "apache-2.0"
@@ -1300,7 +1300,7 @@
     "license": "apache-2.0"
   },
   "MostafaMaroof/wav2vec2-arabic-phoneme-asr": {
-    "downloads": 2249,
+    "downloads": 2366,
     "likes": 4,
     "lastModified": "2026-11-22",
     "license": "apache-2.0",
@@ -1327,8 +1327,8 @@
     ]
   },
   "Muno459/fastconformer-quran": {
-    "downloads": 210,
-    "likes": 53,
+    "downloads": 209,
+    "likes": 54,
     "lastModified": "2026-11-13",
     "license": "npl-1.1",
     "base_model": [
@@ -1348,7 +1348,7 @@
     "license": "free-non-commercial"
   },
   "Muno459/zipformer_p-quran": {
-    "downloads": 23,
+    "downloads": 22,
     "likes": 18,
     "lastModified": "2026-11-13",
     "license": "npl-1.1",
@@ -1414,7 +1414,7 @@
     ]
   },
   "NAMAA-Space/Cohere-Speech-Tashkeel-2B": {
-    "downloads": 595,
+    "downloads": 544,
     "likes": 34,
     "lastModified": "2026-07-13",
     "license": "apache-2.0",
@@ -1423,7 +1423,7 @@
     ]
   },
   "NAMAA-Space/EgypTalk-ASR-v2": {
-    "downloads": 367,
+    "downloads": 361,
     "likes": 21,
     "lastModified": "2025-08-09",
     "license": "cc-by-4.0",
@@ -1464,7 +1464,7 @@
     "license": "apache-2.0"
   },
   "NAMAA-Space/NAMAA-Saudi-ASR-V1": {
-    "downloads": 440,
+    "downloads": 438,
     "likes": 4,
     "lastModified": "2026-09-16",
     "license": "apache-2.0",
@@ -1563,7 +1563,7 @@
     "license": "mit"
   },
   "NAMAA-Space/cohere-transcribe-arabic-07-2026-int4": {
-    "downloads": 312,
+    "downloads": 330,
     "likes": 5,
     "lastModified": "2026-07-10",
     "license": "apache-2.0",
@@ -1670,12 +1670,12 @@
     ]
   },
   "Nuwaisir/Quran_speech_recognizer": {
-    "downloads": 178,
+    "downloads": 169,
     "likes": 16,
     "lastModified": "2022-08-20"
   },
   "OdyAsh/faster-whisper-base-ar-quran": {
-    "downloads": 928,
+    "downloads": 927,
     "likes": 7,
     "lastModified": "2025-06-24",
     "license": "apache-2.0",
@@ -2090,14 +2090,14 @@
     ]
   },
   "Quran-Lab/mfa-quran-hafs": {
-    "downloads": 260,
+    "downloads": 262,
     "likes": 7,
     "lastModified": "2026-08-06",
     "license": "apache-2.0"
   },
   "Quran-Lab/zipformer_p-arabic-v3": {
-    "downloads": 187,
-    "likes": 146,
+    "downloads": 188,
+    "likes": 147,
     "lastModified": "2026-11-24",
     "license": "quran-lab-npl-1.3"
   },
@@ -2120,7 +2120,7 @@
     ]
   },
   "RamaBashar22/nemotron-3.5-asr-streaming-0.6b-jordanian": {
-    "downloads": 147,
+    "downloads": 145,
     "likes": 4,
     "lastModified": "2026-08-30",
     "license": "openmdw-1.1",
@@ -2144,7 +2144,7 @@
     ]
   },
   "Rhaodgh/whisper-large-libyan": {
-    "downloads": 16,
+    "downloads": 15,
     "likes": 0,
     "lastModified": "2026-07-16",
     "license": "apache-2.0",
@@ -2162,7 +2162,7 @@
     ]
   },
   "Rlamas/Cohere-Jordanian-Dialect": {
-    "downloads": 69,
+    "downloads": 67,
     "likes": 3,
     "lastModified": "2026-08-31",
     "license": "apache-2.0",
@@ -2205,7 +2205,7 @@
     "lastModified": "2023-09-25"
   },
   "Salama1429/KalemaTech-Arabic-STT-ASR-based-on-Whisper-Small": {
-    "downloads": 29,
+    "downloads": 38,
     "likes": 6,
     "lastModified": "2022-12-28",
     "license": "apache-2.0"
@@ -2225,7 +2225,7 @@
     "license": "cc-by-nc-4.0"
   },
   "Seyfelislem/whisper-medium-arabic": {
-    "downloads": 21,
+    "downloads": 22,
     "likes": 7,
     "lastModified": "2025-06-22",
     "license": "apache-2.0",
@@ -2234,7 +2234,7 @@
     ]
   },
   "Seyfelislem/whisper-medium-arabic-suite-II": {
-    "downloads": 24,
+    "downloads": 23,
     "likes": 3,
     "lastModified": "2023-04-30",
     "license": "apache-2.0"
@@ -2290,7 +2290,7 @@
     ]
   },
   "TBOGamer22/wav2vec2-quran-phonetics": {
-    "downloads": 4144,
+    "downloads": 4009,
     "likes": 11,
     "lastModified": "2026-01-21",
     "license": "apache-2.0",
@@ -2299,7 +2299,7 @@
     ]
   },
   "Tass02/whisper-small-libyan": {
-    "downloads": 54,
+    "downloads": 55,
     "likes": 2,
     "lastModified": "2026-09-21",
     "license": "apache-2.0",
@@ -2314,7 +2314,7 @@
     "license": "cc-by-4.0"
   },
   "TuniSpeech-AI/whisper-tunisian-dialect": {
-    "downloads": 487,
+    "downloads": 486,
     "likes": 5,
     "lastModified": "2026-02-13",
     "license": "cc-by-nc-4.0"
@@ -2438,7 +2438,7 @@
     ]
   },
   "VohoAI/voho-saudi-stt-small": {
-    "downloads": 237,
+    "downloads": 274,
     "likes": 3,
     "lastModified": "2026-09-14",
     "license": "cc-by-nc-sa-4.0",
@@ -2494,7 +2494,7 @@
     "lastModified": "2023-03-23"
   },
   "YazanSalameh/Whisper-base-Arabic": {
-    "downloads": 92,
+    "downloads": 93,
     "likes": 4,
     "lastModified": "2024-02-25",
     "license": "apache-2.0",
@@ -2539,7 +2539,7 @@
     "lastModified": "2021-05-20"
   },
   "ahmedheakl/arazn-whisper-small": {
-    "downloads": 56,
+    "downloads": 57,
     "likes": 3,
     "lastModified": "2024-07-01",
     "license": "apache-2.0",
@@ -2566,7 +2566,7 @@
     ]
   },
   "aioxlabs/dvoice-darija": {
-    "downloads": 12,
+    "downloads": 13,
     "likes": 9,
     "lastModified": "2022-05-28",
     "license": "apache-2.0"
@@ -2663,7 +2663,7 @@
     "license": "apache-2.0"
   },
   "algerian-nlp/Hadra-ASR-whisper-medium": {
-    "downloads": 927,
+    "downloads": 862,
     "likes": 3,
     "lastModified": "2026-11-18",
     "license": "mit"
@@ -2717,7 +2717,7 @@
     ]
   },
   "anaszil/whisper-large-v3-turbo-darija": {
-    "downloads": 6681,
+    "downloads": 6436,
     "likes": 9,
     "lastModified": "2025-11-09",
     "license": "mit",
@@ -2726,13 +2726,13 @@
     ]
   },
   "arbml/wav2vec2-large-xlsr-53-arabic-egyptian": {
-    "downloads": 224,
+    "downloads": 231,
     "likes": 16,
     "lastModified": "2021-07-05",
     "license": "apache-2.0"
   },
   "arbml/whisper-small-cv-ar": {
-    "downloads": 35,
+    "downloads": 33,
     "likes": 5,
     "lastModified": "2024-08-31",
     "license": "apache-2.0"
@@ -2747,7 +2747,7 @@
     ]
   },
   "areaz/whisper-small-for-quran": {
-    "downloads": 22,
+    "downloads": 24,
     "likes": 6,
     "lastModified": "2025-01-12",
     "license": "apache-2.0",
@@ -2858,7 +2858,7 @@
     ]
   },
   "atlasia/moulsot.v0.3": {
-    "downloads": 6406,
+    "downloads": 6512,
     "likes": 33,
     "lastModified": "2026-05-02",
     "license": "apache-2.0",
@@ -2931,13 +2931,13 @@
     "lastModified": "2023-03-20"
   },
   "audarai/Audar-ASR-V1-Flash": {
-    "downloads": 1673,
+    "downloads": 1688,
     "likes": 7,
     "lastModified": "2026-08-20",
     "license": "audarai-open-license-v1.0"
   },
   "audarai/Audar-ASR-V1-Turbo": {
-    "downloads": 4443,
+    "downloads": 4388,
     "likes": 21,
     "lastModified": "2026-08-20",
     "license": "audarai-community-license-v1.0"
@@ -2966,7 +2966,7 @@
     "lastModified": "2024-03-11"
   },
   "awaxsama/whisper-small-tunisian-arabic": {
-    "downloads": 55,
+    "downloads": 56,
     "likes": 0,
     "lastModified": "2026-08-06",
     "license": "apache-2.0",
@@ -2993,7 +2993,7 @@
     ]
   },
   "azeem23/whisper-small-codeswitching-ArabicEnglish": {
-    "downloads": 40,
+    "downloads": 38,
     "likes": 3,
     "lastModified": "2025-05-01",
     "license": "mit",
@@ -3002,7 +3002,7 @@
     ]
   },
   "badrex/mms-300m-arabic-dialect-identifier": {
-    "downloads": 2448,
+    "downloads": 2595,
     "likes": 10,
     "lastModified": "2025-10-29",
     "license": "cc-by-4.0",
@@ -3056,7 +3056,7 @@
     "lastModified": "2023-09-18"
   },
   "boumehdi/wav2vec2-large-xlsr-moroccan-darija": {
-    "downloads": 1319,
+    "downloads": 1352,
     "likes": 35,
     "lastModified": "2024-04-12",
     "license": "apache-2.0",
@@ -3100,84 +3100,84 @@
     "lastModified": "2023-11-15"
   },
   "datasets/2A2I-R/dibt_10k_prompts_ranked_arabic": {
-    "downloads": 17,
+    "downloads": 25,
     "likes": 3,
     "lastModified": "2024-03-07"
   },
   "datasets/2A2I/Arabic-OpenHermes-2.5": {
-    "downloads": 6154,
+    "downloads": 6106,
     "likes": 22,
     "lastModified": "2024-03-15",
     "license": "apache-2.0"
   },
   "datasets/2A2I/Arabic_Aya": {
-    "downloads": 1456,
+    "downloads": 1504,
     "likes": 16,
     "lastModified": "2024-03-15",
     "license": "apache-2.0"
   },
   "datasets/2A2I/Aya-AceGPT.13B.Chat-DPO": {
-    "downloads": 61,
+    "downloads": 64,
     "likes": 2,
     "lastModified": "2024-05-16",
     "license": "apache-2.0"
   },
   "datasets/2A2I/Aya-Aya.23.8B-DPO": {
-    "downloads": 49,
+    "downloads": 54,
     "likes": 2,
     "lastModified": "2024-05-29",
     "license": "apache-2.0"
   },
   "datasets/2A2I/Aya-Command.R-DPO": {
-    "downloads": 94,
+    "downloads": 100,
     "likes": 8,
     "lastModified": "2024-05-16",
     "license": "apache-2.0"
   },
   "datasets/2A2I/Aya-SambaLingo.Arabic.Chat-DPO": {
-    "downloads": 93,
+    "downloads": 85,
     "likes": 3,
     "lastModified": "2024-05-25",
     "license": "apache-2.0"
   },
   "datasets/2A2I/H4_no_robots": {
-    "downloads": 77,
+    "downloads": 84,
     "likes": 6,
     "lastModified": "2024-02-28",
     "license": "cc-by-nc-4.0"
   },
   "datasets/2A2I/argilla-dpo-mix-7k-arabic": {
-    "downloads": 68,
+    "downloads": 69,
     "likes": 10,
     "lastModified": "2024-03-18",
     "license": "mit"
   },
   "datasets/4factors/arabic-msa-sample": {
-    "downloads": 37,
+    "downloads": 30,
     "likes": 0,
     "lastModified": "2026-07-15",
     "license": "cc-by-nc-4.0"
   },
   "datasets/4factors/arabic-palestinian-levantine-sample": {
-    "downloads": 36,
+    "downloads": 35,
     "likes": 1,
     "lastModified": "2026-07-15",
     "license": "cc-by-nc-4.0"
   },
   "datasets/AISA-Framework/AISA-AR-FunctionCall": {
-    "downloads": 100,
+    "downloads": 124,
     "likes": 3,
     "lastModified": "2026-03-15",
     "license": "apache-2.0"
   },
   "datasets/AMR-KELEG/PTCC": {
-    "downloads": 40,
+    "downloads": 58,
     "likes": 0,
     "lastModified": "2024-01-02",
     "license": "mit"
   },
   "datasets/Abdelkareem/arabic-bbc-news": {
-    "downloads": 71,
+    "downloads": 69,
     "likes": 3,
     "lastModified": "2023-06-21"
   },
@@ -3187,7 +3187,7 @@
     "lastModified": "2022-05-17"
   },
   "datasets/Abdelrahman-Rezk/Arabic_Poem_Comprehensive_Dataset_APCD": {
-    "downloads": 90,
+    "downloads": 94,
     "likes": 3,
     "lastModified": "2022-05-27"
   },
@@ -3197,12 +3197,12 @@
     "lastModified": "2024-07-15"
   },
   "datasets/AbderrahmanSkiredj1/DarijaBanking": {
-    "downloads": 39,
+    "downloads": 41,
     "likes": 3,
     "lastModified": "2024-09-07"
   },
   "datasets/AbderrahmanSkiredj1/arabml_darija_english_parallel_dataset": {
-    "downloads": 80,
+    "downloads": 83,
     "likes": 3,
     "lastModified": "2024-07-15"
   },
@@ -3223,23 +3223,23 @@
     "license": "mit"
   },
   "datasets/Abdou/dz-sentiment-yt-comments": {
-    "downloads": 127,
+    "downloads": 131,
     "likes": 4,
     "lastModified": "2023-11-06",
     "license": "mit"
   },
   "datasets/AdaMLLab/AraMix": {
-    "downloads": 1359,
+    "downloads": 1372,
     "likes": 8,
     "lastModified": "2026-01-30"
   },
   "datasets/AdaMLLab/AraMix-HQ": {
-    "downloads": 549,
+    "downloads": 553,
     "likes": 2,
     "lastModified": "2026-01-30"
   },
   "datasets/AdaMLLab/smolkalam-arabic-conversational-sft": {
-    "downloads": 905,
+    "downloads": 893,
     "likes": 4,
     "lastModified": "2026-08-17",
     "license": "apache-2.0"
@@ -3251,24 +3251,24 @@
     "license": "mit"
   },
   "datasets/Ahmed-Selem/Shifaa_Arabic_Medical_Consultations": {
-    "downloads": 961,
+    "downloads": 992,
     "likes": 13,
     "lastModified": "2025-02-28",
     "license": "apache-2.0"
   },
   "datasets/Ahmed-Selem/Shifaa_Arabic_Mental_Health_Consultations": {
-    "downloads": 316,
+    "downloads": 311,
     "likes": 14,
     "lastModified": "2025-03-08",
     "license": "apache-2.0"
   },
   "datasets/AhmedEladl/emirates-dialect-speech-male": {
-    "downloads": 135,
+    "downloads": 155,
     "likes": 1,
     "lastModified": "2026-08-19"
   },
   "datasets/AhmedEladl/saudi-dialect-speech-female": {
-    "downloads": 195,
+    "downloads": 205,
     "likes": 2,
     "lastModified": "2026-08-18"
   },
@@ -3278,7 +3278,7 @@
     "lastModified": "2025-08-23"
   },
   "datasets/AhmedSSabir/Gulf-Arabic-Tweets-2018-2020": {
-    "downloads": 202,
+    "downloads": 198,
     "likes": 1,
     "lastModified": "2025-01-10",
     "license": "cc-by-4.0"
@@ -3295,25 +3295,25 @@
     "lastModified": "2026-02-14"
   },
   "datasets/AldawsariNLP/AraEventCoref": {
-    "downloads": 116,
+    "downloads": 114,
     "likes": 0,
     "lastModified": "2025-03-10",
     "license": "apache-2.0"
   },
   "datasets/Alqayed2024/EmiratiTTS-smoke-samples": {
-    "downloads": 88,
+    "downloads": 91,
     "likes": 1,
     "lastModified": "2026-04-12",
     "license": "mit"
   },
   "datasets/Amr-khaled/Egyptian-Arabic_English_V1": {
-    "downloads": 72,
+    "downloads": 83,
     "likes": 3,
     "lastModified": "2024-12-09",
     "license": "apache-2.0"
   },
   "datasets/AnasAber/DoDA_sentences_darija_english": {
-    "downloads": 56,
+    "downloads": 54,
     "likes": 4,
     "lastModified": "2024-09-06"
   },
@@ -3324,27 +3324,27 @@
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/Arabic-Clip/Arabic_Flicker_8k": {
-    "downloads": 505,
+    "downloads": 440,
     "likes": 0,
     "lastModified": "2024-07-09"
   },
   "datasets/Arabic-Clip/xtd_11": {
-    "downloads": 1375,
+    "downloads": 1546,
     "likes": 3,
     "lastModified": "2024-08-11"
   },
   "datasets/ArabicSpeech/ADI17": {
-    "downloads": 2996,
+    "downloads": 3176,
     "likes": 4,
     "lastModified": "2025-08-11"
   },
   "datasets/ArabicSpeech/ADI20": {
-    "downloads": 1978,
+    "downloads": 2093,
     "likes": 1,
     "lastModified": "2026-07-04"
   },
   "datasets/ArabicSpeech/ArA-DF-2026": {
-    "downloads": 1181,
+    "downloads": 1165,
     "likes": 3,
     "lastModified": "2026-12-07"
   },
@@ -3354,91 +3354,91 @@
     "lastModified": "2025-08-11"
   },
   "datasets/ArabicSpeech/MGB-5": {
-    "downloads": 374,
-    "likes": 1,
+    "downloads": 426,
+    "likes": 2,
     "lastModified": "2025-08-11"
   },
   "datasets/ArabovMK/shahnameh-tajik-corpus": {
-    "downloads": 23,
+    "downloads": 26,
     "likes": 3,
     "lastModified": "2025-04-26",
     "license": "cc-by-sa-4.0"
   },
   "datasets/Archatext/AraMS-Restore": {
-    "downloads": 336,
+    "downloads": 404,
     "likes": 0,
     "lastModified": "2026-08-04"
   },
   "datasets/ArimaKn/ArabicSemanticSimilairtyDataset": {
-    "downloads": 18,
+    "downloads": 31,
     "likes": 1,
     "lastModified": "2023-09-04",
     "license": "openrail"
   },
   "datasets/AuthenticIlm/Shamela4_Full_DB": {
-    "downloads": 114604,
-    "likes": 79,
+    "downloads": 117269,
+    "likes": 81,
     "lastModified": "2026-05-19",
     "license": "mit"
   },
   "datasets/Aziz-snoubra/Abjad-Kids": {
-    "downloads": 2870,
+    "downloads": 3436,
     "likes": 2,
     "lastModified": "2026-03-14",
     "license": "mit"
   },
   "datasets/AzizBelaweid/Tunisian_Language_Dataset": {
-    "downloads": 142,
+    "downloads": 144,
     "likes": 7,
     "lastModified": "2024-10-15",
     "license": "cc-by-4.0"
   },
   "datasets/Buraaq/quran-audio-text-dataset": {
-    "downloads": 90,
+    "downloads": 93,
     "likes": 17,
     "lastModified": "2026-05-24"
   },
   "datasets/Buraaq/quran-md-ayahs": {
-    "downloads": 792,
+    "downloads": 757,
     "likes": 21,
     "lastModified": "2026-01-27"
   },
   "datasets/Buraaq/quran-md-words": {
-    "downloads": 303,
+    "downloads": 315,
     "likes": 13,
     "lastModified": "2026-01-27"
   },
   "datasets/CALM/arwiki": {
-    "downloads": 4104,
+    "downloads": 5065,
     "likes": 5,
     "lastModified": "2022-08-01"
   },
   "datasets/CAMeL-Lab/BAREC-10M": {
-    "downloads": 91,
+    "downloads": 93,
     "likes": 1,
     "lastModified": "2026-06-08",
     "license": "cc-by-sa-4.0"
   },
   "datasets/CAMeL-Lab/BAREC-Corpus-v1.0": {
-    "downloads": 256,
+    "downloads": 246,
     "likes": 2,
     "lastModified": "2025-09-02",
     "license": "cc-by-sa-4.0"
   },
   "datasets/CAMeL-Lab/BAREC-Shared-Task-2025-doc": {
-    "downloads": 129,
+    "downloads": 144,
     "likes": 2,
     "lastModified": "2025-06-11",
     "license": "cc-by-sa-4.0"
   },
   "datasets/CAMeL-Lab/BAREC-Shared-Task-2025-sent": {
-    "downloads": 293,
+    "downloads": 300,
     "likes": 2,
     "lastModified": "2025-06-11",
     "license": "cc-by-sa-4.0"
   },
   "datasets/CAMeL-Lab/FIGNEWS-2024": {
-    "downloads": 220,
+    "downloads": 211,
     "likes": 1,
     "lastModified": "2024-07-27",
     "license": "cc-by-sa-4.0"
@@ -3450,42 +3450,42 @@
     "license": "mit"
   },
   "datasets/ChristopheKhalil/ARAFA": {
-    "downloads": 36,
+    "downloads": 40,
     "likes": 0,
     "lastModified": "2026-09-23",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/ClusterlabAi/101_billion_arabic_words_dataset": {
-    "downloads": 3913,
+    "downloads": 4056,
     "likes": 73,
     "lastModified": "2024-06-16",
     "license": "apache-2.0"
   },
   "datasets/ClusterlabAi/InstAr-500k": {
-    "downloads": 227,
+    "downloads": 226,
     "likes": 15,
     "lastModified": "2024-07-30",
     "license": "apache-2.0"
   },
   "datasets/CogniSAL/ARATECT": {
-    "downloads": 126,
+    "downloads": 133,
     "likes": 0,
     "lastModified": "2025-10-30"
   },
   "datasets/CohereForAI/Global-MMLU": {
-    "downloads": 253481,
+    "downloads": 255305,
     "likes": 163,
     "lastModified": "2025-08-14",
     "license": "apache-2.0"
   },
   "datasets/CohereForAI/aya_dataset": {
-    "downloads": 28404,
-    "likes": 385,
+    "downloads": 32185,
+    "likes": 379,
     "lastModified": "2025-04-15",
     "license": "apache-2.0"
   },
   "datasets/CohereLabs/Global-MMLU-Lite": {
-    "downloads": 32263,
+    "downloads": 67003,
     "likes": 46,
     "lastModified": "2026-06-08",
     "license": "apache-2.0"
@@ -3502,24 +3502,24 @@
     "license": "mit"
   },
   "datasets/DarjaCore/asjp-cerist": {
-    "downloads": 2297,
+    "downloads": 2188,
     "likes": 1,
     "lastModified": "2026-10-08"
   },
   "datasets/Davlan/sib200_14classes": {
-    "downloads": 449,
+    "downloads": 451,
     "likes": 0,
     "lastModified": "2025-05-27",
     "license": "cc-by-sa-4.0"
   },
   "datasets/DeepFake-Audio-Rangers/Arabic_Audio_Deepfake": {
-    "downloads": 131,
+    "downloads": 168,
     "likes": 4,
     "lastModified": "2024-10-01",
     "license": "odc-by"
   },
   "datasets/Dr-AliGomaa/ar-quran-hadith14books-MSA": {
-    "downloads": 865,
+    "downloads": 847,
     "likes": 6,
     "lastModified": "2026-08-14",
     "license": "apache-2.0"
@@ -3531,51 +3531,51 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/Emin009/AI-for-RIM": {
-    "downloads": 67,
+    "downloads": 72,
     "likes": 4,
     "lastModified": "2026-01-12",
     "license": "mit"
   },
   "datasets/FahdSeddik/AGS-Corpus": {
-    "downloads": 107,
+    "downloads": 124,
     "likes": 7,
     "lastModified": "2023-09-29",
     "license": "cc-by-nc-4.0"
   },
   "datasets/Falah/classification_arabic_dialects": {
-    "downloads": 38,
+    "downloads": 40,
     "likes": 3,
     "lastModified": "2023-07-03"
   },
   "datasets/Fatima-Gh/GLARE": {
-    "downloads": 69,
+    "downloads": 72,
     "likes": 0,
     "lastModified": "2025-03-14"
   },
   "datasets/FatimahEmadEldin/Gutenberg-Arabic-OCR-HTML-Pages": {
-    "downloads": 1221,
+    "downloads": 1094,
     "likes": 4,
     "lastModified": "2025-09-21",
     "license": "apache-2.0"
   },
   "datasets/FatimahEmadEldin/IslamicEval2026-Subtask2-Submission": {
-    "downloads": 54,
+    "downloads": 59,
     "likes": 0,
     "lastModified": "2026-08-15",
     "license": "mit"
   },
   "datasets/FatimahEmadEldin/Yemeni-Speech-Emotion-Dataset": {
-    "downloads": 122,
+    "downloads": 113,
     "likes": 1,
     "lastModified": "2026-05-01"
   },
   "datasets/FatimahEmadEldin/alsanaa-emirati-arabic-asr": {
-    "downloads": 76,
+    "downloads": 84,
     "likes": 0,
     "lastModified": "2026-06-13"
   },
   "datasets/FatimahEmadEldin/cafe-algerian-codeswitch-speech": {
-    "downloads": 670,
+    "downloads": 632,
     "likes": 1,
     "lastModified": "2026-06-13"
   },
@@ -3585,7 +3585,7 @@
     "lastModified": "2026-02-09"
   },
   "datasets/FatimahEmadEldin/karsl-502-arabic-sign-language-v2": {
-    "downloads": 8986,
+    "downloads": 8991,
     "likes": 1,
     "lastModified": "2026-01-20"
   },
@@ -3596,31 +3596,31 @@
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/FreedomIntelligence/ACVA-Arabic-Cultural-Value-Alignment": {
-    "downloads": 116,
+    "downloads": 123,
     "likes": 8,
     "lastModified": "2023-09-21",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/ALLaVA-4V-Arabic": {
-    "downloads": 64,
+    "downloads": 71,
     "likes": 3,
     "lastModified": "2024-04-29",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/AceGPT-v2-AlignmentData": {
-    "downloads": 124,
+    "downloads": 127,
     "likes": 0,
     "lastModified": "2025-12-29",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/Alpaca-Arabic-GPT4": {
-    "downloads": 124,
+    "downloads": 119,
     "likes": 2,
     "lastModified": "2023-09-06",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/Arabic-Vicuna-80": {
-    "downloads": 26,
+    "downloads": 28,
     "likes": 3,
     "lastModified": "2023-09-21"
   },
@@ -3630,48 +3630,48 @@
     "lastModified": "2023-09-21"
   },
   "datasets/FreedomIntelligence/Code-Alpaca-Arabic-GPT4": {
-    "downloads": 98,
+    "downloads": 110,
     "likes": 3,
     "lastModified": "2023-09-06",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/Evol-Instruct-Arabic-GPT4": {
-    "downloads": 131,
+    "downloads": 130,
     "likes": 4,
     "lastModified": "2023-12-06",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/MMLU_Arabic": {
-    "downloads": 2662,
+    "downloads": 2669,
     "likes": 1,
     "lastModified": "2023-08-06",
     "license": "mit"
   },
   "datasets/FreedomIntelligence/Quora-Arabic-GPT4": {
-    "downloads": 46,
+    "downloads": 49,
     "likes": 3,
     "lastModified": "2023-09-06",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/alpaca-gpt4-arabic": {
-    "downloads": 3186,
+    "downloads": 3155,
     "likes": 12,
     "lastModified": "2023-08-06",
     "license": "apache-2.0"
   },
   "datasets/FreedomIntelligence/evol-instruct-arabic": {
-    "downloads": 190,
+    "downloads": 195,
     "likes": 3,
     "lastModified": "2023-08-06"
   },
   "datasets/FreedomIntelligence/sharegpt-arabic": {
-    "downloads": 97,
+    "downloads": 110,
     "likes": 5,
     "lastModified": "2023-08-13",
     "license": "apache-2.0"
   },
   "datasets/Gheras/Financial_Reasoning_QA_Arabic_Dataset": {
-    "downloads": 47,
+    "downloads": 48,
     "likes": 3,
     "lastModified": "2025-08-27"
   },
@@ -3681,52 +3681,52 @@
     "lastModified": "2025-09-09"
   },
   "datasets/Goud/Goud-sum": {
-    "downloads": 226,
+    "downloads": 192,
     "likes": 7,
     "lastModified": "2022-07-04"
   },
   "datasets/HV09/synthetic-bilingual-invoices-200": {
-    "downloads": 481,
+    "downloads": 395,
     "likes": 0,
     "lastModified": "2026-08-01",
     "license": "cc-by-4.0"
   },
   "datasets/HabibaAbderrahim/Tunisian-Proverbs-with-Image-Associations-A-Cultural-and-Linguistic-Dataset": {
-    "downloads": 621,
+    "downloads": 650,
     "likes": 0,
     "lastModified": "2025-09-02",
     "license": "cc-by-4.0"
   },
   "datasets/HadjerHaninebgt7878/ELNER-DZ": {
-    "downloads": 119,
+    "downloads": 120,
     "likes": 4,
     "lastModified": "2025-07-12",
     "license": "cc-by-4.0"
   },
   "datasets/Haitam03/warsh-segments-v3": {
-    "downloads": 7446,
+    "downloads": 13769,
     "likes": 0,
     "lastModified": "2026-08-28",
     "license": "cc-by-nc-4.0"
   },
   "datasets/Haneen84/Arabic_news": {
-    "downloads": 20,
+    "downloads": 21,
     "likes": 0,
     "lastModified": "2023-09-23"
   },
   "datasets/HebArabNlpProject/ASAS": {
-    "downloads": 95,
+    "downloads": 90,
     "likes": 0,
     "lastModified": "2025-10-14",
     "license": "apache-2.0"
   },
   "datasets/Helsinki-NLP/kde4": {
-    "downloads": 560,
+    "downloads": 617,
     "likes": 28,
     "lastModified": "2024-01-18"
   },
   "datasets/Helsinki-NLP/qed_amara": {
-    "downloads": 294,
+    "downloads": 296,
     "likes": 6,
     "lastModified": "2024-01-18"
   },
@@ -3737,37 +3737,37 @@
     "license": "apache-2.0"
   },
   "datasets/HeshamHaroon/ArabicRAGB": {
-    "downloads": 153,
+    "downloads": 157,
     "likes": 13,
     "lastModified": "2025-12-15",
     "license": "cc-by-sa-4.0"
   },
   "datasets/HeshamHaroon/Arabic_Function_Calling": {
-    "downloads": 230,
+    "downloads": 228,
     "likes": 61,
     "lastModified": "2025-12-14",
     "license": "apache-2.0"
   },
   "datasets/HeshamHaroon/Arabic_fake_news_dataset": {
-    "downloads": 118,
+    "downloads": 116,
     "likes": 2,
     "lastModified": "2023-07-23",
     "license": "apache-2.0"
   },
   "datasets/HeshamHaroon/Arabic_prompts_Mini_175": {
-    "downloads": 51,
+    "downloads": 45,
     "likes": 8,
     "lastModified": "2024-07-24",
     "license": "apache-2.0"
   },
   "datasets/HeshamHaroon/ArzEn-MultiGenre": {
-    "downloads": 173,
+    "downloads": 171,
     "likes": 13,
     "lastModified": "2023-12-31",
     "license": "cc-by-4.0"
   },
   "datasets/HeshamHaroon/Dahee7": {
-    "downloads": 116,
+    "downloads": 118,
     "likes": 7,
     "lastModified": "2024-02-06",
     "license": "apache-2.0"
@@ -3784,7 +3784,7 @@
     "license": "apache-2.0"
   },
   "datasets/HeshamHaroon/QA_Arabic": {
-    "downloads": 105,
+    "downloads": 112,
     "likes": 8,
     "lastModified": "2023-07-16",
     "license": "apache-2.0"
@@ -3796,29 +3796,29 @@
     "license": "apache-2.0"
   },
   "datasets/HeshamHaroon/arabic-msa-25k-saudi-male-tashkeel": {
-    "downloads": 353,
+    "downloads": 377,
     "likes": 12,
     "lastModified": "2026-04-20",
     "license": "cc-by-4.0"
   },
   "datasets/HeshamHaroon/arabic-quotes": {
-    "downloads": 89,
+    "downloads": 92,
     "likes": 7,
     "lastModified": "2023-07-16"
   },
   "datasets/HeshamHaroon/arabic-semantic-relevance": {
-    "downloads": 43,
+    "downloads": 51,
     "likes": 2,
     "lastModified": "2026-01-13",
     "license": "cc-by-nc-4.0"
   },
   "datasets/HeshamHaroon/arabic-turath-ocr": {
-    "downloads": 130,
+    "downloads": 96,
     "likes": 0,
     "lastModified": "2026-04-22"
   },
   "datasets/HeshamHaroon/asfar": {
-    "downloads": 116,
+    "downloads": 126,
     "likes": 7,
     "lastModified": "2026-04-22",
     "license": "cc-by-4.0"
@@ -3830,7 +3830,7 @@
     "license": "cc-by-4.0"
   },
   "datasets/HeshamHaroon/oasst-arabic": {
-    "downloads": 27,
+    "downloads": 30,
     "likes": 2,
     "lastModified": "2023-12-28"
   },
@@ -3840,37 +3840,37 @@
     "lastModified": "2023-12-28"
   },
   "datasets/HeshamHaroon/saudi-dialect-conversations": {
-    "downloads": 331,
+    "downloads": 334,
     "likes": 21,
     "lastModified": "2026-02-18",
     "license": "apache-2.0"
   },
   "datasets/HumynLabs/Arabic_Documents_Dataset_PDF": {
-    "downloads": 815,
+    "downloads": 817,
     "likes": 0,
     "lastModified": "2025-11-07",
     "license": "cc-by-4.0"
   },
   "datasets/ISLAM-PO/arab-dialects-20-countries-3m": {
-    "downloads": 3812,
+    "downloads": 3173,
     "likes": 0,
     "lastModified": "2026-09-25",
     "license": "cc-by-4.0"
   },
   "datasets/ISLAM-PO/arabic-history-and-dialects": {
-    "downloads": 267,
+    "downloads": 389,
     "likes": 0,
     "lastModified": "2026-09-25",
     "license": "cc-by-4.0"
   },
   "datasets/ISLAM-PO/arabic-to-code-8-langs-3m": {
-    "downloads": 1463,
+    "downloads": 1263,
     "likes": 0,
     "lastModified": "2026-09-25",
     "license": "cc-by-4.0"
   },
   "datasets/ISLAM-PO/documents-Egyptian-Arabic": {
-    "downloads": 608,
+    "downloads": 709,
     "likes": 2,
     "lastModified": "2026-09-25",
     "license": "apache-2.0"
@@ -3882,7 +3882,7 @@
     "license": "apache-2.0"
   },
   "datasets/IWAN/adab-arabic-politeness": {
-    "downloads": 415,
+    "downloads": 399,
     "likes": 1,
     "lastModified": "2026-06-27",
     "license": "cc-by-4.0"
@@ -3894,37 +3894,37 @@
     "license": "mit"
   },
   "datasets/IbrahimAmin/egyptian-arabic-hate-speech": {
-    "downloads": 190,
-    "likes": 2,
+    "downloads": 185,
+    "likes": 3,
     "lastModified": "2025-08-17",
     "license": "mit"
   },
   "datasets/IbrahimSalah/The_Arabic_News_speech_Corpus_Dataset": {
-    "downloads": 105,
+    "downloads": 109,
     "likes": 6,
     "lastModified": "2024-09-29",
     "license": "cc-by-nc-4.0"
   },
   "datasets/ImruQays/Alukah-Arabic": {
-    "downloads": 63,
+    "downloads": 52,
     "likes": 4,
     "lastModified": "2024-03-22",
     "license": "cc-by-4.0"
   },
   "datasets/ImruQays/Quran-Classical-Arabic-English-Parallel-texts": {
-    "downloads": 70,
+    "downloads": 79,
     "likes": 7,
     "lastModified": "2023-12-29",
     "license": "cc-by-nc-4.0"
   },
   "datasets/ImruQays/Rasaif-Classical-Arabic-English-Parallel-texts": {
-    "downloads": 279,
+    "downloads": 358,
     "likes": 8,
     "lastModified": "2024-03-22",
     "license": "cc-by-4.0"
   },
   "datasets/ImruQays/Thaqalayn-Classical-Arabic-English-Parallel-texts": {
-    "downloads": 92,
+    "downloads": 95,
     "likes": 9,
     "lastModified": "2024-03-22",
     "license": "cc-by-4.0"
@@ -3936,13 +3936,13 @@
     "license": "apache-2.0"
   },
   "datasets/IqraEval/QuranMB.v2": {
-    "downloads": 603,
+    "downloads": 617,
     "likes": 3,
     "lastModified": "2026-11-03",
     "license": "cc-by-nc-4.0"
   },
   "datasets/IslamStories/islamic-historical-corpus": {
-    "downloads": 67,
+    "downloads": 61,
     "likes": 3,
     "lastModified": "2026-04-19",
     "license": "cc-by-4.0"
@@ -3954,7 +3954,7 @@
     "license": "mit"
   },
   "datasets/JasperV13/MoroccanHistory-QA-Darija-Dataset": {
-    "downloads": 27,
+    "downloads": 23,
     "likes": 4,
     "lastModified": "2024-09-03"
   },
@@ -3977,30 +3977,30 @@
     "license": "apache-2.0"
   },
   "datasets/Jr23xd23/ArabicText-Large": {
-    "downloads": 477,
+    "downloads": 464,
     "likes": 72,
     "lastModified": "2025-10-27",
     "license": "apache-2.0"
   },
   "datasets/Jr23xd23/Arabic_LLaMA_Math_Dataset": {
-    "downloads": 86,
+    "downloads": 88,
     "likes": 4,
     "lastModified": "2024-10-07",
     "license": "cc0-1.0"
   },
   "datasets/KBayoud/Darija-VLM-GQA-Dataset": {
-    "downloads": 62,
+    "downloads": 55,
     "likes": 3,
     "lastModified": "2025-05-03",
     "license": "apache-2.0"
   },
   "datasets/KFUPM-JRCAI/arabic-acoustic-poetry-benchmark": {
-    "downloads": 59,
+    "downloads": 57,
     "likes": 3,
     "lastModified": "2022-09-06"
   },
   "datasets/KFUPM-JRCAI/arabic-generated-abstracts": {
-    "downloads": 646,
+    "downloads": 660,
     "likes": 4,
     "lastModified": "2026-05-22"
   },
@@ -4010,55 +4010,55 @@
     "lastModified": "2026-09-03"
   },
   "datasets/KIND-Dataset/KIND": {
-    "downloads": 46,
+    "downloads": 48,
     "likes": 0,
     "lastModified": "2024-03-19",
     "license": "cc-by-4.0"
   },
   "datasets/KKKarim711/tunisian-english-parallel-pairs": {
-    "downloads": 62,
+    "downloads": 65,
     "likes": 6,
     "lastModified": "2026-07-14",
     "license": "apache-2.0"
   },
   "datasets/Kamyar-zeinalipour/Arabic-Clue-Instruct": {
-    "downloads": 70,
+    "downloads": 87,
     "likes": 1,
-    "lastModified": "2026-11-11",
+    "lastModified": "2026-12-03",
     "license": "cc-by-sa-4.0"
   },
   "datasets/Kamyar-zeinalipour/ArabicSense": {
-    "downloads": 76,
+    "downloads": 78,
     "likes": 1,
     "lastModified": "2026-11-11",
     "license": "cc-by-sa-4.0"
   },
   "datasets/Kandil7/Athar-Shamela4": {
-    "downloads": 10550,
+    "downloads": 10644,
     "likes": 1,
     "lastModified": "2026-06-02",
     "license": "mit"
   },
   "datasets/KickItLikeShika/NileTTS-dataset": {
-    "downloads": 1452,
+    "downloads": 1436,
     "likes": 7,
     "lastModified": "2026-03-23",
     "license": "apache-2.0"
   },
   "datasets/Lahad/fr_wolof_quran_corpus": {
-    "downloads": 32,
+    "downloads": 31,
     "likes": 3,
     "lastModified": "2025-02-09",
     "license": "mit"
   },
   "datasets/LinaAlhuri/ArabicConceptualCaptions3M": {
-    "downloads": 53,
+    "downloads": 55,
     "likes": 3,
     "lastModified": "2023-11-15"
   },
   "datasets/Lyte/Moroccan-Darija-Instruct-573K": {
-    "downloads": 158,
-    "likes": 4,
+    "downloads": 130,
+    "likes": 5,
     "lastModified": "2026-03-05",
     "license": "cc-by-4.0"
   },
@@ -4069,12 +4069,12 @@
     "license": "apache-2.0"
   },
   "datasets/M-A-D/Mixed-Arabic-Dataset-Main": {
-    "downloads": 61,
+    "downloads": 59,
     "likes": 7,
     "lastModified": "2023-10-06"
   },
   "datasets/M-A-D/Mixed-Arabic-Datasets-Repo": {
-    "downloads": 5356,
+    "downloads": 6242,
     "likes": 39,
     "lastModified": "2023-10-16"
   },
@@ -4084,7 +4084,7 @@
     "lastModified": "2023-04-02"
   },
   "datasets/MAdel121/arabic-egy-cleaned": {
-    "downloads": 1162,
+    "downloads": 1050,
     "likes": 22,
     "lastModified": "2025-05-04"
   },
@@ -4095,25 +4095,25 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/MBZUAI-Paris/Darija-SFT-Mixture": {
-    "downloads": 1245,
+    "downloads": 1242,
     "likes": 19,
     "lastModified": "2025-05-02",
     "license": "odc-by"
   },
   "datasets/MBZUAI-Paris/DarijaBench": {
-    "downloads": 367,
+    "downloads": 345,
     "likes": 5,
     "lastModified": "2025-02-17",
     "license": "odc-by"
   },
   "datasets/MBZUAI-Paris/DarijaHellaSwag": {
-    "downloads": 190,
+    "downloads": 180,
     "likes": 4,
     "lastModified": "2024-09-27",
     "license": "mit"
   },
   "datasets/MBZUAI-Paris/DarijaMMLU": {
-    "downloads": 3602,
+    "downloads": 3792,
     "likes": 9,
     "lastModified": "2024-09-27",
     "license": "mit"
@@ -4124,23 +4124,23 @@
     "lastModified": "2024-11-13"
   },
   "datasets/MBZUAI-Paris/Egyptian-DPO-Mixture": {
-    "downloads": 65,
+    "downloads": 91,
     "likes": 4,
     "lastModified": "2025-07-07"
   },
   "datasets/MBZUAI-Paris/Egyptian-SFT-Mixture": {
-    "downloads": 521,
+    "downloads": 524,
     "likes": 6,
     "lastModified": "2025-06-17"
   },
   "datasets/MBZUAI-Paris/EgyptianHellaSwag": {
-    "downloads": 306,
+    "downloads": 308,
     "likes": 1,
     "lastModified": "2025-04-15",
     "license": "mit"
   },
   "datasets/MBZUAI-Paris/EgyptianMMLU": {
-    "downloads": 4186,
+    "downloads": 4228,
     "likes": 0,
     "lastModified": "2025-06-02"
   },
@@ -4156,7 +4156,7 @@
     "lastModified": "2024-09-27"
   },
   "datasets/MBZUAI/ALM-Bench": {
-    "downloads": 686,
+    "downloads": 787,
     "likes": 20,
     "lastModified": "2025-02-28",
     "license": "cc-by-nc-4.0"
@@ -4167,19 +4167,19 @@
     "lastModified": "2025-06-21"
   },
   "datasets/MBZUAI/ArVoice": {
-    "downloads": 1628,
+    "downloads": 1558,
     "likes": 34,
     "lastModified": "2025-10-31",
     "license": "cc-by-4.0"
   },
   "datasets/MBZUAI/AraSeg-2026-Shared-Task-NP": {
-    "downloads": 99,
+    "downloads": 114,
     "likes": 1,
     "lastModified": "2026-05-22",
     "license": "mit"
   },
   "datasets/MBZUAI/AraSeg-2026-Shared-Task-NoPnx-NP": {
-    "downloads": 85,
+    "downloads": 82,
     "likes": 1,
     "lastModified": "2026-05-22",
     "license": "mit"
@@ -4191,82 +4191,82 @@
     "license": "mit"
   },
   "datasets/MBZUAI/AraSeg-2026-Shared-Task-PA": {
-    "downloads": 101,
+    "downloads": 105,
     "likes": 1,
     "lastModified": "2026-05-22",
     "license": "mit"
   },
   "datasets/MBZUAI/ArabCulture": {
-    "downloads": 499,
+    "downloads": 518,
     "likes": 14,
     "lastModified": "2025-05-23",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/MBZUAI/ArabicMMLU": {
-    "downloads": 3516,
+    "downloads": 3560,
     "likes": 40,
     "lastModified": "2024-09-17",
     "license": "cc-by-nc-4.0"
   },
   "datasets/MBZUAI/BiMed-V-1.6M": {
-    "downloads": 67,
+    "downloads": 60,
     "likes": 2,
     "lastModified": "2025-10-21",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/MBZUAI/CAMEL-Bench": {
-    "downloads": 804,
+    "downloads": 751,
     "likes": 0,
     "lastModified": "2026-05-09"
   },
   "datasets/MBZUAI/ClArTTS": {
-    "downloads": 2837,
+    "downloads": 2897,
     "likes": 29,
     "lastModified": "2025-10-01",
     "license": "cc-by-4.0"
   },
   "datasets/MBZUAI/Dialectal-Arabic-MMLU": {
-    "downloads": 536,
+    "downloads": 543,
     "likes": 2,
     "lastModified": "2026-09-28",
     "license": "cc-by-4.0"
   },
   "datasets/MBZUAI/DuwatBench": {
-    "downloads": 281,
+    "downloads": 315,
     "likes": 6,
     "lastModified": "2026-01-28",
     "license": "apache-2.0"
   },
   "datasets/MBZUAI/FiqhQA": {
-    "downloads": 133,
+    "downloads": 131,
     "likes": 4,
     "lastModified": "2025-08-13",
     "license": "mit"
   },
   "datasets/MBZUAI/MadinahQA": {
-    "downloads": 298,
+    "downloads": 303,
     "likes": 1,
     "lastModified": "2024-09-17",
     "license": "cc-by-nc-4.0"
   },
   "datasets/MBZUAI/TunSwitch": {
-    "downloads": 84,
+    "downloads": 103,
     "likes": 3,
     "lastModified": "2025-09-04"
   },
   "datasets/MBZUAI/human_translated_arabic_mmlu": {
-    "downloads": 236,
+    "downloads": 245,
     "likes": 4,
     "lastModified": "2024-09-17"
   },
   "datasets/Ma-OpenHub/Tutlait-v1": {
-    "downloads": 150,
+    "downloads": 174,
     "likes": 3,
     "lastModified": "2026-09-27",
     "license": "cc-by-4.0"
   },
   "datasets/MadLook/arabic-whisper-multidialect": {
-    "downloads": 147,
+    "downloads": 148,
     "likes": 3,
     "lastModified": "2025-11-13"
   },
@@ -4276,7 +4276,7 @@
     "lastModified": "2025-01-05"
   },
   "datasets/Maktabati/openiti-vectors": {
-    "downloads": 1129,
+    "downloads": 1356,
     "likes": 0,
     "lastModified": "2026-05-30",
     "license": "cc-by-4.0"
@@ -4288,89 +4288,89 @@
     "license": "mit"
   },
   "datasets/McGill-NLP/Sudanese-Flores": {
-    "downloads": 29,
+    "downloads": 31,
     "likes": 0,
     "lastModified": "2026-04-15"
   },
   "datasets/Melaraby/EvArEST-dataset-for-Arabic-scene-text-recognition": {
-    "downloads": 729,
+    "downloads": 738,
     "likes": 3,
     "lastModified": "2025-11-09",
     "license": "bsd-3-clause"
   },
   "datasets/MightyStudent/Egyptian-ASR-MGB-3": {
-    "downloads": 723,
+    "downloads": 762,
     "likes": 26,
     "lastModified": "2024-09-03"
   },
   "datasets/Misraj/ARIQ": {
-    "downloads": 36,
+    "downloads": 40,
     "likes": 2,
     "lastModified": "2026-09-30",
     "license": "cc-by-4.0"
   },
   "datasets/Misraj/Arabic-Image-Captioning_100M": {
-    "downloads": 207,
+    "downloads": 211,
     "likes": 4,
     "lastModified": "2026-09-17"
   },
   "datasets/Misraj/KITAB_pdf_to_markdown_reviewed": {
-    "downloads": 204,
+    "downloads": 211,
     "likes": 4,
     "lastModified": "2025-09-24",
     "license": "apache-2.0"
   },
   "datasets/Misraj/Misraj-DocOCR": {
-    "downloads": 995,
+    "downloads": 1002,
     "likes": 11,
     "lastModified": "2025-10-12",
     "license": "apache-2.0"
   },
   "datasets/Misraj/SadeedDiac-25": {
-    "downloads": 176,
+    "downloads": 171,
     "likes": 7,
     "lastModified": "2025-05-20"
   },
   "datasets/Misraj/Sadeed_Tashkeela": {
-    "downloads": 154,
+    "downloads": 156,
     "likes": 18,
     "lastModified": "2026-09-17"
   },
   "datasets/Misraj/Tarjama-25": {
-    "downloads": 89,
+    "downloads": 85,
     "likes": 8,
     "lastModified": "2025-05-28"
   },
   "datasets/Misraj/msdd": {
-    "downloads": 331,
+    "downloads": 337,
     "likes": 5,
     "lastModified": "2026-09-17",
     "license": "apache-2.0"
   },
   "datasets/Misraj/mudd": {
-    "downloads": 153,
+    "downloads": 154,
     "likes": 5,
     "lastModified": "2026-09-17"
   },
   "datasets/MohamedGomaa30/EGYSpeak": {
-    "downloads": 399,
+    "downloads": 443,
     "likes": 4,
     "lastModified": "2026-04-28",
     "license": "cc-by-4.0"
   },
   "datasets/MohamedGomaa30/MasriAudio-Mega-v0": {
-    "downloads": 89,
+    "downloads": 91,
     "likes": 2,
     "lastModified": "2026-02-05"
   },
   "datasets/MohamedGomaa30/Synthetic-Egy-Speech-Dataset": {
-    "downloads": 211,
+    "downloads": 204,
     "likes": 1,
     "lastModified": "2026-05-14",
     "license": "mit"
   },
   "datasets/MohamedRashad/Al-Maktabah-Al-Shamilah": {
-    "downloads": 211,
+    "downloads": 212,
     "likes": 14,
     "lastModified": "2025-09-11"
   },
@@ -4381,57 +4381,57 @@
     "license": "gpl-3.0"
   },
   "datasets/MohamedRashad/Arabic-VLM-Full-Pearl": {
-    "downloads": 610,
+    "downloads": 690,
     "likes": 10,
     "lastModified": "2025-12-08"
   },
   "datasets/MohamedRashad/MASC-Arabic": {
-    "downloads": 2712,
+    "downloads": 2721,
     "likes": 13,
     "lastModified": "2026-04-06",
     "license": "cc-by-4.0"
   },
   "datasets/MohamedRashad/MGB-3-Arabic": {
-    "downloads": 276,
+    "downloads": 289,
     "likes": 10,
     "lastModified": "2025-12-28"
   },
   "datasets/MohamedRashad/Quran-Recitations": {
-    "downloads": 299,
-    "likes": 64,
+    "downloads": 309,
+    "likes": 65,
     "lastModified": "2025-03-30"
   },
   "datasets/MohamedRashad/Quran-Tafseer": {
-    "downloads": 107,
+    "downloads": 109,
     "likes": 63,
     "lastModified": "2024-09-13",
     "license": "apache-2.0"
   },
   "datasets/MohamedRashad/SADA22": {
-    "downloads": 5049,
+    "downloads": 4977,
     "likes": 34,
     "lastModified": "2025-05-03",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/MohamedRashad/SCC22": {
-    "downloads": 144,
+    "downloads": 143,
     "likes": 8,
     "lastModified": "2025-05-03",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/MohamedRashad/arabic-billion-words": {
-    "downloads": 294,
+    "downloads": 289,
     "likes": 12,
     "lastModified": "2023-12-16"
   },
   "datasets/MohamedRashad/arabic-books": {
-    "downloads": 56759,
+    "downloads": 58279,
     "likes": 5,
     "lastModified": "2024-11-28",
     "license": "gpl-3.0"
   },
   "datasets/MohamedRashad/arabic-english-code-switching": {
-    "downloads": 849,
+    "downloads": 854,
     "likes": 38,
     "lastModified": "2024-07-04"
   },
@@ -4442,46 +4442,46 @@
     "license": "gpl-3.0"
   },
   "datasets/MohamedRashad/arabic-roots": {
-    "downloads": 81,
-    "likes": 2,
+    "downloads": 92,
+    "likes": 3,
     "lastModified": "2024-07-09",
     "license": "gpl-3.0"
   },
   "datasets/MohamedRashad/arabic-sts": {
-    "downloads": 2258,
+    "downloads": 1584,
     "likes": 6,
     "lastModified": "2024-03-17"
   },
   "datasets/MohamedRashad/common-voice-18-arabic": {
-    "downloads": 1359,
+    "downloads": 1269,
     "likes": 7,
     "lastModified": "2025-12-27"
   },
   "datasets/MohamedRashad/mgb2-arabic": {
-    "downloads": 3620,
+    "downloads": 3443,
     "likes": 8,
     "lastModified": "2025-12-27"
   },
   "datasets/MohamedRashad/rasaif-translations": {
-    "downloads": 44,
+    "downloads": 46,
     "likes": 6,
     "lastModified": "2024-03-19"
   },
   "datasets/MohamedZayton/AMINA": {
-    "downloads": 709,
+    "downloads": 782,
     "likes": 8,
     "lastModified": "2024-09-20"
   },
   "datasets/MohammedNasser/ARabic_Reasoning_QA": {
-    "downloads": 60,
+    "downloads": 58,
     "likes": 7,
     "lastModified": "2024-09-07",
     "license": "apache-2.0"
   },
   "datasets/Muno459/QuranLab-Arabic-Speech": {
-    "downloads": 22393,
+    "downloads": 21301,
     "likes": 1,
-    "lastModified": "2026-12-11",
+    "lastModified": "2026-12-13",
     "license": "quranlab-internal"
   },
   "datasets/MustafaIbrahim/medical-arabic-qa": {
@@ -4490,13 +4490,13 @@
     "lastModified": "2025-03-15"
   },
   "datasets/NABA-AI/LUB-Saudi-Arabic-Intent": {
-    "downloads": 74,
+    "downloads": 72,
     "likes": 1,
     "lastModified": "2026-09-24",
     "license": "cc-by-4.0"
   },
   "datasets/NAMAA-Space/ASCAT-Arabic-Scientific-Translation": {
-    "downloads": 78,
+    "downloads": 87,
     "likes": 1,
     "lastModified": "2026-04-02",
     "license": "cc-by-nc-4.0"
@@ -4514,48 +4514,48 @@
     "license": "apache-2.0"
   },
   "datasets/NAMAA-Space/Arabic-Triplet-With-Multi-Negatives": {
-    "downloads": 42,
+    "downloads": 44,
     "likes": 2,
     "lastModified": "2024-11-21",
     "license": "apache-2.0"
   },
   "datasets/NAMAA-Space/QariOCR-v0.3-markdown-mixed-dataset": {
-    "downloads": 68,
-    "likes": 13,
+    "downloads": 73,
+    "likes": 14,
     "lastModified": "2025-06-10",
     "license": "apache-2.0"
   },
   "datasets/NAMAA-Space/alexandria-backtranslated-pairs": {
-    "downloads": 43,
+    "downloads": 46,
     "likes": 0,
     "lastModified": "2026-08-21",
     "license": "cc-by-nc-4.0"
   },
   "datasets/NahwAI/arabic-tashkeel-speech": {
-    "downloads": 427,
+    "downloads": 424,
     "likes": 3,
     "lastModified": "2026-04-21",
     "license": "cc-by-4.0"
   },
   "datasets/Nash-pAnDiTa/quran_dataset_abdulbasit_clean": {
-    "downloads": 90,
+    "downloads": 85,
     "likes": 3,
     "lastModified": "2024-11-15"
   },
   "datasets/NeoBoy/arabic-tts-wav-24k": {
-    "downloads": 133,
+    "downloads": 132,
     "likes": 3,
     "lastModified": "2025-06-15",
     "license": "mit"
   },
   "datasets/Noor0/AFRD_Arabic-Fake-Reviews-Detection": {
-    "downloads": 131,
+    "downloads": 141,
     "likes": 0,
     "lastModified": "2024-02-09",
     "license": "cc-by-4.0"
   },
   "datasets/NoraAlt/Mawqif_Stance-Detection": {
-    "downloads": 123,
+    "downloads": 113,
     "likes": 6,
     "lastModified": "2024-01-18"
   },
@@ -4566,12 +4566,12 @@
     "license": "mit"
   },
   "datasets/Nourhann/Arabic-Diacritized-TTS": {
-    "downloads": 85,
+    "downloads": 95,
     "likes": 9,
     "lastModified": "2025-02-20"
   },
   "datasets/Nuwaisir/Quran_speech_recognition_kaggle": {
-    "downloads": 145,
+    "downloads": 146,
     "likes": 5,
     "lastModified": "2022-02-20"
   },
@@ -4582,104 +4582,104 @@
     "license": "cc-by-4.0"
   },
   "datasets/OALL/ALRAGE": {
-    "downloads": 364,
+    "downloads": 365,
     "likes": 4,
     "lastModified": "2024-11-14"
   },
   "datasets/OALL/AlGhafa-Arabic-LLM-Benchmark-Native": {
-    "downloads": 1387,
+    "downloads": 1379,
     "likes": 8,
     "lastModified": "2024-03-07"
   },
   "datasets/OALL/AlGhafa-Arabic-LLM-Benchmark-Translated": {
-    "downloads": 824,
+    "downloads": 834,
     "likes": 2,
     "lastModified": "2024-03-31"
   },
   "datasets/OALL/Arabic_EXAMS": {
-    "downloads": 934,
+    "downloads": 945,
     "likes": 3,
     "lastModified": "2024-02-16"
   },
   "datasets/OALL/Arabic_MMLU": {
-    "downloads": 1430,
+    "downloads": 1431,
     "likes": 3,
     "lastModified": "2024-09-05"
   },
   "datasets/Omar-youssef/Egyptian-text-summarization": {
-    "downloads": 45,
+    "downloads": 65,
     "likes": 1,
     "lastModified": "2025-09-28",
     "license": "apache-2.0"
   },
   "datasets/Omar-youssef/English-Egyptian-Translation-finance": {
-    "downloads": 29,
+    "downloads": 35,
     "likes": 3,
     "lastModified": "2025-09-25",
     "license": "apache-2.0"
   },
   "datasets/Omar-youssef/islamic-qa-egyptian-arabic": {
-    "downloads": 46,
+    "downloads": 51,
     "likes": 1,
     "lastModified": "2025-10-08",
     "license": "apache-2.0"
   },
   "datasets/OmarMDiab/Egyptian-Handwriting-Dataset": {
-    "downloads": 318,
+    "downloads": 365,
     "likes": 4,
     "lastModified": "2026-01-11",
     "license": "cc-by-4.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arab3M-Triplets": {
-    "downloads": 33,
+    "downloads": 35,
     "likes": 4,
     "lastModified": "2024-08-29",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-Cohere-include-base-44-mmlu-style": {
-    "downloads": 37,
+    "downloads": 40,
     "likes": 3,
     "lastModified": "2024-12-08",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-Math-SFT": {
-    "downloads": 53,
+    "downloads": 55,
     "likes": 4,
     "lastModified": "2026-04-09",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-NLi-Pair": {
-    "downloads": 78,
+    "downloads": 99,
     "likes": 4,
     "lastModified": "2024-08-02",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-NLi-Pair-Class": {
-    "downloads": 176,
+    "downloads": 187,
     "likes": 2,
     "lastModified": "2024-08-03",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-NLi-Pair-Score": {
-    "downloads": 129,
+    "downloads": 140,
     "likes": 3,
     "lastModified": "2024-08-02",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-NLi-Triplet": {
-    "downloads": 203,
+    "downloads": 194,
     "likes": 6,
     "lastModified": "2024-08-02",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-Quora-Duplicates": {
-    "downloads": 62,
+    "downloads": 72,
     "likes": 2,
     "lastModified": "2024-07-03",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-With-Ranked-Hard-Negatives": {
-    "downloads": 38,
+    "downloads": 45,
     "likes": 3,
     "lastModified": "2024-11-25",
     "license": "apache-2.0"
@@ -4691,13 +4691,13 @@
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-gsm8k": {
-    "downloads": 226,
+    "downloads": 215,
     "likes": 3,
     "lastModified": "2025-08-11",
     "license": "mit"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic-natural-questions": {
-    "downloads": 51,
+    "downloads": 61,
     "likes": 2,
     "lastModified": "2025-07-02",
     "license": "apache-2.0"
@@ -4709,25 +4709,25 @@
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic_Openai_MMMLU": {
-    "downloads": 95,
+    "downloads": 94,
     "likes": 4,
     "lastModified": "2024-09-23",
     "license": "mit"
   },
   "datasets/Omartificial-Intelligence-Space/Arabic_Reasoning_Dataset": {
-    "downloads": 119,
+    "downloads": 115,
     "likes": 10,
     "lastModified": "2024-12-01",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/FineWeb2-Egyptian-Arabic": {
-    "downloads": 474,
+    "downloads": 491,
     "likes": 3,
     "lastModified": "2024-12-12",
     "license": "odc-by"
   },
   "datasets/Omartificial-Intelligence-Space/FineWeb2-MSA": {
-    "downloads": 672,
+    "downloads": 711,
     "likes": 2,
     "lastModified": "2024-12-15",
     "license": "odc-by"
@@ -4739,7 +4739,7 @@
     "license": "odc-by"
   },
   "datasets/Omartificial-Intelligence-Space/FineWeb2-Najdi-Arabic": {
-    "downloads": 165,
+    "downloads": 167,
     "likes": 3,
     "lastModified": "2024-12-12",
     "license": "odc-by"
@@ -4751,37 +4751,37 @@
     "license": "odc-by"
   },
   "datasets/Omartificial-Intelligence-Space/Pearl-vdr-ar-train-hard-mined": {
-    "downloads": 107,
+    "downloads": 112,
     "likes": 2,
     "lastModified": "2026-04-22",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/Pearl-vdr-ar-train-preprocessed": {
-    "downloads": 44,
+    "downloads": 111,
     "likes": 3,
     "lastModified": "2026-04-21",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/SaudiDialect-Triplet-21": {
-    "downloads": 60,
+    "downloads": 63,
     "likes": 5,
     "lastModified": "2025-11-29",
     "license": "cc-by-nc-4.0"
   },
   "datasets/Omartificial-Intelligence-Space/awesome_chatgpt_prompts_ar": {
-    "downloads": 45,
+    "downloads": 41,
     "likes": 1,
     "lastModified": "2025-10-05",
     "license": "apache-2.0"
   },
   "datasets/Omartificial-Intelligence-Space/saudi-dialect-test-samples": {
-    "downloads": 62,
+    "downloads": 68,
     "likes": 5,
     "lastModified": "2025-05-13",
     "license": "apache-2.0"
   },
   "datasets/PRAli22/Arabic_dialects_to_MSA": {
-    "downloads": 100,
+    "downloads": 99,
     "likes": 10,
     "lastModified": "2024-03-01",
     "license": "afl-3.0"
@@ -4793,151 +4793,151 @@
     "license": "cc-by-4.0"
   },
   "datasets/Paul/hatecheck-arabic": {
-    "downloads": 262,
+    "downloads": 256,
     "likes": 5,
     "lastModified": "2022-07-05",
     "license": "cc-by-4.0"
   },
   "datasets/Perle-ai/ASR_Code_Switch": {
-    "downloads": 2334,
+    "downloads": 2495,
     "likes": 14,
     "lastModified": "2026-05-22",
     "license": "mit"
   },
   "datasets/PetraAI/PetraAI": {
-    "downloads": 1097,
+    "downloads": 1153,
     "likes": 24,
     "lastModified": "2023-09-14",
     "license": "apache-2.0"
   },
   "datasets/QCRI/AHA-MEMES": {
-    "downloads": 296,
+    "downloads": 305,
     "likes": 1,
     "lastModified": "2026-10-31",
     "license": "cc-by-nc-4.0"
   },
   "datasets/QCRI/ArGuard-Task1": {
-    "downloads": 194,
+    "downloads": 204,
     "likes": 0,
     "lastModified": "2026-08-10",
     "license": "cc-by-nc-4.0"
   },
   "datasets/QCRI/ArMeme": {
-    "downloads": 270,
+    "downloads": 273,
     "likes": 10,
     "lastModified": "2024-10-08",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/AraDICE-ArabicMMLU-egy": {
-    "downloads": 1026,
+    "downloads": 1048,
     "likes": 1,
     "lastModified": "2024-11-08",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/AraDICE-ArabicMMLU-lev": {
-    "downloads": 748,
+    "downloads": 757,
     "likes": 0,
     "lastModified": "2024-11-08",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/AraDiCE-BoolQ": {
-    "downloads": 244,
+    "downloads": 248,
     "likes": 0,
     "lastModified": "2024-11-03",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/AraDiCE-Culture": {
-    "downloads": 134,
+    "downloads": 164,
     "likes": 1,
     "lastModified": "2024-11-05",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/AraDiCE-OpenBookQA": {
-    "downloads": 220,
+    "downloads": 221,
     "likes": 0,
     "lastModified": "2024-11-03",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/ArabicCulturalQA": {
-    "downloads": 233,
+    "downloads": 235,
     "likes": 3,
     "lastModified": "2026-06-21",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/Aslema-Synth-TN": {
-    "downloads": 183,
+    "downloads": 186,
     "likes": 2,
     "lastModified": "2026-09-06",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/COVID-19-disinformation": {
-    "downloads": 208,
+    "downloads": 218,
     "likes": 1,
     "lastModified": "2024-09-09",
     "license": "cc-by-4.0"
   },
   "datasets/QCRI/DACS": {
-    "downloads": 19,
+    "downloads": 23,
     "likes": 0,
     "lastModified": "2025-10-13",
     "license": "cc-by-nc-4.0"
   },
   "datasets/QCRI/Fanar-Sadiq-Bench": {
-    "downloads": 101,
+    "downloads": 103,
     "likes": 0,
     "lastModified": "2026-06-25",
     "license": "apache-2.0"
   },
   "datasets/QCRI/ImageEval-ArabicNLP26": {
-    "downloads": 1411,
+    "downloads": 1383,
     "likes": 4,
     "lastModified": "2026-08-30",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/IslamicFaithQA": {
-    "downloads": 286,
+    "downloads": 278,
     "likes": 3,
     "lastModified": "2026-04-30",
     "license": "apache-2.0"
   },
   "datasets/QCRI/LlamaLens-Arabic": {
-    "downloads": 384,
+    "downloads": 373,
     "likes": 2,
     "lastModified": "2025-03-13",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/LlamaLens-Arabic-Native": {
-    "downloads": 136,
+    "downloads": 134,
     "likes": 0,
     "lastModified": "2025-03-13",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/M2CQA": {
-    "downloads": 7409,
+    "downloads": 7387,
     "likes": 2,
     "lastModified": "2026-06-12",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/MMCQA-SemEval27": {
-    "downloads": 7408,
+    "downloads": 7662,
     "likes": 20,
-    "lastModified": "2026-11-23",
+    "lastModified": "2026-12-13",
     "license": "cc-by-nc-4.0"
   },
   "datasets/QCRI/MemeXplain": {
-    "downloads": 1519,
+    "downloads": 3208,
     "likes": 0,
     "lastModified": "2026-03-27",
     "license": "cc-by-sa-4.0"
   },
   "datasets/QCRI/MenaSpeechBank": {
-    "downloads": 1268,
+    "downloads": 1285,
     "likes": 5,
     "lastModified": "2026-12-01",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/MultiNativQA": {
-    "downloads": 370,
+    "downloads": 374,
     "likes": 4,
     "lastModified": "2026-03-31",
     "license": "cc-by-nc-sa-4.0"
@@ -4949,25 +4949,25 @@
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/ProBel": {
-    "downloads": 221,
+    "downloads": 211,
     "likes": 0,
     "lastModified": "2026-10-13",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/PropXplain": {
-    "downloads": 164,
+    "downloads": 179,
     "likes": 0,
     "lastModified": "2026-07-29",
     "license": "mit"
   },
   "datasets/QCRI/QASR": {
-    "downloads": 79,
+    "downloads": 83,
     "likes": 6,
     "lastModified": "2025-10-13",
     "license": "cc-by-nc-2.0"
   },
   "datasets/QCRI/SpokenNativQA": {
-    "downloads": 448,
+    "downloads": 451,
     "likes": 3,
     "lastModified": "2025-05-29",
     "license": "cc-by-nc-sa-4.0"
@@ -4979,72 +4979,72 @@
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/WASIL": {
-    "downloads": 1111,
+    "downloads": 1117,
     "likes": 2,
     "lastModified": "2026-10-31",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/QCRI/arabic_pos_dialect": {
-    "downloads": 419,
+    "downloads": 412,
     "likes": 12,
     "lastModified": "2024-01-09",
     "license": "apache-2.0"
   },
   "datasets/QCRI/escwa": {
-    "downloads": 69,
+    "downloads": 749,
     "likes": 0,
     "lastModified": "2025-10-13",
     "license": "cc-by-nc-4.0"
   },
   "datasets/QCRI/mgb2": {
-    "downloads": 195,
+    "downloads": 213,
     "likes": 4,
     "lastModified": "2025-10-13"
   },
   "datasets/QUD-Technologies/quranic-universal-ayahs": {
-    "downloads": 96111,
+    "downloads": 97412,
     "likes": 14,
-    "lastModified": "2026-12-11",
+    "lastModified": "2026-12-13",
     "license": "qua-dataset-1.0"
   },
   "datasets/Quran-Lab/QuranTTS": {
-    "downloads": 241,
+    "downloads": 266,
     "likes": 7,
     "lastModified": "2026-09-21",
     "license": "quranlab-noncommercial-2.0"
   },
   "datasets/Quran-Lab/quran-tajweed-phonetics": {
-    "downloads": 1709,
+    "downloads": 1818,
     "likes": 72,
     "lastModified": "2026-11-25",
     "license": "quran-lab-npl-1.2"
   },
   "datasets/Quran-Lab/quranic-asr-benchmark": {
-    "downloads": 700,
+    "downloads": 694,
     "likes": 9,
     "lastModified": "2026-08-26",
     "license": "quran-lab-npl-1.2"
   },
   "datasets/Randa/MAOffens": {
-    "downloads": 250,
+    "downloads": 329,
     "likes": 1,
     "lastModified": "2025-02-04",
     "license": "cc-by-nc-2.0"
   },
   "datasets/Raniahossam33/Arabic_cultural_dataset": {
-    "downloads": 18,
+    "downloads": 17,
     "likes": 2,
     "lastModified": "2025-09-08",
     "license": "apache-2.0"
   },
   "datasets/Renad10/Absher-Benchmark": {
-    "downloads": 127,
+    "downloads": 125,
     "likes": 1,
     "lastModified": "2026-01-24",
     "license": "cc-by-4.0"
   },
   "datasets/RetaSy/quranic_audio_dataset": {
-    "downloads": 1120,
+    "downloads": 1152,
     "likes": 12,
     "lastModified": "2024-05-14"
   },
@@ -5055,59 +5055,59 @@
     "license": "cc-by-sa-4.0"
   },
   "datasets/SWivid/Habibi": {
-    "downloads": 826,
+    "downloads": 900,
     "likes": 6,
     "lastModified": "2026-01-21",
     "license": "apache-2.0"
   },
   "datasets/Sabri12blm/Arabic-Quran-ASR-dataset": {
-    "downloads": 820,
+    "downloads": 825,
     "likes": 5,
     "lastModified": "2025-02-19"
   },
   "datasets/Sadique5/arabic_quranic_asr": {
-    "downloads": 49,
+    "downloads": 119,
     "likes": 4,
     "lastModified": "2024-07-04",
     "license": "mit"
   },
   "datasets/Sadique5/openslr_quranic_asr": {
-    "downloads": 161,
+    "downloads": 160,
     "likes": 3,
     "lastModified": "2024-09-05"
   },
   "datasets/SaiedAlshahrani/ASAD": {
-    "downloads": 31,
+    "downloads": 32,
     "likes": 1,
     "lastModified": "2024-01-05",
     "license": "mit"
   },
   "datasets/SaiedAlshahrani/Arabic_Wikipedia_20230101_bots": {
-    "downloads": 77,
+    "downloads": 74,
     "likes": 1,
     "lastModified": "2024-01-05",
     "license": "mit"
   },
   "datasets/SaiedAlshahrani/Arabic_Wikipedia_20230101_nobots": {
-    "downloads": 94,
+    "downloads": 105,
     "likes": 2,
     "lastModified": "2024-01-05",
     "license": "mit"
   },
   "datasets/SaiedAlshahrani/Egyptian_Arabic_Wikipedia_20230101": {
-    "downloads": 146,
+    "downloads": 147,
     "likes": 7,
     "lastModified": "2024-01-05",
     "license": "mit"
   },
   "datasets/SaiedAlshahrani/MASD": {
-    "downloads": 55,
+    "downloads": 52,
     "likes": 3,
     "lastModified": "2024-01-05",
     "license": "mit"
   },
   "datasets/SaiedAlshahrani/Moroccan_Arabic_Wikipedia_20230101_bots": {
-    "downloads": 33,
+    "downloads": 60,
     "likes": 0,
     "lastModified": "2024-01-05",
     "license": "mit"
@@ -5125,101 +5125,101 @@
     "license": "cc-by-4.0"
   },
   "datasets/Salama1429/common_voice_Arabic_12.0_Augmented": {
-    "downloads": 64,
+    "downloads": 61,
     "likes": 2,
     "lastModified": "2022-12-24"
   },
   "datasets/Senju2/context-aware-arabic-to-english-model-with-register": {
-    "downloads": 41,
+    "downloads": 37,
     "likes": 0,
     "lastModified": "2026-04-07",
     "license": "mit"
   },
   "datasets/Skhaled/Ar-MUSA": {
-    "downloads": 2303,
+    "downloads": 2249,
     "likes": 3,
     "lastModified": "2025-04-14",
     "license": "afl-3.0"
   },
   "datasets/SpeechAntiSpoofingBenchmarks/ArAD": {
-    "downloads": 3399,
+    "downloads": 3490,
     "likes": 1,
     "lastModified": "2026-11-19",
     "license": "odc-by"
   },
   "datasets/SultanR/AraMix-Native": {
-    "downloads": 236,
+    "downloads": 234,
     "likes": 0,
     "lastModified": "2026-07-19",
     "license": "odc-by"
   },
   "datasets/SultanR/AraMix-Translation-Scores": {
-    "downloads": 270,
+    "downloads": 321,
     "likes": 0,
     "lastModified": "2026-07-18",
     "license": "odc-by"
   },
   "datasets/SultanR/dclm-edu-ar-500k": {
-    "downloads": 113,
+    "downloads": 118,
     "likes": 0,
     "lastModified": "2026-02-01",
     "license": "cc-by-4.0"
   },
   "datasets/SultanR/dclm-pro-arabic": {
-    "downloads": 237,
+    "downloads": 206,
     "likes": 0,
     "lastModified": "2026-08-17"
   },
   "datasets/SultanR/fineweb-edu-arabic": {
-    "downloads": 559,
+    "downloads": 585,
     "likes": 2,
     "lastModified": "2026-08-17"
   },
   "datasets/SultanR/finewiki-ar-checked": {
-    "downloads": 169,
+    "downloads": 173,
     "likes": 0,
     "lastModified": "2026-08-17",
     "license": "cc-by-sa-4.0"
   },
   "datasets/SultanR/nemotron-mc-en-ar-midtrain": {
-    "downloads": 308,
+    "downloads": 337,
     "likes": 0,
     "lastModified": "2026-08-17"
   },
   "datasets/SultanR/nemotron-r1-en-ar-midtrain": {
-    "downloads": 504,
+    "downloads": 494,
     "likes": 1,
     "lastModified": "2026-08-17"
   },
   "datasets/SultanR/openresearcher-corpus-ar": {
-    "downloads": 233,
+    "downloads": 253,
     "likes": 0,
     "lastModified": "2026-08-17"
   },
   "datasets/SultanR/openthoughts3-en-ar-midtrain": {
-    "downloads": 335,
+    "downloads": 366,
     "likes": 0,
     "lastModified": "2026-08-17"
   },
   "datasets/SultanR/smolkalam": {
-    "downloads": 845,
+    "downloads": 1090,
     "likes": 0,
     "lastModified": "2025-12-01"
   },
   "datasets/SultanR/ultradata-math-qa-ar": {
-    "downloads": 7613,
+    "downloads": 7729,
     "likes": 0,
     "lastModified": "2026-08-17",
     "license": "apache-2.0"
   },
   "datasets/SultanR/ultradata-math-textbook-exercise-ar": {
-    "downloads": 803,
+    "downloads": 879,
     "likes": 0,
     "lastModified": "2026-08-17",
     "license": "apache-2.0"
   },
   "datasets/THIQAH-RD/ALARB": {
-    "downloads": 385,
+    "downloads": 384,
     "likes": 8,
     "lastModified": "2025-10-15",
     "license": "apache-2.0"
@@ -5230,13 +5230,13 @@
     "lastModified": "2025-01-02"
   },
   "datasets/Tamazight-NLP/TAWNZA_TIFINAGH_ARABIC_DATASET": {
-    "downloads": 68,
+    "downloads": 69,
     "likes": 8,
     "lastModified": "2026-04-20",
     "license": "cc-by-4.0"
   },
   "datasets/Tamazight-NLP/Tamazight-Speech-to-Arabic-Text": {
-    "downloads": 156,
+    "downloads": 166,
     "likes": 8,
     "lastModified": "2025-03-29"
   },
@@ -5247,75 +5247,75 @@
     "license": "cc-by-4.0"
   },
   "datasets/TheRealOKAI/muharaf-public-pages": {
-    "downloads": 172,
+    "downloads": 285,
     "likes": 7,
     "lastModified": "2025-12-01",
     "license": "mit"
   },
   "datasets/TheSeniorTeam/Arabic_Manuscript_Collection_Dataset": {
-    "downloads": 1797,
+    "downloads": 1367,
     "likes": 1,
     "lastModified": "2026-09-12",
     "license": "mixed-per-subset"
   },
   "datasets/TigreGotico/arabic-dialects-gold20": {
-    "downloads": 4278,
+    "downloads": 4113,
     "likes": 0,
     "lastModified": "2026-07-20",
     "license": "cc-by-4.0"
   },
   "datasets/TigreGotico/arabic-dialects-gold20-code-switch": {
-    "downloads": 243,
+    "downloads": 262,
     "likes": 0,
     "lastModified": "2026-07-20",
     "license": "cc-by-4.0"
   },
   "datasets/TigreGotico/arabic-stem-lexicon": {
-    "downloads": 22387,
+    "downloads": 19188,
     "likes": 0,
     "lastModified": "2026-07-14",
     "license": "cc-by-4.0"
   },
   "datasets/TuwaiqAcademy/AISA-ArabicFC": {
-    "downloads": 122,
+    "downloads": 121,
     "likes": 8,
     "lastModified": "2026-07-25",
     "license": "apache-2.0"
   },
   "datasets/U4RASD/Muradif": {
-    "downloads": 41,
+    "downloads": 40,
     "likes": 5,
     "lastModified": "2026-07-07",
     "license": "cc-by-sa-4.0"
   },
   "datasets/U4RASD/omar-al-saleh-manuscripts-full": {
-    "downloads": 242,
+    "downloads": 218,
     "likes": 4,
     "lastModified": "2026-04-08",
     "license": "cc-by-4.0"
   },
   "datasets/UBC-NLP/DetoxLLM": {
-    "downloads": 162,
+    "downloads": 163,
     "likes": 1,
     "lastModified": "2024-11-12"
   },
   "datasets/UBC-NLP/EgyHellaSwag": {
-    "downloads": 133,
+    "downloads": 137,
     "likes": 2,
     "lastModified": "2025-11-11"
   },
   "datasets/UBC-NLP/EgyMMLU": {
-    "downloads": 828,
+    "downloads": 838,
     "likes": 0,
     "lastModified": "2025-11-11"
   },
   "datasets/UBC-NLP/Jawaher-benchmark": {
-    "downloads": 174,
+    "downloads": 171,
     "likes": 3,
     "lastModified": "2025-05-27"
   },
   "datasets/UBC-NLP/NADI_2026_ADI20_micro": {
-    "downloads": 792,
+    "downloads": 948,
     "likes": 2,
     "lastModified": "2026-06-16",
     "license": "mit"
@@ -5327,31 +5327,31 @@
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/UBC-NLP/PEARL-LITE": {
-    "downloads": 62,
+    "downloads": 61,
     "likes": 1,
     "lastModified": "2025-10-27",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/UBC-NLP/PEARL-X": {
-    "downloads": 59,
+    "downloads": 58,
     "likes": 3,
     "lastModified": "2025-10-08",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/UBC-NLP/alexandria": {
-    "downloads": 1256,
+    "downloads": 1324,
     "likes": 18,
     "lastModified": "2026-10-26",
     "license": "cc-by-nc-4.0"
   },
   "datasets/UBC-NLP/gazelle_benchmark": {
-    "downloads": 101,
+    "downloads": 97,
     "likes": 9,
     "lastModified": "2024-12-23",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/UBC-NLP/nilechat-arabizi-egy": {
-    "downloads": 218,
+    "downloads": 212,
     "likes": 5,
     "lastModified": "2025-11-11",
     "license": "cc-by-nc-4.0"
@@ -5363,64 +5363,64 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/UBC-NLP/nilechat-fw-edu-egy": {
-    "downloads": 75,
+    "downloads": 110,
     "likes": 4,
     "lastModified": "2025-11-11",
     "license": "cc-by-nc-4.0"
   },
   "datasets/UBC-NLP/nilechat-lhv-egy": {
-    "downloads": 87,
+    "downloads": 73,
     "likes": 4,
     "lastModified": "2025-11-11",
     "license": "cc-by-nc-4.0"
   },
   "datasets/UBC-NLP/nilechat-lhv-mor": {
-    "downloads": 53,
+    "downloads": 36,
     "likes": 3,
     "lastModified": "2025-11-11",
     "license": "cc-by-nc-4.0"
   },
   "datasets/UBC-NLP/orca": {
-    "downloads": 104,
+    "downloads": 106,
     "likes": 10,
     "lastModified": "2023-11-22"
   },
   "datasets/UBC-NLP/palm": {
-    "downloads": 261,
+    "downloads": 262,
     "likes": 23,
     "lastModified": "2025-10-28",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/UBC-NLP/palmx_2025_subtask1_culture": {
-    "downloads": 181,
+    "downloads": 105,
     "likes": 2,
     "lastModified": "2025-10-07"
   },
   "datasets/UBC-NLP/palmx_2025_subtask2_islamic": {
-    "downloads": 74,
+    "downloads": 78,
     "likes": 0,
     "lastModified": "2025-10-07"
   },
   "datasets/Williamsanderson/MedQA-Darija-MultiLingual": {
-    "downloads": 4101,
+    "downloads": 4362,
     "likes": 2,
     "lastModified": "2026-05-06",
     "license": "cc-by-4.0"
   },
   "datasets/WueNLP/belebele-fleurs": {
-    "downloads": 979,
+    "downloads": 944,
     "likes": 10,
     "lastModified": "2024-12-12",
     "license": "cc-by-sa-4.0"
   },
   "datasets/Yasbok/Alpaca_arabic_instruct": {
-    "downloads": 121,
+    "downloads": 122,
     "likes": 27,
     "lastModified": "2024-04-21"
   },
   "datasets/Zaid/metrec": {
-    "downloads": 345,
-    "likes": 9,
+    "downloads": 334,
+    "likes": 4,
     "lastModified": "2024-08-08"
   },
   "datasets/Zainab984/CS461-KESC-Anonymous-Dataset": {
@@ -5429,36 +5429,36 @@
     "lastModified": "2026-10-04"
   },
   "datasets/aamijar/muharaf-public": {
-    "downloads": 913,
+    "downloads": 985,
     "likes": 21,
     "lastModified": "2025-01-24",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/abdeljalilELmajjodi/Atlaset-audio": {
-    "downloads": 62,
+    "downloads": 59,
     "likes": 0,
     "lastModified": "2025-08-02"
   },
   "datasets/abdeljalilELmajjodi/facebook_darija_dataset": {
-    "downloads": 49,
+    "downloads": 50,
     "likes": 6,
     "lastModified": "2024-12-11",
     "license": "apache-2.0"
   },
   "datasets/abdoelsayed/CORU": {
-    "downloads": 5617,
+    "downloads": 6259,
     "likes": 21,
     "lastModified": "2026-11-12",
     "license": "cc-by-4.0"
   },
   "datasets/abdoelsayed/Open-ArabicaQA": {
-    "downloads": 347,
+    "downloads": 355,
     "likes": 9,
     "lastModified": "2024-03-27",
     "license": "mit"
   },
   "datasets/abdullah-alamodi/aqeedah-rag-dataset": {
-    "downloads": 60,
+    "downloads": 68,
     "likes": 3,
     "lastModified": "2025-10-31",
     "license": "mit"
@@ -5469,47 +5469,47 @@
     "lastModified": "2022-03-18"
   },
   "datasets/abnajlae/darija-asr-corpus": {
-    "downloads": 1265,
+    "downloads": 1220,
     "likes": 0,
     "lastModified": "2026-09-07",
     "license": "mit"
   },
   "datasets/aboulesnane/ASLAD-190K": {
-    "downloads": 100,
+    "downloads": 108,
     "likes": 0,
     "lastModified": "2025-09-19",
     "license": "cc-by-4.0"
   },
   "datasets/adiren7/darija_speech_to_text": {
-    "downloads": 561,
+    "downloads": 580,
     "likes": 11,
     "lastModified": "2024-08-11",
     "license": "apache-2.0"
   },
   "datasets/adiren7/darija_to_french_speech_to_text": {
-    "downloads": 42,
+    "downloads": 44,
     "likes": 6,
     "lastModified": "2025-02-16",
     "license": "apache-2.0"
   },
   "datasets/adlbh/MizanQA-v0": {
-    "downloads": 57,
+    "downloads": 58,
     "likes": 1,
     "lastModified": "2025-08-22"
   },
   "datasets/afaskar/Aqar.fm-Saudi-Real-Estate-Listings": {
-    "downloads": 250,
+    "downloads": 249,
     "likes": 3,
     "lastModified": "2026-01-02",
     "license": "cc-by-4.0"
   },
   "datasets/ahishamm/QURANICWhisperDataset": {
-    "downloads": 238,
+    "downloads": 233,
     "likes": 6,
     "lastModified": "2024-04-02"
   },
   "datasets/ahmedheakl/arabic_khatt": {
-    "downloads": 20,
+    "downloads": 27,
     "likes": 3,
     "lastModified": "2024-10-29"
   },
@@ -5525,13 +5525,13 @@
     "lastModified": "2024-05-20"
   },
   "datasets/akhooli/arabic-triplets-1m-curated-sims-len": {
-    "downloads": 71,
+    "downloads": 65,
     "likes": 10,
     "lastModified": "2024-07-27",
     "license": "mit"
   },
   "datasets/algerian-nlp/DziriAlign": {
-    "downloads": 104,
+    "downloads": 107,
     "likes": 1,
     "lastModified": "2026-11-18",
     "license": "mit"
@@ -5549,19 +5549,19 @@
     "license": "apache-2.0"
   },
   "datasets/alielfilali01/Arabic_guanaco_oasst1": {
-    "downloads": 76,
+    "downloads": 82,
     "likes": 8,
     "lastModified": "2023-06-12",
     "license": "apache-2.0"
   },
   "datasets/alielfilali01/Darija-Stories-Dataset": {
-    "downloads": 96,
+    "downloads": 91,
     "likes": 10,
     "lastModified": "2023-07-29",
     "license": "cc-by-nc-4.0"
   },
   "datasets/alielfilali01/Hindawi-Books-dataset": {
-    "downloads": 551,
+    "downloads": 588,
     "likes": 15,
     "lastModified": "2023-08-03",
     "license": "cc-by-nc-4.0"
@@ -5578,13 +5578,13 @@
     "license": "apache-2.0"
   },
   "datasets/alwalid54321/Arabic_Poems": {
-    "downloads": 129,
+    "downloads": 142,
     "likes": 3,
     "lastModified": "2024-06-16",
     "license": "gpl-2.0"
   },
   "datasets/ameer4wisam/iraqi-arabic-sales-dialogue-dataset": {
-    "downloads": 630,
+    "downloads": 617,
     "likes": 0,
     "lastModified": "2026-07-30",
     "license": "cc-by-4.0"
@@ -5595,19 +5595,19 @@
     "lastModified": "2025-01-13"
   },
   "datasets/amrosama/al-kawakib-magazine-ocr": {
-    "downloads": 547,
+    "downloads": 529,
     "likes": 3,
     "lastModified": "2026-07-25",
     "license": "cc-by-4.0"
   },
   "datasets/amrosama/al-lataif-al-musawwara-magazine-ocr": {
-    "downloads": 368,
+    "downloads": 379,
     "likes": 8,
     "lastModified": "2026-07-25",
     "license": "cc-by-4.0"
   },
   "datasets/amrykytt57/arabic-chat-llm-data": {
-    "downloads": 1597,
+    "downloads": 1155,
     "likes": 1,
     "lastModified": "2026-10-01"
   },
@@ -5617,18 +5617,18 @@
     "lastModified": "2025-04-27"
   },
   "datasets/apple/mkqa": {
-    "downloads": 2441,
-    "likes": 46,
+    "downloads": 2340,
+    "likes": 45,
     "lastModified": "2024-01-18",
     "license": "cc-by-3.0"
   },
   "datasets/arbml/A7ta": {
-    "downloads": 24,
+    "downloads": 22,
     "likes": 0,
     "lastModified": "2024-02-26"
   },
   "datasets/arbml/ADPBC": {
-    "downloads": 20,
+    "downloads": 25,
     "likes": 0,
     "lastModified": "2024-04-14"
   },
@@ -5638,67 +5638,67 @@
     "lastModified": "2022-10-31"
   },
   "datasets/arbml/AKEC": {
-    "downloads": 14,
+    "downloads": 18,
     "likes": 0,
     "lastModified": "2022-11-02"
   },
   "datasets/arbml/ALA_LC_Romanization": {
-    "downloads": 21,
+    "downloads": 25,
     "likes": 0,
     "lastModified": "2022-10-22"
   },
   "datasets/arbml/AMCD": {
-    "downloads": 58,
+    "downloads": 67,
     "likes": 0,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/ANAD": {
-    "downloads": 33,
+    "downloads": 37,
     "likes": 0,
     "lastModified": "2022-10-31"
   },
   "datasets/arbml/ANETAC": {
-    "downloads": 50,
+    "downloads": 51,
     "likes": 0,
     "lastModified": "2024-03-24"
   },
   "datasets/arbml/ANS_stance": {
-    "downloads": 36,
+    "downloads": 47,
     "likes": 0,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/AOC_ALDi": {
-    "downloads": 97,
+    "downloads": 90,
     "likes": 0,
     "lastModified": "2024-03-23"
   },
   "datasets/arbml/APCD": {
-    "downloads": 157,
+    "downloads": 184,
     "likes": 2,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/APCDv2": {
-    "downloads": 73,
+    "downloads": 83,
     "likes": 0,
     "lastModified": "2024-07-14"
   },
   "datasets/arbml/AQAD": {
-    "downloads": 53,
+    "downloads": 58,
     "likes": 4,
     "lastModified": "2022-10-14"
   },
   "datasets/arbml/AQMAR": {
-    "downloads": 32,
+    "downloads": 39,
     "likes": 0,
     "lastModified": "2024-07-20"
   },
   "datasets/arbml/AQQAC": {
-    "downloads": 23,
+    "downloads": 27,
     "likes": 0,
     "lastModified": "2024-05-10"
   },
   "datasets/arbml/AQweets": {
-    "downloads": 34,
+    "downloads": 33,
     "likes": 0,
     "lastModified": "2024-05-10"
   },
@@ -5708,67 +5708,67 @@
     "lastModified": "2022-10-07"
   },
   "datasets/arbml/ASKFM": {
-    "downloads": 32,
+    "downloads": 49,
     "likes": 1,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/ASTD": {
-    "downloads": 251,
+    "downloads": 189,
     "likes": 2,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/AT_ODSTA": {
-    "downloads": 30,
+    "downloads": 23,
     "likes": 0,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/AlRiyadh_Newspaper_Covid": {
-    "downloads": 30,
+    "downloads": 35,
     "likes": 0,
     "lastModified": "2022-10-14"
   },
   "datasets/arbml/ArCorona": {
-    "downloads": 23,
+    "downloads": 19,
     "likes": 0,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/ArCovidVac": {
-    "downloads": 35,
+    "downloads": 37,
     "likes": 0,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/ArEntail": {
-    "downloads": 141,
+    "downloads": 107,
     "likes": 1,
     "lastModified": "2024-05-04"
   },
   "datasets/arbml/ArQuAD": {
-    "downloads": 38,
+    "downloads": 39,
     "likes": 0,
     "lastModified": "2024-05-04"
   },
   "datasets/arbml/ArSAS": {
-    "downloads": 224,
+    "downloads": 218,
     "likes": 1,
     "lastModified": "2022-10-15"
   },
   "datasets/arbml/ArSL21L": {
-    "downloads": 44,
+    "downloads": 75,
     "likes": 0,
     "lastModified": "2024-04-07"
   },
   "datasets/arbml/ArSarcasMoji": {
-    "downloads": 40,
+    "downloads": 52,
     "likes": 1,
     "lastModified": "2024-03-17"
   },
   "datasets/arbml/ArSarcasm_v2": {
-    "downloads": 196,
+    "downloads": 177,
     "likes": 0,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/ArSenL": {
-    "downloads": 29,
+    "downloads": 31,
     "likes": 0,
     "lastModified": "2022-10-26"
   },
@@ -5778,7 +5778,7 @@
     "lastModified": "2024-07-14"
   },
   "datasets/arbml/AraSenCorpus": {
-    "downloads": 26,
+    "downloads": 21,
     "likes": 0,
     "lastModified": "2022-10-30"
   },
@@ -5788,17 +5788,17 @@
     "lastModified": "2024-04-14"
   },
   "datasets/arbml/AraSum": {
-    "downloads": 76,
+    "downloads": 83,
     "likes": 0,
     "lastModified": "2024-07-15"
   },
   "datasets/arbml/ArabicDEv2": {
-    "downloads": 11,
+    "downloads": 12,
     "likes": 0,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/ArabicTE": {
-    "downloads": 20,
+    "downloads": 24,
     "likes": 0,
     "lastModified": "2024-07-15"
   },
@@ -5808,27 +5808,27 @@
     "lastModified": "2024-07-14"
   },
   "datasets/arbml/Arabic_Hate_Speech": {
-    "downloads": 125,
+    "downloads": 121,
     "likes": 8,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/Arabic_Literature": {
-    "downloads": 75,
+    "downloads": 87,
     "likes": 3,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/Arabic_Named_Entities": {
-    "downloads": 27,
+    "downloads": 29,
     "likes": 0,
     "lastModified": "2022-11-05"
   },
   "datasets/arbml/Arabic_News": {
-    "downloads": 120,
+    "downloads": 124,
     "likes": 2,
     "lastModified": "2022-10-26"
   },
   "datasets/arbml/Arabic_News_Tweets": {
-    "downloads": 34,
+    "downloads": 48,
     "likes": 0,
     "lastModified": "2022-10-25"
   },
@@ -5838,57 +5838,57 @@
     "lastModified": "2022-10-05"
   },
   "datasets/arbml/Arabic_RC_AQA": {
-    "downloads": 27,
+    "downloads": 32,
     "likes": 1,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/Arabic_Sentiment_Twitter_Corpus": {
-    "downloads": 129,
+    "downloads": 130,
     "likes": 2,
     "lastModified": "2024-03-30"
   },
   "datasets/arbml/Arabic_Stories_Corpus": {
-    "downloads": 92,
+    "downloads": 96,
     "likes": 3,
     "lastModified": "2022-10-25"
   },
   "datasets/arbml/Arabizi_Transliteration": {
-    "downloads": 240,
+    "downloads": 208,
     "likes": 2,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/Arbic-satire-dataset": {
-    "downloads": 43,
+    "downloads": 65,
     "likes": 1,
     "lastModified": "2024-03-17"
   },
   "datasets/arbml/Author_Attribution_Tweets": {
-    "downloads": 33,
+    "downloads": 51,
     "likes": 0,
     "lastModified": "2022-10-21"
   },
   "datasets/arbml/AutoTweet": {
-    "downloads": 28,
+    "downloads": 34,
     "likes": 0,
     "lastModified": "2024-03-31"
   },
   "datasets/arbml/AyaTEC": {
-    "downloads": 21,
+    "downloads": 34,
     "likes": 0,
     "lastModified": "2024-04-14"
   },
   "datasets/arbml/BAVED": {
-    "downloads": 51,
+    "downloads": 43,
     "likes": 0,
     "lastModified": "2022-11-01"
   },
   "datasets/arbml/BRAD": {
-    "downloads": 390,
+    "downloads": 271,
     "likes": 3,
     "lastModified": "2022-10-14"
   },
   "datasets/arbml/CALLHOME": {
-    "downloads": 39,
+    "downloads": 35,
     "likes": 0,
     "lastModified": "2024-04-14"
   },
@@ -5898,22 +5898,22 @@
     "lastModified": "2022-10-31"
   },
   "datasets/arbml/CAYLOU": {
-    "downloads": 28,
+    "downloads": 20,
     "likes": 0,
     "lastModified": "2022-10-21"
   },
   "datasets/arbml/CBT": {
-    "downloads": 36,
+    "downloads": 28,
     "likes": 0,
     "lastModified": "2024-05-04"
   },
   "datasets/arbml/CEAP": {
-    "downloads": 14,
+    "downloads": 22,
     "likes": 1,
     "lastModified": "2022-10-26"
   },
   "datasets/arbml/CIDAR": {
-    "downloads": 3281,
+    "downloads": 3245,
     "likes": 57,
     "lastModified": "2025-07-01",
     "license": "apache-2.0"
@@ -5925,113 +5925,113 @@
     "license": "apache-2.0"
   },
   "datasets/arbml/CIDAR-MCQ-100": {
-    "downloads": 77,
+    "downloads": 80,
     "likes": 4,
     "lastModified": "2024-04-02",
     "license": "apache-2.0"
   },
   "datasets/arbml/CLEANANERCorp": {
-    "downloads": 25,
+    "downloads": 32,
     "likes": 1,
     "lastModified": "2024-06-23"
   },
   "datasets/arbml/COVID_FAES_ar": {
-    "downloads": 11,
+    "downloads": 27,
     "likes": 0,
     "lastModified": "2022-10-26"
   },
   "datasets/arbml/CTAB": {
-    "downloads": 24,
+    "downloads": 25,
     "likes": 0,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/Comparable_Wikipedia": {
-    "downloads": 32,
+    "downloads": 36,
     "likes": 0,
     "lastModified": "2022-11-02"
   },
   "datasets/arbml/CoronaVirus": {
-    "downloads": 56,
+    "downloads": 45,
     "likes": 0,
     "lastModified": "2024-03-31"
   },
   "datasets/arbml/DART": {
-    "downloads": 67,
+    "downloads": 63,
     "likes": 0,
     "lastModified": "2024-03-31"
   },
   "datasets/arbml/DAWQAS": {
-    "downloads": 39,
+    "downloads": 42,
     "likes": 1,
     "lastModified": "2022-10-21"
   },
   "datasets/arbml/DataSet_Arabic_Classification": {
-    "downloads": 67,
+    "downloads": 68,
     "likes": 1,
     "lastModified": "2022-10-31"
   },
   "datasets/arbml/Disease_NER": {
-    "downloads": 30,
+    "downloads": 34,
     "likes": 0,
     "lastModified": "2024-07-20"
   },
   "datasets/arbml/Document_Classification": {
-    "downloads": 33,
+    "downloads": 39,
     "likes": 0,
     "lastModified": "2022-10-29"
   },
   "datasets/arbml/Dvoice": {
-    "downloads": 68,
+    "downloads": 67,
     "likes": 1,
     "lastModified": "2022-12-03"
   },
   "datasets/arbml/Egyptial_Gulf_Twitter_Dataset": {
-    "downloads": 45,
+    "downloads": 55,
     "likes": 2,
     "lastModified": "2024-04-07"
   },
   "datasets/arbml/ElecMorocco": {
-    "downloads": 38,
+    "downloads": 32,
     "likes": 0,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/FloDusTA_Dust_Storm": {
-    "downloads": 11,
+    "downloads": 17,
     "likes": 0,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/Hadith": {
-    "downloads": 38,
+    "downloads": 43,
     "likes": 3,
     "lastModified": "2022-10-24"
   },
   "datasets/arbml/Hijja2": {
-    "downloads": 52,
+    "downloads": 60,
     "likes": 2,
     "lastModified": "2024-06-21"
   },
   "datasets/arbml/Iraqi_Dialect": {
-    "downloads": 67,
+    "downloads": 63,
     "likes": 2,
     "lastModified": "2022-10-15"
   },
   "datasets/arbml/KSUCCA": {
-    "downloads": 41,
+    "downloads": 45,
     "likes": 1,
     "lastModified": "2022-10-26"
   },
   "datasets/arbml/KalamDZ": {
-    "downloads": 22,
+    "downloads": 21,
     "likes": 0,
     "lastModified": "2022-11-01"
   },
   "datasets/arbml/Keyphrase_Extraction": {
-    "downloads": 30,
+    "downloads": 36,
     "likes": 0,
     "lastModified": "2022-11-02"
   },
   "datasets/arbml/LK_Hadith": {
-    "downloads": 77,
+    "downloads": 67,
     "likes": 10,
     "lastModified": "2022-10-23"
   },
@@ -6041,27 +6041,27 @@
     "lastModified": "2022-10-21"
   },
   "datasets/arbml/Lebanon_Uprising_Arabic_Tweets": {
-    "downloads": 187,
+    "downloads": 193,
     "likes": 0,
     "lastModified": "2024-05-10"
   },
   "datasets/arbml/MArSum": {
-    "downloads": 17,
+    "downloads": 33,
     "likes": 1,
     "lastModified": "2022-10-14"
   },
   "datasets/arbml/MPOLD": {
-    "downloads": 34,
+    "downloads": 32,
     "likes": 0,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/MSAC": {
-    "downloads": 34,
+    "downloads": 37,
     "likes": 0,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/Maknuune": {
-    "downloads": 58,
+    "downloads": 56,
     "likes": 0,
     "lastModified": "2024-04-07"
   },
@@ -6071,47 +6071,47 @@
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/MedicalCorpus": {
-    "downloads": 24,
+    "downloads": 31,
     "likes": 0,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/Merged_Arabic_Corpus_of_Isolated_Words": {
-    "downloads": 27,
+    "downloads": 31,
     "likes": 0,
     "lastModified": "2024-04-07"
   },
   "datasets/arbml/NADA": {
-    "downloads": 25,
+    "downloads": 26,
     "likes": 0,
     "lastModified": "2024-03-31"
   },
   "datasets/arbml/NADiA": {
-    "downloads": 69,
+    "downloads": 73,
     "likes": 0,
     "lastModified": "2022-10-31"
   },
   "datasets/arbml/NArabizi": {
-    "downloads": 43,
+    "downloads": 36,
     "likes": 0,
     "lastModified": "2022-10-15"
   },
   "datasets/arbml/Named_Entities_Lexicon": {
-    "downloads": 40,
+    "downloads": 45,
     "likes": 1,
     "lastModified": "2024-07-20"
   },
   "datasets/arbml/NileULex": {
-    "downloads": 37,
+    "downloads": 43,
     "likes": 0,
     "lastModified": "2024-07-21"
   },
   "datasets/arbml/OSACT4_hatespeech": {
-    "downloads": 148,
+    "downloads": 119,
     "likes": 1,
     "lastModified": "2024-07-15"
   },
   "datasets/arbml/OSAC_CNN": {
-    "downloads": 29,
+    "downloads": 31,
     "likes": 1,
     "lastModified": "2024-07-19"
   },
@@ -6121,37 +6121,37 @@
     "lastModified": "2022-11-02"
   },
   "datasets/arbml/PAAD": {
-    "downloads": 31,
+    "downloads": 29,
     "likes": 0,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/PADIC": {
-    "downloads": 164,
+    "downloads": 160,
     "likes": 2,
     "lastModified": "2022-10-21"
   },
   "datasets/arbml/QADI": {
-    "downloads": 166,
+    "downloads": 167,
     "likes": 0,
     "lastModified": "2024-03-31"
   },
   "datasets/arbml/Quran_Hadith": {
-    "downloads": 49,
+    "downloads": 48,
     "likes": 5,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/Religious_Hate_Speech": {
-    "downloads": 33,
+    "downloads": 28,
     "likes": 0,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/Rewayatech": {
-    "downloads": 29,
+    "downloads": 25,
     "likes": 1,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/SAD": {
-    "downloads": 23,
+    "downloads": 25,
     "likes": 0,
     "lastModified": "2022-11-01"
   },
@@ -6161,87 +6161,87 @@
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/SANAD": {
-    "downloads": 324,
+    "downloads": 331,
     "likes": 3,
     "lastModified": "2024-05-07"
   },
   "datasets/arbml/SNAD": {
-    "downloads": 24,
+    "downloads": 29,
     "likes": 1,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/Sanadset": {
-    "downloads": 119,
+    "downloads": 124,
     "likes": 4,
     "lastModified": "2022-10-25"
   },
   "datasets/arbml/Satirical_Fake_News": {
-    "downloads": 36,
+    "downloads": 40,
     "likes": 1,
     "lastModified": "2022-10-15"
   },
   "datasets/arbml/SaudiIrony": {
-    "downloads": 76,
+    "downloads": 73,
     "likes": 3,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/SenZi": {
-    "downloads": 16,
+    "downloads": 14,
     "likes": 0,
     "lastModified": "2022-10-25"
   },
   "datasets/arbml/Senti_Lexicon": {
-    "downloads": 17,
+    "downloads": 22,
     "likes": 0,
     "lastModified": "2024-07-20"
   },
   "datasets/arbml/Sentiment_Lexicons": {
-    "downloads": 33,
+    "downloads": 25,
     "likes": 0,
     "lastModified": "2022-10-14"
   },
   "datasets/arbml/Shami": {
-    "downloads": 134,
+    "downloads": 132,
     "likes": 0,
     "lastModified": "2024-07-14"
   },
   "datasets/arbml/Speech_Commands_Dataset": {
-    "downloads": 84,
+    "downloads": 82,
     "likes": 1,
     "lastModified": "2022-11-01"
   },
   "datasets/arbml/Sudanese_Dialect_Tweet": {
-    "downloads": 87,
+    "downloads": 89,
     "likes": 2,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/Sudanese_Dialect_Tweet_Tele": {
-    "downloads": 72,
+    "downloads": 82,
     "likes": 1,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/TALAA": {
-    "downloads": 21,
+    "downloads": 30,
     "likes": 0,
     "lastModified": "2022-10-24"
   },
   "datasets/arbml/TArC": {
-    "downloads": 64,
+    "downloads": 70,
     "likes": 1,
     "lastModified": "2024-03-24"
   },
   "datasets/arbml/TEAD": {
-    "downloads": 29,
+    "downloads": 46,
     "likes": 1,
     "lastModified": "2024-03-24"
   },
   "datasets/arbml/TUNIZI": {
-    "downloads": 130,
+    "downloads": 123,
     "likes": 5,
     "lastModified": "2024-03-23"
   },
   "datasets/arbml/TuDiCoI": {
-    "downloads": 32,
+    "downloads": 35,
     "likes": 0,
     "lastModified": "2022-11-03"
   },
@@ -6251,7 +6251,7 @@
     "lastModified": "2024-04-07"
   },
   "datasets/arbml/Twifil": {
-    "downloads": 29,
+    "downloads": 60,
     "likes": 1,
     "lastModified": "2024-03-23"
   },
@@ -6266,7 +6266,7 @@
     "lastModified": "2024-04-07"
   },
   "datasets/arbml/WAW": {
-    "downloads": 22,
+    "downloads": 33,
     "likes": 1,
     "lastModified": "2024-03-31"
   },
@@ -6276,12 +6276,12 @@
     "lastModified": "2022-10-25"
   },
   "datasets/arbml/WikiFANEGazet": {
-    "downloads": 16,
+    "downloads": 15,
     "likes": 0,
     "lastModified": "2024-04-07"
   },
   "datasets/arbml/acqad_multihop": {
-    "downloads": 264,
+    "downloads": 365,
     "likes": 0,
     "lastModified": "2024-04-07"
   },
@@ -6291,12 +6291,12 @@
     "lastModified": "2022-11-16"
   },
   "datasets/arbml/aghlat": {
-    "downloads": 32,
+    "downloads": 42,
     "likes": 1,
     "lastModified": "2024-03-24"
   },
   "datasets/arbml/aljazeera_dialectal_speech": {
-    "downloads": 35,
+    "downloads": 41,
     "likes": 2,
     "lastModified": "2024-04-14"
   },
@@ -6306,52 +6306,52 @@
     "lastModified": "2023-08-11"
   },
   "datasets/arbml/annotated_aoc": {
-    "downloads": 38,
+    "downloads": 43,
     "likes": 0,
     "lastModified": "2024-04-14"
   },
   "datasets/arbml/antcorpus": {
-    "downloads": 21,
+    "downloads": 23,
     "likes": 0,
     "lastModified": "2024-07-15"
   },
   "datasets/arbml/arData": {
-    "downloads": 26,
+    "downloads": 34,
     "likes": 3,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/ara_emotion": {
-    "downloads": 39,
+    "downloads": 38,
     "likes": 1,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/arabic_100k_reviews": {
-    "downloads": 67,
+    "downloads": 85,
     "likes": 1,
     "lastModified": "2024-03-30"
   },
   "datasets/arbml/arabic_spam_ham_twitter": {
-    "downloads": 96,
+    "downloads": 105,
     "likes": 1,
     "lastModified": "2024-07-18"
   },
   "datasets/arbml/ashaar": {
-    "downloads": 658,
+    "downloads": 674,
     "likes": 10,
     "lastModified": "2024-07-14"
   },
   "datasets/arbml/belebele_arabic": {
-    "downloads": 46,
+    "downloads": 45,
     "likes": 3,
     "lastModified": "2023-09-05"
   },
   "datasets/arbml/buisness_corpora": {
-    "downloads": 23,
+    "downloads": 21,
     "likes": 0,
     "lastModified": "2022-10-26"
   },
   "datasets/arbml/comparable_arabizi": {
-    "downloads": 97,
+    "downloads": 95,
     "likes": 0,
     "lastModified": "2024-03-23"
   },
@@ -6361,42 +6361,42 @@
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/dialex": {
-    "downloads": 28,
+    "downloads": 26,
     "likes": 0,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/emoji_sentiment_lexicon": {
-    "downloads": 52,
+    "downloads": 47,
     "likes": 4,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/google_transliteration": {
-    "downloads": 18,
+    "downloads": 32,
     "likes": 0,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/khaleej_2004": {
-    "downloads": 24,
+    "downloads": 34,
     "likes": 0,
     "lastModified": "2024-07-19"
   },
   "datasets/arbml/multilingual_irony": {
-    "downloads": 29,
+    "downloads": 27,
     "likes": 0,
     "lastModified": "2022-10-25"
   },
   "datasets/arbml/news_articles_aljazeera": {
-    "downloads": 33,
+    "downloads": 58,
     "likes": 0,
     "lastModified": "2024-03-30"
   },
   "datasets/arbml/nsurl_2019_task8_train": {
-    "downloads": 19,
+    "downloads": 26,
     "likes": 0,
     "lastModified": "2024-04-26"
   },
   "datasets/arbml/offensive_language_arabic": {
-    "downloads": 58,
+    "downloads": 50,
     "likes": 0,
     "lastModified": "2024-04-14"
   },
@@ -6406,37 +6406,37 @@
     "lastModified": "2023-08-15"
   },
   "datasets/arbml/osact5_hatespeech": {
-    "downloads": 90,
+    "downloads": 80,
     "likes": 0,
     "lastModified": "2024-05-13"
   },
   "datasets/arbml/quran_uthmani": {
-    "downloads": 79,
+    "downloads": 86,
     "likes": 3,
     "lastModified": "2022-11-03"
   },
   "datasets/arbml/root_extraction_vaidation": {
-    "downloads": 10,
+    "downloads": 23,
     "likes": 1,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/sudanese_dialect_speech": {
-    "downloads": 114,
+    "downloads": 113,
     "likes": 7,
     "lastModified": "2022-12-04"
   },
   "datasets/arbml/tashkeelav2": {
-    "downloads": 120,
+    "downloads": 105,
     "likes": 6,
     "lastModified": "2023-04-09"
   },
   "datasets/arbml/tweets_infectious_diseases": {
-    "downloads": 15,
+    "downloads": 19,
     "likes": 0,
     "lastModified": "2022-10-23"
   },
   "datasets/arbml/twitter_flood_detection": {
-    "downloads": 35,
+    "downloads": 37,
     "likes": 1,
     "lastModified": "2022-11-03"
   },
@@ -6446,28 +6446,28 @@
     "lastModified": "2024-03-17"
   },
   "datasets/arcee-globe/Arabic_MMLU-10percent": {
-    "downloads": 666,
+    "downloads": 672,
     "likes": 0,
     "lastModified": "2024-08-13"
   },
   "datasets/asas-ai/AraTrust": {
-    "downloads": 535,
+    "downloads": 531,
     "likes": 4,
     "lastModified": "2024-05-07",
     "license": "mit"
   },
   "datasets/asas-ai/ArabGend": {
-    "downloads": 32,
+    "downloads": 37,
     "likes": 0,
     "lastModified": "2024-05-05"
   },
   "datasets/asas-ai/Arabic_WSD_Benchmark": {
-    "downloads": 45,
+    "downloads": 44,
     "likes": 0,
     "lastModified": "2024-05-06"
   },
   "datasets/asas-ai/arabic_punctuation": {
-    "downloads": 84,
+    "downloads": 121,
     "likes": 2,
     "lastModified": "2024-02-12",
     "license": "cc-by-4.0"
@@ -6479,7 +6479,7 @@
     "license": "apache-2.0"
   },
   "datasets/asas-ai/financial_news": {
-    "downloads": 61,
+    "downloads": 62,
     "likes": 2,
     "lastModified": "2023-11-01",
     "license": "apache-2.0"
@@ -6490,13 +6490,13 @@
     "lastModified": "2025-09-16"
   },
   "datasets/atlasia/Atlaset": {
-    "downloads": 209,
+    "downloads": 203,
     "likes": 34,
     "lastModified": "2025-03-31"
   },
   "datasets/atlasia/DODa-audio-dataset": {
-    "downloads": 1131,
-    "likes": 35,
+    "downloads": 1159,
+    "likes": 36,
     "lastModified": "2025-02-07",
     "license": "mit"
   },
@@ -6506,12 +6506,12 @@
     "lastModified": "2025-05-09"
   },
   "datasets/atlasia/Darija_ASR_Bench": {
-    "downloads": 77,
+    "downloads": 76,
     "likes": 2,
     "lastModified": "2025-07-18"
   },
   "datasets/atlasia/Moroccan-Darija-Wiki-Audio-Dataset": {
-    "downloads": 132,
+    "downloads": 133,
     "likes": 18,
     "lastModified": "2025-02-14",
     "license": "cc-by-4.0"
@@ -6523,7 +6523,7 @@
     "license": "cc-by-4.0"
   },
   "datasets/atlasia/MoulSot-Full": {
-    "downloads": 3875,
+    "downloads": 3970,
     "likes": 16,
     "lastModified": "2026-05-05"
   },
@@ -6533,18 +6533,18 @@
     "lastModified": "2024-11-03"
   },
   "datasets/atlasia/TerjamaBench": {
-    "downloads": 191,
+    "downloads": 198,
     "likes": 18,
     "lastModified": "2025-01-19",
     "license": "mit"
   },
   "datasets/atlasia/atlasOCR-data": {
-    "downloads": 142,
+    "downloads": 135,
     "likes": 3,
     "lastModified": "2025-09-16"
   },
   "datasets/atlasia/darija-english-combined": {
-    "downloads": 56,
+    "downloads": 61,
     "likes": 2,
     "lastModified": "2026-07-01"
   },
@@ -6559,23 +6559,23 @@
     "lastModified": "2024-04-25"
   },
   "datasets/atlasia/darija_bible_aligned": {
-    "downloads": 42,
+    "downloads": 38,
     "likes": 3,
     "lastModified": "2025-04-20"
   },
   "datasets/atlasia/darija_english": {
-    "downloads": 242,
+    "downloads": 246,
     "likes": 14,
     "lastModified": "2024-05-16",
     "license": "cc-by-nc-4.0"
   },
   "datasets/atlasia/levantine_dialects": {
-    "downloads": 58,
+    "downloads": 48,
     "likes": 2,
     "lastModified": "2025-01-10"
   },
   "datasets/atlasia/moroccan_darija_domain_classifier_dataset": {
-    "downloads": 47,
+    "downloads": 48,
     "likes": 3,
     "lastModified": "2025-02-14"
   },
@@ -6585,13 +6585,13 @@
     "lastModified": "2024-11-03"
   },
   "datasets/atmaneayoub/jev-ar-bench": {
-    "downloads": 273,
+    "downloads": 263,
     "likes": 2,
     "lastModified": "2026-10-01",
     "license": "cc-by-4.0"
   },
   "datasets/awras/algerian-darija-dictionary-v1": {
-    "downloads": 63,
+    "downloads": 70,
     "likes": 3,
     "lastModified": "2026-07-26",
     "license": "cc-by-4.0"
@@ -6602,47 +6602,47 @@
     "lastModified": "2025-12-27"
   },
   "datasets/aymansharara/IdiomX": {
-    "downloads": 901,
+    "downloads": 899,
     "likes": 2,
     "lastModified": "2026-06-05",
     "license": "mit"
   },
   "datasets/ayoubkirouane/Algerian-Darija": {
-    "downloads": 195,
+    "downloads": 192,
     "likes": 18,
     "lastModified": "2026-04-18",
     "license": "cc-by-4.0"
   },
   "datasets/ayoubkirouane/darija-stt-mix": {
-    "downloads": 266,
+    "downloads": 194,
     "likes": 6,
     "lastModified": "2024-07-18"
   },
   "datasets/badrex/MADIS5-spoken-arabic-dialects": {
-    "downloads": 267,
+    "downloads": 264,
     "likes": 0,
     "lastModified": "2025-06-02"
   },
   "datasets/badrex/arabic-speech-SADA22-Khaliji": {
-    "downloads": 394,
+    "downloads": 381,
     "likes": 5,
     "lastModified": "2025-05-12",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/badrex/arabic-speech-SADA22-MSA": {
-    "downloads": 90,
+    "downloads": 96,
     "likes": 2,
     "lastModified": "2025-05-12",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/bakrianoo/jabarti-llm-dataset": {
-    "downloads": 2695,
-    "likes": 215,
+    "downloads": 2645,
+    "likes": 216,
     "lastModified": "2026-09-23",
     "license": "cc-by-sa-4.0"
   },
   "datasets/bayandashnan/AOSED": {
-    "downloads": 314,
+    "downloads": 311,
     "likes": 0,
     "lastModified": "2026-08-03",
     "license": "cc-by-nc-sa-4.0"
@@ -6653,18 +6653,18 @@
     "lastModified": "2023-01-02"
   },
   "datasets/beetleware/arabic-reasoning-dataset-logic": {
-    "downloads": 73,
+    "downloads": 80,
     "likes": 14,
     "lastModified": "2025-05-21",
     "license": "mit"
   },
   "datasets/benhachem/KHATT": {
-    "downloads": 261,
+    "downloads": 273,
     "likes": 8,
     "lastModified": "2024-11-25"
   },
   "datasets/bigIR/ar_cov19": {
-    "downloads": 210,
+    "downloads": 205,
     "likes": 5,
     "lastModified": "2023-09-19"
   },
@@ -6681,19 +6681,19 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/calfa-ai/RASAM-1": {
-    "downloads": 436,
+    "downloads": 441,
     "likes": 3,
     "lastModified": "2026-09-11",
     "license": "apache-2.0"
   },
   "datasets/calfa-ai/baybars": {
-    "downloads": 380,
+    "downloads": 382,
     "likes": 3,
     "lastModified": "2026-09-11",
     "license": "etalab-2.0"
   },
   "datasets/castorini/mr-tydi": {
-    "downloads": 2714,
+    "downloads": 5076,
     "likes": 24,
     "lastModified": "2022-10-12",
     "license": "apache-2.0"
@@ -6704,13 +6704,13 @@
     "lastModified": "2024-05-20"
   },
   "datasets/community-datasets/journalists_questions": {
-    "downloads": 210,
-    "likes": 6,
+    "downloads": 224,
+    "likes": 0,
     "lastModified": "2024-06-26"
   },
   "datasets/community-datasets/oclar": {
-    "downloads": 193,
-    "likes": 7,
+    "downloads": 194,
+    "likes": 1,
     "lastModified": "2024-06-26"
   },
   "datasets/context212/context212-alhazen-ocr": {
@@ -6720,30 +6720,30 @@
     "license": "cc-by-4.0"
   },
   "datasets/d12o6aa/ArabGuard-Egyptian-V1": {
-    "downloads": 111,
-    "likes": 5,
+    "downloads": 130,
+    "likes": 6,
     "lastModified": "2026-03-09",
     "license": "apache-2.0"
   },
   "datasets/data-is-better-together/dibt-prompt-translation-for-arabic": {
-    "downloads": 14,
+    "downloads": 24,
     "likes": 3,
     "lastModified": "2024-03-21"
   },
   "datasets/dataflare/egypt-legal-corpus": {
-    "downloads": 233,
+    "downloads": 230,
     "likes": 6,
     "lastModified": "2026-01-19",
     "license": "mit"
   },
   "datasets/datahiveai/arabic-multidialect-emotional-speech-demo": {
-    "downloads": 238,
+    "downloads": 242,
     "likes": 4,
     "lastModified": "2026-05-07",
     "license": "cc-by-nc-4.0"
   },
   "datasets/dev-ahmedhany/everyayah-wav": {
-    "downloads": 1007,
+    "downloads": 958,
     "likes": 1,
     "lastModified": "2026-05-30",
     "license": "cc0-1.0"
@@ -6761,48 +6761,48 @@
     "license": "cc-by-4.0"
   },
   "datasets/drelhaj/Arabic-Dialects": {
-    "downloads": 339,
+    "downloads": 344,
     "likes": 4,
     "lastModified": "2025-11-28",
     "license": "cc-by-4.0"
   },
   "datasets/drelhaj/EASC": {
-    "downloads": 121,
+    "downloads": 136,
     "likes": 0,
     "lastModified": "2025-11-28",
     "license": "cc-by-4.0"
   },
   "datasets/drelhaj/Habibi": {
-    "downloads": 159,
+    "downloads": 161,
     "likes": 1,
     "lastModified": "2025-11-28",
     "license": "cc-by-4.0"
   },
   "datasets/drelhaj/MCWC": {
-    "downloads": 34,
+    "downloads": 35,
     "likes": 0,
     "lastModified": "2025-11-27",
     "license": "cc-by-nc-4.0"
   },
   "datasets/drelhaj/Tarab": {
-    "downloads": 342,
+    "downloads": 365,
     "likes": 6,
     "lastModified": "2026-02-25",
     "license": "cc-by-4.0"
   },
   "datasets/dru-ac/ArBNTopic": {
-    "downloads": 97,
+    "downloads": 109,
     "likes": 3,
     "lastModified": "2023-10-17"
   },
   "datasets/dru-ac/ArSRED": {
-    "downloads": 82,
+    "downloads": 80,
     "likes": 1,
     "lastModified": "2025-03-26",
     "license": "cc-by-sa-4.0"
   },
   "datasets/eabayed/EmiratiDialictShowsAudioTranscription": {
-    "downloads": 271,
+    "downloads": 290,
     "likes": 4,
     "lastModified": "2022-05-30",
     "license": "afl-3.0"
@@ -6820,47 +6820,47 @@
     "license": "cc-by-4.0"
   },
   "datasets/ehabnegm/100-hour-Egyptian-dataset-single-speaker": {
-    "downloads": 126526,
+    "downloads": 98019,
     "likes": 17,
     "lastModified": "2026-08-07",
     "license": "cc-by-nc-4.0"
   },
   "datasets/ehabnegm/masri-podcast-300h-egyptian-tts": {
-    "downloads": 450,
+    "downloads": 448,
     "likes": 5,
     "lastModified": "2026-09-07",
     "license": "cc-by-nc-4.0"
   },
   "datasets/elsayedissa/AFAD-MSA": {
-    "downloads": 191,
+    "downloads": 190,
     "likes": 0,
     "lastModified": "2026-07-10"
   },
   "datasets/emotone-ar-cicling2017/emotone_ar": {
-    "downloads": 208,
+    "downloads": 209,
     "likes": 14,
     "lastModified": "2024-08-08"
   },
   "datasets/evageon/IADD": {
-    "downloads": 183,
+    "downloads": 179,
     "likes": 5,
     "lastModified": "2022-01-29",
     "license": "cc-by-4.0"
   },
   "datasets/facebook/2M-Belebele": {
-    "downloads": 1700,
+    "downloads": 1896,
     "likes": 13,
     "lastModified": "2024-12-17",
     "license": "cc-by-sa-4.0"
   },
   "datasets/facebook/covost2": {
-    "downloads": 751,
+    "downloads": 1048,
     "likes": 52,
     "lastModified": "2024-01-18",
     "license": "cc-by-nc-4.0"
   },
   "datasets/facebook/mlqa": {
-    "downloads": 4006,
+    "downloads": 4191,
     "likes": 45,
     "lastModified": "2024-01-18",
     "license": "cc-by-sa-3.0"
@@ -6877,36 +6877,36 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/faisalq/SFC-mini": {
-    "downloads": 179,
+    "downloads": 180,
     "likes": 2,
     "lastModified": "2024-05-08",
     "license": "cc-by-nc-4.0"
   },
   "datasets/faisalq/STMC": {
-    "downloads": 15,
+    "downloads": 16,
     "likes": 0,
     "lastModified": "2024-05-08",
     "license": "cc-by-nc-4.0"
   },
   "datasets/fatihburakkaragoz/anadolu-ocr-corpus": {
-    "downloads": 60,
+    "downloads": 56,
     "likes": 4,
     "lastModified": "2026-05-12"
   },
   "datasets/fawazahmed0/hadith-data": {
-    "downloads": 143,
+    "downloads": 153,
     "likes": 9,
     "lastModified": "2024-10-30",
     "license": "cc0-1.0"
   },
   "datasets/fbougares/TEDxTN": {
-    "downloads": 271,
+    "downloads": 275,
     "likes": 13,
     "lastModified": "2025-11-27",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/fbougares/tsac": {
-    "downloads": 220,
+    "downloads": 219,
     "likes": 3,
     "lastModified": "2024-01-18",
     "license": "lgpl-3.0"
@@ -6924,42 +6924,42 @@
     "license": "apache-2.0"
   },
   "datasets/fr3on/egyptian-dialogue": {
-    "downloads": 223,
+    "downloads": 225,
     "likes": 9,
     "lastModified": "2025-12-22",
     "license": "cc-by-4.0"
   },
   "datasets/freococo/ocr_arabic_books": {
-    "downloads": 2505,
+    "downloads": 2842,
     "likes": 6,
     "lastModified": "2026-07-09",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/freococo/quran_multilingual_parallel": {
-    "downloads": 110,
+    "downloads": 112,
     "likes": 5,
     "lastModified": "2025-05-30",
     "license": "mit"
   },
   "datasets/freococo/synth_shamela_ocr_arabic_books": {
-    "downloads": 544,
+    "downloads": 525,
     "likes": 3,
     "lastModified": "2026-07-13",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/geeeezx/egyptian-arabic-400k": {
-    "downloads": 317,
+    "downloads": 322,
     "likes": 4,
     "lastModified": "2025-08-10"
   },
   "datasets/gfbati/Ten2Zero": {
-    "downloads": 196,
+    "downloads": 254,
     "likes": 1,
     "lastModified": "2023-10-20",
     "license": "cc-by-4.0"
   },
   "datasets/gfbati/alfloos": {
-    "downloads": 35,
+    "downloads": 38,
     "likes": 1,
     "lastModified": "2025-09-06",
     "license": "creativeml-openrail-m"
@@ -6971,42 +6971,42 @@
     "license": "apache-2.0"
   },
   "datasets/google/xquad": {
-    "downloads": 9721,
+    "downloads": 9250,
     "likes": 42,
     "lastModified": "2024-01-04",
     "license": "cc-by-sa-4.0"
   },
   "datasets/gsarti/flores_101": {
-    "downloads": 2481,
+    "downloads": 2841,
     "likes": 35,
     "lastModified": "2022-10-27",
     "license": "cc-by-sa-4.0"
   },
   "datasets/gurgutan/sunnah_ar_en_dataset": {
-    "downloads": 99,
+    "downloads": 100,
     "likes": 4,
     "lastModified": "2025-03-13",
     "license": "mit"
   },
   "datasets/guymorlan/levanti": {
-    "downloads": 181,
+    "downloads": 196,
     "likes": 11,
     "lastModified": "2026-11-17",
     "license": "cc-by-sa-4.0"
   },
   "datasets/hadyelsahar/ar_res_reviews": {
-    "downloads": 476,
+    "downloads": 469,
     "likes": 8,
     "lastModified": "2024-01-09"
   },
   "datasets/halabi2016/arabic_speech_corpus": {
-    "downloads": 548,
+    "downloads": 562,
     "likes": 37,
     "lastModified": "2024-08-14",
     "license": "cc-by-4.0"
   },
   "datasets/hammh0a/AraLingBench": {
-    "downloads": 124,
+    "downloads": 125,
     "likes": 12,
     "lastModified": "2025-11-19"
   },
@@ -7028,18 +7028,18 @@
     "lastModified": "2026-03-26"
   },
   "datasets/hassan-IA/hassaniya-stories-ocr": {
-    "downloads": 44,
+    "downloads": 41,
     "likes": 4,
     "lastModified": "2026-06-01"
   },
   "datasets/herwoww/arabic_xvector_embeddings": {
-    "downloads": 198,
+    "downloads": 224,
     "likes": 5,
     "lastModified": "2024-05-13",
     "license": "mit"
   },
   "datasets/hozifa1/islamic-scholars-prosopography": {
-    "downloads": 83,
+    "downloads": 81,
     "likes": 0,
     "lastModified": "2026-09-07",
     "license": "cc-by-4.0"
@@ -7050,25 +7050,25 @@
     "lastModified": "2026-09-03"
   },
   "datasets/hsseinmz/arcd": {
-    "downloads": 752,
+    "downloads": 737,
     "likes": 12,
     "lastModified": "2024-01-09",
     "license": "mit"
   },
   "datasets/humain-ai/AraIFEval": {
-    "downloads": 121,
+    "downloads": 125,
     "likes": 1,
     "lastModified": "2025-09-17",
     "license": "apache-2.0"
   },
   "datasets/humain-ai/AraMath": {
-    "downloads": 124,
+    "downloads": 134,
     "likes": 1,
     "lastModified": "2025-09-17",
     "license": "apache-2.0"
   },
   "datasets/humain-ai/AraPro": {
-    "downloads": 97,
+    "downloads": 98,
     "likes": 3,
     "lastModified": "2025-09-17"
   },
@@ -7088,7 +7088,7 @@
     "lastModified": "2025-10-16"
   },
   "datasets/humain-ai/LC-Eval": {
-    "downloads": 120,
+    "downloads": 125,
     "likes": 2,
     "lastModified": "2025-09-15"
   },
@@ -7098,43 +7098,43 @@
     "lastModified": "2026-12-01"
   },
   "datasets/iabufarha/ar_sarcasm": {
-    "downloads": 464,
+    "downloads": 459,
     "likes": 18,
     "lastModified": "2024-01-09",
     "license": "mit"
   },
   "datasets/ieasybooks-org/prophet-mosque-library": {
-    "downloads": 647060,
+    "downloads": 700929,
     "likes": 12,
     "lastModified": "2025-05-14",
     "license": "mit"
   },
   "datasets/ieasybooks-org/prophet-mosque-library-compressed": {
-    "downloads": 1062,
+    "downloads": 1005,
     "likes": 0,
     "lastModified": "2025-05-08",
     "license": "mit"
   },
   "datasets/ieasybooks-org/shamela-waqfeya-library": {
-    "downloads": 161559,
+    "downloads": 161725,
     "likes": 7,
     "lastModified": "2025-05-14",
     "license": "mit"
   },
   "datasets/ieasybooks-org/shamela-waqfeya-library-compressed": {
-    "downloads": 272,
+    "downloads": 268,
     "likes": 0,
     "lastModified": "2025-05-14",
     "license": "mit"
   },
   "datasets/ieasybooks-org/waqfeya-library": {
-    "downloads": 713833,
+    "downloads": 739983,
     "likes": 16,
     "lastModified": "2025-05-14",
     "license": "mit"
   },
   "datasets/ieasybooks-org/waqfeya-library-compressed": {
-    "downloads": 831,
+    "downloads": 842,
     "likes": 6,
     "lastModified": "2025-04-25",
     "license": "mit"
@@ -7145,76 +7145,76 @@
     "lastModified": "2025-06-16"
   },
   "datasets/imomayiz/darija-english": {
-    "downloads": 1138,
+    "downloads": 1146,
     "likes": 13,
     "lastModified": "2024-04-17"
   },
   "datasets/imvladikon/QAmeleon": {
-    "downloads": 254,
+    "downloads": 249,
     "likes": 1,
     "lastModified": "2023-08-13",
     "license": "cc-by-4.0"
   },
   "datasets/inception42/AraGen": {
-    "downloads": 222,
+    "downloads": 224,
     "likes": 3,
     "lastModified": "2025-12-15"
   },
   "datasets/inception42/Arabic-IFEval": {
-    "downloads": 363,
+    "downloads": 349,
     "likes": 7,
     "lastModified": "2025-04-05",
     "license": "cc-by-nc-4.0"
   },
   "datasets/inceptlabs/Arabic_EXAMS-Redux": {
-    "downloads": 88,
+    "downloads": 89,
     "likes": 1,
     "lastModified": "2026-05-04",
     "license": "cc-by-sa-4.0"
   },
   "datasets/inparallel/saudinewsnet": {
-    "downloads": 246,
+    "downloads": 216,
     "likes": 9,
     "lastModified": "2024-01-18"
   },
   "datasets/iqrossed/quran-bil-quran": {
-    "downloads": 46,
+    "downloads": 49,
     "likes": 4,
     "lastModified": "2026-03-09",
     "license": "mit"
   },
   "datasets/irfan-ahmad/AURA-Classification": {
-    "downloads": 90,
+    "downloads": 95,
     "likes": 3,
     "lastModified": "2026-09-14",
     "license": "mit"
   },
   "datasets/islamic-datasets/fiqh-maliki-talqin": {
-    "downloads": 51,
+    "downloads": 85,
     "likes": 3,
     "lastModified": "2025-12-31",
     "license": "cc-by-sa-4.0"
   },
   "datasets/islamlab/islamic-sciences": {
-    "downloads": 202,
+    "downloads": 201,
     "likes": 3,
     "lastModified": "2026-08-15",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/ismaeeelxd/Egyptian-Arabic-Lectures": {
-    "downloads": 607,
+    "downloads": 633,
     "likes": 4,
     "lastModified": "2026-06-21",
     "license": "mit"
   },
   "datasets/johnlockejrr/KHATT_v1.0_dataset": {
-    "downloads": 7207,
+    "downloads": 7462,
     "likes": 4,
     "lastModified": "2024-07-01",
     "license": "mit"
   },
   "datasets/johnlockejrr/RASAM": {
-    "downloads": 141,
+    "downloads": 420,
     "likes": 5,
     "lastModified": "2024-07-02",
     "license": "mit"
@@ -7236,13 +7236,13 @@
     "lastModified": "2025-06-01"
   },
   "datasets/kaust-generative-ai/fineweb-edu-ar": {
-    "downloads": 81,
+    "downloads": 77,
     "likes": 13,
     "lastModified": "2024-11-12",
     "license": "cc-by-nc-4.0"
   },
   "datasets/khaled123/Tunisian_Dialectic_English_Derja": {
-    "downloads": 240,
+    "downloads": 244,
     "likes": 9,
     "lastModified": "2024-10-26",
     "license": "creativeml-openrail-m"
@@ -7253,78 +7253,78 @@
     "lastModified": "2022-06-15"
   },
   "datasets/komari6/ajgt_twitter_ar": {
-    "downloads": 357,
+    "downloads": 360,
     "likes": 4,
     "lastModified": "2024-01-09"
   },
   "datasets/lahga/arabic-dialects": {
-    "downloads": 252,
+    "downloads": 254,
     "likes": 1,
     "lastModified": "2026-10-02",
     "license": "cc-by-sa-4.0"
   },
   "datasets/legacy-datasets/common_voice": {
-    "downloads": 916,
+    "downloads": 913,
     "likes": 147,
     "lastModified": "2024-08-22",
     "license": "cc0-1.0"
   },
   "datasets/lightonai/ArabicWeb24": {
-    "downloads": 2342,
+    "downloads": 2208,
     "likes": 24,
     "lastModified": "2024-09-23",
     "license": "odc-by"
   },
   "datasets/linagora/TunisianMMLU": {
-    "downloads": 1371,
+    "downloads": 1337,
     "likes": 0,
     "lastModified": "2026-12-10",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/linagora/Tunisian_Derja_Dataset": {
-    "downloads": 346,
+    "downloads": 353,
     "likes": 6,
     "lastModified": "2025-09-15",
     "license": "cc-by-sa-4.0"
   },
   "datasets/linagora/linto-dataset-audio-ar-tn": {
-    "downloads": 1663,
+    "downloads": 1813,
     "likes": 23,
     "lastModified": "2025-04-11",
     "license": "cc-by-4.0"
   },
   "datasets/linagora/linto-dataset-audio-ar-tn-augmented": {
-    "downloads": 527,
+    "downloads": 533,
     "likes": 7,
     "lastModified": "2025-04-11",
     "license": "cc-by-4.0"
   },
   "datasets/loay/arabic-ocr-synthetic-scans-faker-300k": {
-    "downloads": 784,
+    "downloads": 736,
     "likes": 9,
     "lastModified": "2026-02-12",
     "license": "cc-by-4.0"
   },
   "datasets/m6011/sada2022": {
-    "downloads": 420,
+    "downloads": 422,
     "likes": 3,
     "lastModified": "2024-09-12",
     "license": "cc-by-4.0"
   },
   "datasets/mabahboh/ArVoice-Undiacritized": {
-    "downloads": 181,
+    "downloads": 206,
     "likes": 1,
     "lastModified": "2026-09-28",
     "license": "cc-by-4.0"
   },
   "datasets/mabahboh/sitr-arabic-pii": {
-    "downloads": 207,
+    "downloads": 208,
     "likes": 0,
     "lastModified": "2026-09-19",
     "license": "apache-2.0"
   },
   "datasets/manestay/paxqa_val_test": {
-    "downloads": 67,
+    "downloads": 63,
     "likes": 1,
     "lastModified": "2024-06-14"
   },
@@ -7335,121 +7335,121 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/manueltonneau/arabic-hate-speech-superset": {
-    "downloads": 91,
+    "downloads": 85,
     "likes": 8,
     "lastModified": "2024-11-28"
   },
   "datasets/mbayan/Arabic-LJP": {
-    "downloads": 115,
+    "downloads": 111,
     "likes": 6,
     "lastModified": "2025-02-28"
   },
   "datasets/mbaye930/wolof-arabic-parallel-corpus": {
-    "downloads": 37,
+    "downloads": 39,
     "likes": 3,
     "lastModified": "2026-06-11",
     "license": "cc-by-nc-sa-4.0"
   },
   "datasets/meeAtif/hadith_datasets": {
-    "downloads": 577,
+    "downloads": 591,
     "likes": 19,
     "lastModified": "2026-02-09",
     "license": "mit"
   },
   "datasets/metga97/egytriplets-2m": {
-    "downloads": 26,
+    "downloads": 23,
     "likes": 3,
     "lastModified": "2025-06-06",
     "license": "apache-2.0"
   },
   "datasets/miracl/miracl-corpus": {
-    "downloads": 94349,
-    "likes": 58,
+    "downloads": 112502,
+    "likes": 59,
     "lastModified": "2023-01-05",
     "license": "apache-2.0"
   },
   "datasets/miscovery/General_Facts_in_English_Arabic_Egyptian_Arabic": {
-    "downloads": 120,
+    "downloads": 126,
     "likes": 11,
     "lastModified": "2025-04-06",
     "license": "mit"
   },
   "datasets/miscovery/Math_CoT_Arabic_English_Reasoning": {
-    "downloads": 142,
+    "downloads": 146,
     "likes": 17,
     "lastModified": "2025-05-12",
     "license": "mit"
   },
   "datasets/miscovery/arabic_egypt_english_world_facts": {
-    "downloads": 91,
+    "downloads": 79,
     "likes": 13,
     "lastModified": "2025-04-26",
     "license": "mit"
   },
   "datasets/mittagessen/openiti_chunked": {
-    "downloads": 396,
+    "downloads": 393,
     "likes": 1,
     "lastModified": "2025-06-16",
     "license": "cc0-1.0"
   },
   "datasets/moaead/dialectal-arabic-voices": {
-    "downloads": 1517,
+    "downloads": 1519,
     "likes": 0,
     "lastModified": "2026-09-26"
   },
   "datasets/mohajesmaeili/Persian_Arabic_TextLine_Image_Ocr_Medium": {
-    "downloads": 153,
+    "downloads": 157,
     "likes": 18,
     "lastModified": "2025-09-26"
   },
   "datasets/mohamed-khalil/ATHAR": {
-    "downloads": 117,
+    "downloads": 151,
     "likes": 13,
     "lastModified": "2024-08-04",
     "license": "cc-by-sa-4.0"
   },
   "datasets/mohamedadaly/labr": {
-    "downloads": 464,
-    "likes": 8,
+    "downloads": 368,
+    "likes": 2,
     "lastModified": "2024-08-08"
   },
   "datasets/mohameddalii/coda-llm-data": {
-    "downloads": 3906,
+    "downloads": 3891,
     "likes": 0,
     "lastModified": "2026-10-19",
     "license": "apache-2.0"
   },
   "datasets/mohammedaly22/ArabicDeXlit-Corpus": {
-    "downloads": 64,
+    "downloads": 67,
     "likes": 0,
     "lastModified": "2026-09-20",
     "license": "cc-by-sa-4.0"
   },
   "datasets/mohammedaly22/lahgtna-levantine-tts": {
-    "downloads": 235,
+    "downloads": 239,
     "likes": 5,
     "lastModified": "2026-05-30",
     "license": "cc-by-4.0"
   },
   "datasets/mohnasgbr/spoken-arabic-digits": {
-    "downloads": 380,
+    "downloads": 413,
     "likes": 3,
     "lastModified": "2023-10-16",
     "license": "apache-2.0"
   },
   "datasets/mohres/The_Arabic_E-Book_Corpus": {
-    "downloads": 239,
+    "downloads": 287,
     "likes": 4,
     "lastModified": "2024-06-09",
     "license": "cc-by-4.0"
   },
   "datasets/mostafatouny/egyptian-customs-authority": {
-    "downloads": 972,
+    "downloads": 975,
     "likes": 4,
     "lastModified": "2026-05-08"
   },
   "datasets/mozilla-foundation/common_voice_17_0": {
-    "downloads": 3221,
+    "downloads": 3222,
     "likes": 55,
     "lastModified": "2025-10-24"
   },
@@ -7459,48 +7459,48 @@
     "lastModified": "2025-09-16"
   },
   "datasets/mustapha/QuranExe": {
-    "downloads": 119,
+    "downloads": 114,
     "likes": 11,
     "lastModified": "2022-07-20",
     "license": "mit"
   },
   "datasets/nanonets/nn-auto-bench-ds": {
-    "downloads": 126,
+    "downloads": 124,
     "likes": 5,
     "lastModified": "2025-03-13",
     "license": "mit"
   },
   "datasets/nasrellahkharroubi/DarijaDz": {
-    "downloads": 420,
+    "downloads": 400,
     "likes": 15,
     "lastModified": "2026-09-14"
   },
   "datasets/nawaralseelawi/mizan-iraqi-arabic-benchmark": {
-    "downloads": 81,
+    "downloads": 73,
     "likes": 1,
     "lastModified": "2026-09-12",
     "license": "cc-by-4.0"
   },
   "datasets/nazimali/quran": {
-    "downloads": 13019,
+    "downloads": 14363,
     "likes": 21,
     "lastModified": "2024-09-08",
     "license": "cc-by-3.0"
   },
   "datasets/nazimali/quran-question-answer-context": {
-    "downloads": 938,
+    "downloads": 835,
     "likes": 11,
     "lastModified": "2024-09-04",
     "license": "cc-by-4.0"
   },
   "datasets/nedjmaou/MLMA_hate_speech": {
-    "downloads": 534,
+    "downloads": 508,
     "likes": 5,
     "lastModified": "2025-03-22",
     "license": "mit"
   },
   "datasets/nvidia/miracl-vision": {
-    "downloads": 1957,
+    "downloads": 1959,
     "likes": 14,
     "lastModified": "2025-05-20",
     "license": "cc-by-sa-4.0"
@@ -7512,59 +7512,59 @@
     "license": "mit"
   },
   "datasets/obadx/muaalem-annotated-v3": {
-    "downloads": 6255,
+    "downloads": 7172,
     "likes": 9,
     "lastModified": "2025-09-04",
     "license": "mit"
   },
   "datasets/obadx/qdat": {
-    "downloads": 294,
+    "downloads": 429,
     "likes": 1,
     "lastModified": "2025-09-09",
     "license": "mit"
   },
   "datasets/oddadmix/arabic-audio-collection-algerian-kahwa-postcast": {
-    "downloads": 366,
+    "downloads": 385,
     "likes": 2,
     "lastModified": "2026-06-18"
   },
   "datasets/oddadmix/arabic-audio-collection-algerian-loubna-stories": {
-    "downloads": 400,
+    "downloads": 397,
     "likes": 0,
     "lastModified": "2026-06-18"
   },
   "datasets/oddadmix/arabic-audio-collection-algerian-rawi": {
-    "downloads": 236,
+    "downloads": 213,
     "likes": 0,
     "lastModified": "2026-06-18"
   },
   "datasets/oddadmix/arabic-audio-collection-libyan-a7rar-podcast": {
-    "downloads": 215,
+    "downloads": 220,
     "likes": 1,
     "lastModified": "2026-06-21"
   },
   "datasets/oddadmix/arabic-audio-collection-mohamed-khairy": {
-    "downloads": 830,
+    "downloads": 964,
     "likes": 11,
     "lastModified": "2026-06-18"
   },
   "datasets/oddadmix/arabic-audio-collection-moroccan-ameed": {
-    "downloads": 206,
+    "downloads": 192,
     "likes": 0,
     "lastModified": "2026-06-30"
   },
   "datasets/oddadmix/arabic-audio-collection-moroccan-noone-stories": {
-    "downloads": 176,
+    "downloads": 172,
     "likes": 0,
     "lastModified": "2026-06-30"
   },
   "datasets/oddadmix/arabic-audio-collection-moroccan-wak3i": {
-    "downloads": 133,
+    "downloads": 130,
     "likes": 0,
     "lastModified": "2026-06-30"
   },
   "datasets/oddadmix/arabic-audio-collection-mostafa-mahmoud": {
-    "downloads": 605,
+    "downloads": 606,
     "likes": 14,
     "lastModified": "2026-06-18"
   },
@@ -7574,61 +7574,61 @@
     "lastModified": "2026-08-07"
   },
   "datasets/oddadmix/arabic-audio-collection-sudanese-nuuar": {
-    "downloads": 138,
+    "downloads": 143,
     "likes": 1,
     "lastModified": "2026-08-07"
   },
   "datasets/oddadmix/arabic-audio-collection-sudanese-sudan-podcast": {
-    "downloads": 249,
+    "downloads": 242,
     "likes": 1,
     "lastModified": "2026-08-07"
   },
   "datasets/oddadmix/arabic-audio-collection-syrian-podcast": {
-    "downloads": 305,
+    "downloads": 289,
     "likes": 3,
     "lastModified": "2026-06-18"
   },
   "datasets/oddadmix/arabic-audio-collection-tunisian-deep-confessions": {
-    "downloads": 163,
+    "downloads": 195,
     "likes": 1,
     "lastModified": "2026-06-22"
   },
   "datasets/oddadmix/arabic-guardrail": {
-    "downloads": 192,
+    "downloads": 202,
     "likes": 2,
     "lastModified": "2026-08-30",
     "license": "apache-2.0"
   },
   "datasets/oddadmix/arabic-math-reasoning-synth": {
-    "downloads": 217,
+    "downloads": 245,
     "likes": 0,
     "lastModified": "2026-08-28",
     "license": "apache-2.0"
   },
   "datasets/oddadmix/arabic-news-summarization": {
-    "downloads": 30,
+    "downloads": 28,
     "likes": 2,
     "lastModified": "2026-04-17"
   },
   "datasets/oddadmix/arabic-prompt-routing": {
-    "downloads": 166,
+    "downloads": 185,
     "likes": 0,
     "lastModified": "2026-09-04",
     "license": "apache-2.0"
   },
   "datasets/oddadmix/blip3-grounding-1m-arabic": {
-    "downloads": 194,
+    "downloads": 186,
     "likes": 0,
     "lastModified": "2026-08-23",
     "license": "apache-2.0"
   },
   "datasets/oddadmix/dialectal-arabic-lahgtna-v2": {
-    "downloads": 4939,
+    "downloads": 4995,
     "likes": 35,
     "lastModified": "2026-08-04"
   },
   "datasets/oddadmix/egyptian-arabic-english-translation-50k": {
-    "downloads": 126,
+    "downloads": 140,
     "likes": 3,
     "lastModified": "2026-07-22",
     "license": "apache-2.0"
@@ -7639,7 +7639,7 @@
     "lastModified": "2026-04-17"
   },
   "datasets/oddadmix/english-arabic-translations": {
-    "downloads": 43,
+    "downloads": 39,
     "likes": 3,
     "lastModified": "2026-04-17"
   },
@@ -7649,19 +7649,19 @@
     "lastModified": "2026-08-31"
   },
   "datasets/oddadmix/lahgtna-v3-small": {
-    "downloads": 4179,
-    "likes": 10,
+    "downloads": 4722,
+    "likes": 11,
     "lastModified": "2026-07-17"
   },
   "datasets/oddadmix/laion-coco-5m-arabic-labels": {
-    "downloads": 473,
+    "downloads": 1031,
     "likes": 0,
     "lastModified": "2026-08-29",
     "license": "cc-by-sa-4.0"
   },
   "datasets/oddadmix/msa-omnivoice-tts-v1": {
-    "downloads": 360,
-    "likes": 2,
+    "downloads": 366,
+    "likes": 3,
     "lastModified": "2026-07-08"
   },
   "datasets/oddadmix/qari-0.2.2-diacritics-dataset-large": {
@@ -7670,63 +7670,63 @@
     "lastModified": "2026-04-17"
   },
   "datasets/oddadmix/unnamed-ar": {
-    "downloads": 292,
+    "downloads": 317,
     "likes": 0,
     "lastModified": "2026-09-29",
     "license": "cc-by-3.0"
   },
   "datasets/oddadmix/unnamed-split-ar": {
-    "downloads": 2206,
+    "downloads": 1621,
     "likes": 5,
     "lastModified": "2026-10-07",
     "license": "cc-by-3.0"
   },
   "datasets/oi-uae/EmiratiAudioDataset-20H": {
-    "downloads": 67,
+    "downloads": 69,
     "likes": 1,
     "lastModified": "2025-04-24"
   },
   "datasets/omar-emad/FinanceTripletSecond": {
-    "downloads": 27,
+    "downloads": 35,
     "likes": 0,
     "lastModified": "2025-10-08"
   },
   "datasets/omar-emad/financesecondtrial": {
-    "downloads": 31,
+    "downloads": 33,
     "likes": 0,
     "lastModified": "2025-10-08"
   },
   "datasets/omaressam1111/multi-tafseer-quran-rag": {
-    "downloads": 41,
+    "downloads": 43,
     "likes": 6,
     "lastModified": "2026-05-10"
   },
   "datasets/omarxadel/MaWPS-ar": {
-    "downloads": 218,
+    "downloads": 223,
     "likes": 1,
     "lastModified": "2022-07-12",
     "license": "mit"
   },
   "datasets/omkarthawakar/FannOrFlop": {
-    "downloads": 140,
+    "downloads": 138,
     "likes": 11,
     "lastModified": "2025-08-21",
     "license": "apache-2.0"
   },
   "datasets/ontonotes/conll2012_ontonotesv5": {
-    "downloads": 1744,
+    "downloads": 1031,
     "likes": 47,
     "lastModified": "2024-01-18",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/openai/MMMLU": {
-    "downloads": 19406,
-    "likes": 539,
+    "downloads": 28574,
+    "likes": 534,
     "lastModified": "2024-10-16",
     "license": "mit"
   },
   "datasets/oscar-corpus/oscar": {
-    "downloads": 661,
+    "downloads": 673,
     "likes": 209,
     "lastModified": "2025-09-04",
     "license": "cc0-1.0"
@@ -7737,51 +7737,51 @@
     "lastModified": "2025-07-13"
   },
   "datasets/pain/ArASL_Database_Grayscale": {
-    "downloads": 113,
+    "downloads": 147,
     "likes": 1,
     "lastModified": "2023-01-07",
     "license": "cc-by-4.0"
   },
   "datasets/pain/Arabic-Tweets": {
-    "downloads": 457,
+    "downloads": 448,
     "likes": 24,
     "lastModified": "2023-04-08",
     "license": "cc-by-4.0"
   },
   "datasets/pain/MASC": {
-    "downloads": 1590,
+    "downloads": 5237,
     "likes": 12,
     "lastModified": "2023-06-12",
     "license": "cc-by-4.0"
   },
   "datasets/palmaoui/AladdinBench": {
-    "downloads": 80,
+    "downloads": 81,
     "likes": 6,
     "lastModified": "2025-04-21"
   },
   "datasets/presightai/arabic_doc_to_markdown": {
-    "downloads": 255,
+    "downloads": 261,
     "likes": 4,
     "lastModified": "2025-07-04"
   },
   "datasets/prestoai/arabic-ecom-data": {
-    "downloads": 133,
+    "downloads": 127,
     "likes": 3,
     "lastModified": "2026-07-09"
   },
   "datasets/prestoai/arabic-ecom-search-bench": {
-    "downloads": 190,
+    "downloads": 185,
     "likes": 5,
     "lastModified": "2026-07-09"
   },
   "datasets/prothmane/amawal-dataset": {
-    "downloads": 49,
+    "downloads": 48,
     "likes": 3,
     "lastModified": "2025-12-17",
     "license": "cc-by-4.0"
   },
   "datasets/qanastek/MASSIVE": {
-    "downloads": 417,
+    "downloads": 819,
     "likes": 28,
     "lastModified": "2022-12-23"
   },
@@ -7791,30 +7791,30 @@
     "lastModified": "2024-01-18"
   },
   "datasets/rabah2026/Quran-Ayah-Corpus": {
-    "downloads": 1053,
+    "downloads": 1272,
     "likes": 2,
     "lastModified": "2025-09-19",
     "license": "apache-2.0"
   },
   "datasets/racineai/OGC_Energy_Arabic": {
-    "downloads": 221,
+    "downloads": 186,
     "likes": 5,
     "lastModified": "2025-11-20",
     "license": "apache-2.0"
   },
   "datasets/racineai/VDR_Energy_Arabic": {
-    "downloads": 172,
+    "downloads": 186,
     "likes": 5,
     "lastModified": "2025-11-20",
     "license": "apache-2.0"
   },
   "datasets/ramybaly/arsentd_lev": {
-    "downloads": 274,
-    "likes": 11,
+    "downloads": 283,
+    "likes": 6,
     "lastModified": "2024-01-18"
   },
   "datasets/riotu-lab/ADMD": {
-    "downloads": 329,
+    "downloads": 399,
     "likes": 1,
     "lastModified": "2026-11-25",
     "license": "mit"
@@ -7826,7 +7826,7 @@
     "license": "apache-2.0"
   },
   "datasets/riotu-lab/ARCADE-full": {
-    "downloads": 286,
+    "downloads": 312,
     "likes": 5,
     "lastModified": "2026-01-12",
     "license": "cc-by-4.0"
@@ -7838,7 +7838,7 @@
     "license": "mit"
   },
   "datasets/riotu-lab/ArabicQA_2.1M": {
-    "downloads": 146,
+    "downloads": 181,
     "likes": 6,
     "lastModified": "2024-08-04",
     "license": "apache-2.0"
@@ -7850,25 +7850,25 @@
     "license": "cc-by-4.0"
   },
   "datasets/riotu-lab/Quran-Tafseers": {
-    "downloads": 68,
+    "downloads": 73,
     "likes": 6,
     "lastModified": "2024-01-26",
     "license": "apache-2.0"
   },
   "datasets/riotu-lab/SARD": {
-    "downloads": 5199,
+    "downloads": 9303,
     "likes": 15,
     "lastModified": "2026-05-20",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/riotu-lab/SARD-Extended": {
-    "downloads": 1300,
+    "downloads": 1382,
     "likes": 9,
     "lastModified": "2026-05-20",
     "license": "cc-by-nc-nd-4.0"
   },
   "datasets/riotu-lab/arabic_reverse_dictionary": {
-    "downloads": 122,
+    "downloads": 117,
     "likes": 5,
     "lastModified": "2025-11-15"
   },
@@ -7878,30 +7878,30 @@
     "lastModified": "2026-05-04"
   },
   "datasets/sadeem-ai/arabic-qna": {
-    "downloads": 111,
+    "downloads": 112,
     "likes": 5,
     "lastModified": "2024-02-05",
     "license": "apache-2.0"
   },
   "datasets/saeid1999/fa-en-ar-handwritten-ocr-v1": {
-    "downloads": 1682,
+    "downloads": 1765,
     "likes": 0,
     "lastModified": "2026-09-17",
     "license": "cc-by-4.0"
   },
   "datasets/saillab/alpaca-arabic-cleaned": {
-    "downloads": 24,
+    "downloads": 25,
     "likes": 3,
     "lastModified": "2024-09-20"
   },
   "datasets/samihyounes/Moroccan-Codeswitching": {
-    "downloads": 918,
+    "downloads": 929,
     "likes": 0,
     "lastModified": "2026-03-06",
     "license": "apache-2.0"
   },
   "datasets/sawalni-ai/fw-darija": {
-    "downloads": 60,
+    "downloads": 61,
     "likes": 10,
     "lastModified": "2024-12-08"
   },
@@ -7912,118 +7912,118 @@
     "license": "apache-2.0"
   },
   "datasets/sherif1313/Historical-Arabic-Handwritten-OCR": {
-    "downloads": 392,
+    "downloads": 406,
     "likes": 1,
     "lastModified": "2026-02-14",
     "license": "apache-2.0"
   },
   "datasets/sherif1313/Quran-OCR": {
-    "downloads": 355,
+    "downloads": 391,
     "likes": 0,
     "lastModified": "2026-02-18",
     "license": "apache-2.0"
   },
   "datasets/silma-ai/arabic-broad-benchmark": {
-    "downloads": 182,
+    "downloads": 180,
     "likes": 15,
     "lastModified": "2025-07-21",
     "license": "apache-2.0"
   },
   "datasets/silma-ai/silma-arabic-english-sts-dataset-v1.0": {
-    "downloads": 54,
+    "downloads": 61,
     "likes": 3,
     "lastModified": "2024-10-17",
     "license": "apache-2.0"
   },
   "datasets/silma-ai/silma-arabic-triplets-dataset-v1.0": {
-    "downloads": 56,
+    "downloads": 50,
     "likes": 4,
     "lastModified": "2024-10-17"
   },
   "datasets/silma-ai/silma-rag-qa-benchmark-v1.0": {
-    "downloads": 271,
+    "downloads": 269,
     "likes": 7,
     "lastModified": "2025-06-11",
     "license": "apache-2.0"
   },
   "datasets/srinivasbilla/semeval-2016-absa-reviews-arabic": {
-    "downloads": 121,
+    "downloads": 122,
     "likes": 4,
     "lastModified": "2023-06-07",
     "license": "mit"
   },
   "datasets/statmt/cc100": {
-    "downloads": 1725,
+    "downloads": 1582,
     "likes": 107,
     "lastModified": "2024-03-05"
   },
   "datasets/tafsircenter/tafsir-mcp-data": {
-    "downloads": 1023,
+    "downloads": 992,
     "likes": 5,
     "lastModified": "2026-05-13",
     "license": "cc-by-4.0"
   },
   "datasets/takiuddinahmed/muslim-names-dataset": {
-    "downloads": 517,
+    "downloads": 506,
     "likes": 3,
     "lastModified": "2025-07-05",
     "license": "cc0-1.0"
   },
   "datasets/tarekeldeeb/ArabicCorpus2B": {
-    "downloads": 43,
+    "downloads": 45,
     "likes": 1,
     "lastModified": "2022-12-14"
   },
   "datasets/tarekys5/egyptian_legal_v2": {
-    "downloads": 100,
+    "downloads": 108,
     "likes": 6,
     "lastModified": "2026-03-03",
     "license": "apache-2.0"
   },
   "datasets/tarteel-ai/EA-UD": {
-    "downloads": 373,
+    "downloads": 372,
     "likes": 2,
     "lastModified": "2022-07-15"
   },
   "datasets/tarteel-ai/everyayah": {
-    "downloads": 6872,
+    "downloads": 7399,
     "likes": 46,
     "lastModified": "2026-09-17"
   },
   "datasets/tarteel-ai/quran-tafsir": {
-    "downloads": 46,
+    "downloads": 49,
     "likes": 9,
     "lastModified": "2023-02-11"
   },
   "datasets/tarteel-ai/quranqa": {
-    "downloads": 106,
+    "downloads": 109,
     "likes": 17,
     "lastModified": "2024-09-11",
     "license": "cc-by-nd-4.0"
   },
   "datasets/tarteel-ai/tlog": {
-    "downloads": 8601,
+    "downloads": 8562,
     "likes": 38,
     "lastModified": "2026-09-17",
     "license": "cc-by-4.0"
   },
   "datasets/tiiuae/NativeQA": {
-    "downloads": 96,
+    "downloads": 101,
     "likes": 3,
     "lastModified": "2026-02-14"
   },
   "datasets/tiiuae/alyah-emirati-benchmark": {
-    "downloads": 934,
+    "downloads": 917,
     "likes": 25,
     "lastModified": "2026-01-27"
   },
   "datasets/tiiuae/evalplus-arabic": {
-    "downloads": 117,
+    "downloads": 132,
     "likes": 2,
     "lastModified": "2026-02-14"
   },
   "datasets/tiiuae/visper": {
-    "downloads": 409,
+    "downloads": 395,
     "likes": 7,
     "lastModified": "2025-04-17",
     "license": "cc-by-nc-2.0"
@@ -8041,13 +8041,13 @@
     "license": "mit"
   },
   "datasets/touati-kamel/TinyStories-Algerian-Darija": {
-    "downloads": 4805,
+    "downloads": 5533,
     "likes": 0,
     "lastModified": "2026-09-28",
     "license": "mit"
   },
   "datasets/touati-kamel/algerian-arabic-english-translation-50k": {
-    "downloads": 86,
+    "downloads": 87,
     "likes": 3,
     "lastModified": "2026-08-28",
     "license": "apache-2.0"
@@ -8059,18 +8059,18 @@
     "license": "cc-by-4.0"
   },
   "datasets/tunis-ai/MADAR-TUN": {
-    "downloads": 95,
+    "downloads": 91,
     "likes": 0,
     "lastModified": "2025-10-05",
     "license": "cc-by-nc-3.0"
   },
   "datasets/tunis-ai/TunSwitch": {
-    "downloads": 332,
+    "downloads": 304,
     "likes": 3,
     "lastModified": "2024-05-04"
   },
   "datasets/tunis-ai/tunisian-msa-parallel-corpus-evaluated": {
-    "downloads": 55,
+    "downloads": 57,
     "likes": 2,
     "lastModified": "2025-09-22",
     "license": "cc-by-4.0"
@@ -8097,35 +8097,35 @@
     "lastModified": "2026-03-01"
   },
   "datasets/wissamantoun/qasr-arabic-speech-continuations": {
-    "downloads": 210,
+    "downloads": 167,
     "likes": 0,
     "lastModified": "2026-03-11"
   },
   "datasets/xmodar/commonvoice-12.0-arabic-voice-converted": {
-    "downloads": 159,
+    "downloads": 234,
     "likes": 8,
     "lastModified": "2024-12-17",
     "license": "cc0-1.0"
   },
   "datasets/xri/OmaniArabicNMT": {
-    "downloads": 77,
+    "downloads": 86,
     "likes": 2,
     "lastModified": "2025-02-27",
     "license": "cc-by-sa-4.0"
   },
   "datasets/ymoslem/CoVoST2-EN-AR": {
-    "downloads": 335,
+    "downloads": 328,
     "likes": 5,
     "lastModified": "2024-12-04",
     "license": "cc-by-nc-4.0"
   },
   "datasets/ymoslem/MADLAD-Arabic-Clean": {
-    "downloads": 143,
+    "downloads": 141,
     "likes": 0,
     "lastModified": "2024-07-11"
   },
   "datasets/ymoslem/MediaSpeech": {
-    "downloads": 751,
+    "downloads": 859,
     "likes": 16,
     "lastModified": "2024-03-25",
     "license": "cc-by-4.0"
@@ -8137,36 +8137,36 @@
     "license": "cc-by-nc-4.0"
   },
   "datasets/yousef-khoubrane/tulu-v2-sft-mixture-role-split-english-darija": {
-    "downloads": 25,
+    "downloads": 27,
     "likes": 3,
     "lastModified": "2025-01-16"
   },
   "datasets/youssef101/artelingo-dummy": {
-    "downloads": 478,
+    "downloads": 531,
     "likes": 2,
     "lastModified": "2023-07-23",
     "license": "mit"
   },
   "datasets/zaibihassan/Quranic-Recitation-Data": {
-    "downloads": 84199,
+    "downloads": 82011,
     "likes": 9,
-    "lastModified": "2026-12-11",
+    "lastModified": "2026-12-13",
     "license": "apache-2.0"
   },
   "datasets/zaibihassan/Quranic-Translation-Audio-Data": {
-    "downloads": 124607,
+    "downloads": 140409,
     "likes": 3,
     "lastModified": "2026-10-22",
     "license": "apache-2.0"
   },
   "datasets/zaibihassan/Quranic-Word-By-Word-Audio-Data": {
-    "downloads": 23196,
+    "downloads": 25590,
     "likes": 5,
     "lastModified": "2026-05-23",
     "license": "apache-2.0"
   },
   "datasets/zeydferhat/functional_text_dimensions_for_arabic_text_classification": {
-    "downloads": 40,
+    "downloads": 51,
     "likes": 1,
     "lastModified": "2024-06-27",
     "license": "apache-2.0"
@@ -8178,7 +8178,7 @@
     "license": "apache-2.0"
   },
   "dev-ahmedhany/stt_ar_fastconformer_hybrid_large_streaming_pcd_v1.1-mirror": {
-    "downloads": 64,
+    "downloads": 55,
     "likes": 3,
     "lastModified": "2026-05-10",
     "license": "cc-by-4.0",
@@ -8202,7 +8202,7 @@
     "license": "apache-2.0"
   },
   "elgeish/wav2vec2-large-xlsr-53-levantine-arabic": {
-    "downloads": 127,
+    "downloads": 125,
     "likes": 6,
     "lastModified": "2021-07-06",
     "license": "apache-2.0"
@@ -8244,7 +8244,7 @@
     "license": "cc-by-sa-3.0"
   },
   "facebook/mms-1b-all": {
-    "downloads": 314871,
+    "downloads": 313737,
     "likes": 217,
     "lastModified": "2023-06-15",
     "license": "cc-by-nc-4.0"
@@ -8256,13 +8256,13 @@
     "license": "cc-by-nc-4.0"
   },
   "facebook/s2t-wav2vec2-large-en-ar": {
-    "downloads": 49,
+    "downloads": 52,
     "likes": 7,
     "lastModified": "2023-01-24",
     "license": "mit"
   },
   "facebook/seamless-m4t-v2-large": {
-    "downloads": 431230,
+    "downloads": 435011,
     "likes": 1033,
     "lastModified": "2024-01-04",
     "license": "cc-by-nc-4.0"
@@ -8311,7 +8311,7 @@
       "facebook/nllb-200-distilled-600m"
     ]
   },
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-14",
   "fibonacciai/fibonacci-2-14B": {
     "downloads": 91,
     "likes": 13,
@@ -8527,7 +8527,7 @@
     "license": "mit"
   },
   "jonatasgrosman/wav2vec2-large-xlsr-53-arabic": {
-    "downloads": 644663,
+    "downloads": 691248,
     "likes": 58,
     "lastModified": "2022-12-14",
     "license": "apache-2.0"
@@ -8592,13 +8592,13 @@
     "lastModified": "2021-05-19"
   },
   "lemuralabs/lemura-arabic-asr-lite": {
-    "downloads": 343,
+    "downloads": 346,
     "likes": 6,
     "lastModified": "2026-08-18",
     "license": "cc-by-4.0"
   },
   "lemuralabs/lemura-arabic-asr-qwen3": {
-    "downloads": 132,
+    "downloads": 124,
     "likes": 4,
     "lastModified": "2026-08-21",
     "license": "apache-2.0",
@@ -8640,7 +8640,7 @@
     ]
   },
   "maherghanem86/arabic_speech_to_text": {
-    "downloads": 88,
+    "downloads": 85,
     "likes": 1,
     "lastModified": "2025-09-07",
     "license": "apache-2.0"
@@ -8755,7 +8755,7 @@
     "license": "mit"
   },
   "mistralai/Voxtral-Mini-3B-2507": {
-    "downloads": 643900,
+    "downloads": 642059,
     "likes": 682,
     "lastModified": "2025-07-28",
     "license": "apache-2.0"
@@ -8787,13 +8787,13 @@
     ]
   },
   "mohammed/fastconformer-quran-ar": {
-    "downloads": 7546,
+    "downloads": 7640,
     "likes": 21,
     "lastModified": "2026-06-07",
     "license": "cc-by-4.0"
   },
   "mohammed/wav2vec2-large-xlsr-arabic": {
-    "downloads": 123,
+    "downloads": 122,
     "likes": 4,
     "lastModified": "2024-07-22",
     "license": "apache-2.0",
@@ -8802,14 +8802,14 @@
     ]
   },
   "mohammedaly22/Metro-ASR-Small": {
-    "downloads": 100,
+    "downloads": 99,
     "likes": 2,
     "lastModified": "2026-08-18",
     "license": "mit"
   },
   "mohammedaly22/QwenCleo-ASR": {
-    "downloads": 32849,
-    "likes": 27,
+    "downloads": 33104,
+    "likes": 29,
     "lastModified": "2026-06-17",
     "license": "apache-2.0",
     "base_model": [
@@ -8826,7 +8826,7 @@
     ]
   },
   "mohammedaly22/whisper-large-v3-turbo-egyptian-code-switching": {
-    "downloads": 8991,
+    "downloads": 11323,
     "likes": 3,
     "lastModified": "2026-05-13",
     "license": "mit",
@@ -8844,7 +8844,7 @@
     ]
   },
   "moonshine-ai/moonshine-tiny-ar": {
-    "downloads": 245,
+    "downloads": 244,
     "likes": 8,
     "lastModified": "2025-09-06"
   },
@@ -8864,7 +8864,7 @@
     "license": "apache-2.0"
   },
   "naazimsnh02/whisper-large-v3-turbo-ar-quran": {
-    "downloads": 1975,
+    "downloads": 2296,
     "likes": 2,
     "lastModified": "2025-12-08",
     "license": "apache-2.0",
@@ -8873,7 +8873,7 @@
     ]
   },
   "nadsoft/hamsa-v0.1-beta": {
-    "downloads": 14,
+    "downloads": 15,
     "likes": 6,
     "lastModified": "2023-11-20",
     "license": "apache-2.0"
@@ -8894,19 +8894,19 @@
     ]
   },
   "nvidia/stt_ar_fastconformer_hybrid_large_pc_v1.0": {
-    "downloads": 2187,
+    "downloads": 2227,
     "likes": 19,
     "lastModified": "2025-10-23",
     "license": "cc-by-4.0"
   },
   "nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0": {
-    "downloads": 2806,
+    "downloads": 2781,
     "likes": 45,
     "lastModified": "2025-10-21",
     "license": "cc-by-4.0"
   },
   "obadx/muaalem-model-v3_2": {
-    "downloads": 37879,
+    "downloads": 37844,
     "likes": 16,
     "lastModified": "2026-12-11",
     "license": "qml-1.0",
@@ -8915,7 +8915,7 @@
     ]
   },
   "obadx/recitation-segmenter-v2": {
-    "downloads": 1914,
+    "downloads": 1868,
     "likes": 4,
     "lastModified": "2025-09-03",
     "license": "mit",
@@ -8979,7 +8979,7 @@
     ]
   },
   "oddadmix/MasriSwitch-Gemma3n-Transcriber-v1": {
-    "downloads": 91,
+    "downloads": 95,
     "likes": 16,
     "lastModified": "2026-04-17",
     "license": "apache-2.0",
@@ -9021,7 +9021,7 @@
     ]
   },
   "oddadmix/Nawah-ASR-118M-v5": {
-    "downloads": 61,
+    "downloads": 58,
     "likes": 2,
     "lastModified": "2026-09-08",
     "license": "apache-2.0"
@@ -9065,7 +9065,7 @@
     ]
   },
   "oddadmix/Whisperv3-tunisian-codeswitch": {
-    "downloads": 723,
+    "downloads": 729,
     "likes": 2,
     "lastModified": "2026-08-02",
     "base_model": [
@@ -9098,7 +9098,7 @@
     ]
   },
   "oddadmix/cohere-transcribe-arabic-07-2026-dialectal": {
-    "downloads": 171,
+    "downloads": 191,
     "likes": 3,
     "lastModified": "2026-07-09",
     "license": "apache-2.0",
@@ -9107,7 +9107,7 @@
     ]
   },
   "oddadmix/cohere-transcribe-arabic-07-2026-dialectal-v2": {
-    "downloads": 651,
+    "downloads": 580,
     "likes": 2,
     "lastModified": "2026-07-16",
     "license": "apache-2.0",
@@ -9164,7 +9164,7 @@
     ]
   },
   "oddadmix/whisper-large-v3-arabic-dialectal-v2": {
-    "downloads": 1577,
+    "downloads": 1557,
     "likes": 4,
     "lastModified": "2026-07-16",
     "license": "apache-2.0",
@@ -9173,7 +9173,7 @@
     ]
   },
   "oddadmix/whisper-large-v3-turbo-arabic-dialectal": {
-    "downloads": 717,
+    "downloads": 709,
     "likes": 5,
     "lastModified": "2026-07-09",
     "license": "apache-2.0",
@@ -9182,7 +9182,7 @@
     ]
   },
   "oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2": {
-    "downloads": 1867,
+    "downloads": 1857,
     "likes": 3,
     "lastModified": "2026-07-16",
     "license": "apache-2.0",
@@ -9191,7 +9191,7 @@
     ]
   },
   "oddadmix/whisper-small-arabic-dialectal-v2": {
-    "downloads": 309,
+    "downloads": 338,
     "likes": 0,
     "lastModified": "2026-07-16",
     "license": "apache-2.0",
@@ -9200,7 +9200,7 @@
     ]
   },
   "ojisetyawan/whisper-base-ar-quran-ft-hijaiyah-2": {
-    "downloads": 48,
+    "downloads": 51,
     "likes": 3,
     "lastModified": "2024-12-02",
     "license": "apache-2.0",
@@ -9254,20 +9254,20 @@
     "license": "mit"
   },
   "omarxadel/hubert-large-arabic-egyptian": {
-    "downloads": 116,
+    "downloads": 118,
     "likes": 22,
     "lastModified": "2023-03-19",
     "license": "cc-by-nc-4.0"
   },
   "openai/whisper-large-v3": {
-    "downloads": 3052573,
-    "likes": 6546,
+    "downloads": 3070493,
+    "likes": 6554,
     "lastModified": "2024-08-12",
     "license": "apache-2.0"
   },
   "openai/whisper-large-v3-turbo": {
-    "downloads": 4424767,
-    "likes": 3531,
+    "downloads": 4409774,
+    "likes": 3537,
     "lastModified": "2024-10-04",
     "license": "mit",
     "base_model": [
@@ -9275,7 +9275,7 @@
     ]
   },
   "othrif/wav2vec2-large-xlsr-moroccan": {
-    "downloads": 47,
+    "downloads": 52,
     "likes": 4,
     "lastModified": "2025-01-15",
     "license": "apache-2.0"
@@ -9326,13 +9326,13 @@
     ]
   },
   "rabah2026/wav2vec2-large-xlsr-53-arabic-quran-v_final": {
-    "downloads": 12758,
+    "downloads": 12832,
     "likes": 11,
     "lastModified": "2026-12-10",
     "license": "cc-by-nc-4.0"
   },
   "raghadOmar/whisper-base-quran": {
-    "downloads": 27,
+    "downloads": 28,
     "likes": 4,
     "lastModified": "2024-06-12",
     "license": "apache-2.0",
@@ -9425,7 +9425,7 @@
     ]
   },
   "samil24/whisper-large-arabic-dialects-v5": {
-    "downloads": 26,
+    "downloads": 22,
     "likes": 2,
     "lastModified": "2025-09-03",
     "license": "apache-2.0",
@@ -9452,7 +9452,7 @@
     ]
   },
   "sayedM/cohere-transcribe-arabic-cpu-friendly": {
-    "downloads": 26,
+    "downloads": 25,
     "likes": 5,
     "lastModified": "2026-09-06",
     "license": "apache-2.0",
@@ -9578,7 +9578,7 @@
     "license": "apache-2.0"
   },
   "smerchi/Arabic-Morocco-Speech_To_Text": {
-    "downloads": 60,
+    "downloads": 58,
     "likes": 13,
     "lastModified": "2024-04-02",
     "license": "apache-2.0",
@@ -9595,7 +9595,7 @@
     ]
   },
   "speechbrain/asr-wav2vec2-commonvoice-14-ar": {
-    "downloads": 30,
+    "downloads": 27,
     "likes": 0,
     "lastModified": "2024-02-26",
     "license": "apache-2.0"
@@ -9607,7 +9607,7 @@
     "license": "apache-2.0"
   },
   "speechbrain/asr-whisper-large-v2-commonvoice-ar": {
-    "downloads": 30,
+    "downloads": 29,
     "likes": 3,
     "lastModified": "2025-01-03",
     "license": "apache-2.0"
@@ -9640,7 +9640,7 @@
     "lastModified": "2023-11-09"
   },
   "sysofwan/hifzguide-muaalem-mini": {
-    "downloads": 101,
+    "downloads": 95,
     "likes": 1,
     "lastModified": "2026-09-22",
     "license": "agpl-3.0",
@@ -9658,7 +9658,7 @@
     ]
   },
   "tahaalselwii/whisper-small-yemeni": {
-    "downloads": 18,
+    "downloads": 16,
     "likes": 1,
     "lastModified": "2026-07-24",
     "base_model": [
@@ -9671,13 +9671,13 @@
     "lastModified": "2026-09-02"
   },
   "tarteel-ai/whisper-base-ar-quran": {
-    "downloads": 19193,
+    "downloads": 19253,
     "likes": 201,
     "lastModified": "2026-12-09",
     "license": "apache-2.0"
   },
   "tarteel-ai/whisper-tiny-ar-quran": {
-    "downloads": 2358,
+    "downloads": 2364,
     "likes": 31,
     "lastModified": "2022-12-14",
     "license": "apache-2.0"
@@ -9716,7 +9716,7 @@
     ]
   },
   "touati-kamel/whisper-algerian-darja-medium": {
-    "downloads": 169,
+    "downloads": 166,
     "likes": 1,
     "lastModified": "2026-11-08",
     "license": "mit",
@@ -9767,7 +9767,7 @@
     ]
   },
   "vadimbelsky/qwen3-asr-arabic-ksa": {
-    "downloads": 343,
+    "downloads": 346,
     "likes": 2,
     "lastModified": "2026-04-06",
     "license": "apache-2.0",
@@ -9776,7 +9776,7 @@
     ]
   },
   "vadimbelsky/qwen3-asr-arabic-uae": {
-    "downloads": 112682,
+    "downloads": 112772,
     "likes": 2,
     "lastModified": "2026-04-04",
     "license": "apache-2.0",
@@ -9794,7 +9794,7 @@
     ]
   },
   "wageehkhad/whisper-medium-finetuned-sada-asr": {
-    "downloads": 50,
+    "downloads": 49,
     "likes": 4,
     "lastModified": "2026-03-05",
     "license": "apache-2.0",
@@ -9890,7 +9890,7 @@
     ]
   },
   "ychafiqui/whisper-medium-darija": {
-    "downloads": 298,
+    "downloads": 301,
     "likes": 7,
     "lastModified": "2024-09-27",
     "license": "apache-2.0",
@@ -9899,7 +9899,7 @@
     ]
   },
   "ychafiqui/whisper-small-darija": {
-    "downloads": 147,
+    "downloads": 150,
     "likes": 3,
     "lastModified": "2024-09-27",
     "license": "apache-2.0",
@@ -9914,7 +9914,7 @@
     "license": "mit"
   },
   "yehiazak/whisper-largev3-medical": {
-    "downloads": 16,
+    "downloads": 19,
     "likes": 8,
     "lastModified": "2025-07-12",
     "license": "apache-2.0",

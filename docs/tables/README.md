@@ -9,7 +9,7 @@ Every entry of each type. The [README](../../README.md) shows only the top 20 pe
 | [Text-to-Speech](tts.md) | 85 |
 | [OCR](ocr.md) | 51 |
 | [Embeddings](embedding.md) | 66 |
-| [Datasets](dataset.md) | 1163 |
+| [Datasets](dataset.md) | 1164 |
 | [Tools](tool.md) | 313 |
 | [Benchmarks](benchmark.md) | 165 |
 | [Organizations](org.md) | 125 |
@@ -18,4 +18,4 @@ Every entry of each type. The [README](../../README.md) shows only the top 20 pe
 
 ---
 
-_Generated 2026-12-14. Do not edit by hand._
+_Generated 2026-12-16. Do not edit by hand._

@@ -84,7 +84,7 @@ a:hover .bubble { fill-opacity: 1; }
 </defs>
 <rect class="bg" x="0" y="0" width="1600" height="1055"/>
 <text class="title" x="24" y="42">Arabic AI Atlas</text>
-<text class="sub" x="24" y="66">Where Arabic AI is built · 3302 entries · 2026-12-18</text>
+<text class="sub" x="24" y="66">Where Arabic AI is built · 3303 entries · 2026-12-18</text>
 <circle cx="764.4" cy="61" r="6.5" fill="#4F46E5"/>
 <text class="lg" x="774.4" y="66">LLM</text>
 <circle cx="824.3" cy="61" r="6.5" fill="#0891B2"/>
@@ -441,13 +441,13 @@ a:hover .bubble { fill-opacity: 1; }
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=embedding" target="_blank" rel="noopener"><title>Saudi Arabia · Embedding · 28 entries · 11K downloads · most downloaded: GATE-AraBert-v1 (3K), Arabic-Triplet-Matryoshka-V2 (2K), ARA-Reranker-V1 (827)</title><circle class="bubble" cx="1144.8" cy="377.8" r="7" fill="#7C3AED"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=tool" target="_blank" rel="noopener"><title>Saudi Arabia · Tool · 19 entries</title><circle class="bubble" cx="1130.9" cy="371.7" r="4" fill="#475569"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=benchmark" target="_blank" rel="noopener"><title>Saudi Arabia · Benchmark · 25 entries · 2K downloads · most downloaded: AOSED (316), KITAB PDF-to-Markdown (reviewed) (223), Arabic GSM8K (206)</title><circle class="bubble" cx="1122.3" cy="361.2" r="5.4" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=dataset" target="_blank" rel="noopener"><title>Saudi Arabia · Dataset · 163 entries · 35K downloads · most downloaded: SARD (12K), CIDAR (3K), SARD Extended (2K)</title><circle class="bubble" cx="1119.5" cy="342.1" r="9.4" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=dataset" target="_blank" rel="noopener"><title>Saudi Arabia · Dataset · 164 entries · 35K downloads · most downloaded: SARD (12K), CIDAR (3K), SARD Extended (2K)</title><circle class="bubble" cx="1119.5" cy="342.1" r="9.4" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=org" target="_blank" rel="noopener"><title>Saudi Arabia · Organisation · 35 entries · 326 downloads · most downloaded: King Saud University (326)</title><circle class="bubble" cx="1127.8" cy="325.7" r="4.5" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA" target="_blank" rel="noopener">
-<title>Saudi Arabia, 344 entries</title>
+<title>Saudi Arabia, 345 entries</title>
 <text class="halo l-ar" x="1149.9" y="419.8" text-anchor="middle" lang="ar">السعودية</text>
 <text class="halo l-en" x="1149.9" y="438.8" text-anchor="middle">Saudi Arabia</text>
-<text class="halo l-n" x="1149.9" y="456.8" text-anchor="middle">344 entries</text>
+<text class="halo l-n" x="1149.9" y="456.8" text-anchor="middle">345 entries</text>
 </a>
 </g>
 <g class="legend" transform="translate(14,565)">
@@ -462,7 +462,7 @@ a:hover .bubble { fill-opacity: 1; }
 <rect class="s3" x="229.4" y="32" width="68.8" height="11"/>
 <text class="lg" x="229.4" y="60">33–106</text>
 <rect class="s4" x="301.2" y="32" width="68.8" height="11"/>
-<text class="lg" x="301.2" y="60">107–344</text>
+<text class="lg" x="301.2" y="60">107–345</text>
 <rect class="unlisted" x="14" y="79" width="28" height="12"/>
 <text class="lg" x="50" y="90">Arab League, nothing listed yet</text>
 <text class="lg-h" x="14" y="120">Bubble area: Hugging Face downloads per type</text>
@@ -488,5 +488,5 @@ a:hover .bubble { fill-opacity: 1; }
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=org" target="_blank" rel="noopener"><title>International · Organisation · 23 entries</title><circle class="over" cx="650.7" cy="965" r="7"/><circle class="bubble" cx="650.7" cy="965" r="4" fill="#334155"/><text class="di-t" x="688.7" y="962">Organisation</text><text class="di-n" x="688.7" y="980">23 entries</text></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=agent-skill" target="_blank" rel="noopener"><title>International · Agent skill · 34 entries</title><circle class="over" cx="846.7" cy="965" r="7"/><circle class="bubble" cx="846.7" cy="965" r="4" fill="#9D174D"/><text class="di-t" x="884.7" y="962">Agent skill</text><text class="di-n" x="884.7" y="980">34 entries</text></a>
 <line class="rule" x1="24" y1="1021" x2="1576" y2="1021"/>
-<text class="footer" x="1576" y="1041" text-anchor="end">Generated 2026-12-18 from 3302 entries · github.com/h9-tec/arabic-ai-atlas</text>
+<text class="footer" x="1576" y="1041" text-anchor="end">Generated 2026-12-18 from 3303 entries · github.com/h9-tec/arabic-ai-atlas</text>
 </svg>

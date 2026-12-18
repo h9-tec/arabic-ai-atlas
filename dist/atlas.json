@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-18",
-  "count": 3302,
+  "count": 3303,
   "entries": [
     {
       "id": "xtts-v2",
@@ -73737,6 +73737,25 @@
       "size": "2,293 sentences",
       "year": 2025,
       "notes": "A corpus of Arabic short tweets in the tourism domain annotated for sentiment analysis in positive, negative, and neutral classes.",
+      "metrics": null
+    },
+    {
+      "id": "saudi-arabia-ai-statistics-2026",
+      "name": "Saudi Arabia AI Statistics 2026",
+      "type": "dataset",
+      "country": "SA",
+      "org": "SaudiWe",
+      "license": "cc-by-4.0",
+      "modality": "none",
+      "tasks": [
+        "ai-statistics"
+      ],
+      "links": {
+        "github": "https://github.com/saudiwe/saudi-arabia-ai-statistics-2026",
+        "website": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/"
+      },
+      "year": 2026,
+      "notes": "Official Saudi AI-economy indicators (24,693 AI registrations, +31% YoY) from Ministry of Commerce, SDAIA and GASTAT. DOI 10.5281/zenodo.25190857",
       "metrics": null
     },
     {

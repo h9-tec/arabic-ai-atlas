@@ -48,7 +48,7 @@ a:hover .n { opacity: 0.85; }
 <line class="grid" x1="1217.5" y1="88" x2="1217.5" y2="1157"/>
 <line class="grid" x1="1560" y1="88" x2="1560" y2="1157"/>
 <text class="title" x="40" y="50">Arabic AI Atlas</text>
-<text class="sub" x="40" y="72">The Arabic AI ecosystem · 3302 entries · 2026-12-18</text>
+<text class="sub" x="40" y="72">The Arabic AI ecosystem · 3303 entries · 2026-12-18</text>
 <rect class="llm" x="1015" y="62" width="12" height="12" rx="3"/>
 <text class="legend" x="1031" y="72">LLM</text>
 <rect class="asr" x="1070" y="62" width="12" height="12" rx="3"/>
@@ -66,7 +66,7 @@ a:hover .n { opacity: 0.85; }
 <rect class="dataset" x="1491" y="62" width="12" height="12" rx="3"/>
 <text class="legend" x="1507" y="72">Dataset</text>
 <text class="colhead" x="275.6" y="105" text-anchor="middle">🇸🇦 SA</text>
-<text class="colsub" x="275.6" y="122" text-anchor="middle">Saudi Arabia · 309</text>
+<text class="colsub" x="275.6" y="122" text-anchor="middle">Saudi Arabia · 310</text>
 <text class="colhead" x="446.9" y="105" text-anchor="middle">🇦🇪 AE</text>
 <text class="colsub" x="446.9" y="122" text-anchor="middle">UAE · 146</text>
 <text class="colhead" x="618.1" y="105" text-anchor="middle">🇪🇬 EG</text>
@@ -234,13 +234,13 @@ a:hover .n { opacity: 0.85; }
 <a href="https://huggingface.co/asafaya/bert-base-arabic" target="_blank" rel="noopener"><title>asafaya/bert-base-arabic · asafaya · 8K downloads</title><rect class="n embedding" x="1272.6" y="852" width="155.3" height="28" rx="5"/><text class="nl" x="1350.2" y="870" text-anchor="middle">asafaya/bert-base-arabic</text></a>
 <a href="https://github.com/h9-tec/arabic-ai-atlas#-tools" target="_blank" rel="noopener"><title>338 more in the README</title><rect class="n more" x="1432.9" y="852" width="72" height="28" rx="5"/><text class="nl" x="1468.9" y="870" text-anchor="middle">+338 more</text></a>
 <text class="bandlabel" x="54" y="974">Datasets</text>
-<text class="bandsub" x="54" y="990">1163 entries</text>
+<text class="bandsub" x="54" y="990">1164 entries</text>
 <a href="https://huggingface.co/datasets/riotu-lab/SARD" target="_blank" rel="noopener"><title>SARD · riotu-lab · 12K downloads</title><rect class="n dataset" x="196.4" y="958" width="158.5" height="28" rx="5"/><text class="nl" x="275.6" y="976" text-anchor="middle">SARD</text></a>
 <a href="https://huggingface.co/datasets/arbml/CIDAR" target="_blank" rel="noopener"><title>CIDAR · ARBML · 3K downloads</title><rect class="n dataset" x="202.6" y="991" width="146.1" height="28" rx="5"/><text class="nl" x="275.6" y="1009" text-anchor="middle">CIDAR</text></a>
 <a href="https://huggingface.co/datasets/riotu-lab/SARD-Extended" target="_blank" rel="noopener"><title>SARD Extended · riotu-lab · 1K downloads</title><rect class="n dataset" x="205.9" y="1024" width="139.4" height="28" rx="5"/><text class="nl" x="275.6" y="1042" text-anchor="middle">SARD Extended</text></a>
 <a href="https://huggingface.co/datasets/SultanR/smolkalam" target="_blank" rel="noopener"><title>SmolKalam · KAUST · 1K downloads</title><rect class="n dataset" x="207.6" y="1057" width="136.1" height="28" rx="5"/><text class="nl" x="275.6" y="1075" text-anchor="middle">SmolKalam</text></a>
 <a href="https://huggingface.co/datasets/Misraj/Misraj-DocOCR" target="_blank" rel="noopener"><title>Misraj-DocOCR · Misraj AI · 1K downloads</title><rect class="n dataset" x="207.9" y="1090" width="135.5" height="28" rx="5"/><text class="nl" x="275.6" y="1108" text-anchor="middle">Misraj-DocOCR</text></a>
-<a href="https://github.com/h9-tec/arabic-ai-atlas#-datasets" target="_blank" rel="noopener"><title>158 more in the README</title><rect class="n more" x="239.6" y="1123" width="72" height="28" rx="5"/><text class="nl" x="275.6" y="1141" text-anchor="middle">+158 more</text></a>
+<a href="https://github.com/h9-tec/arabic-ai-atlas#-datasets" target="_blank" rel="noopener"><title>159 more in the README</title><rect class="n more" x="239.6" y="1123" width="72" height="28" rx="5"/><text class="nl" x="275.6" y="1141" text-anchor="middle">+159 more</text></a>
 <a href="https://huggingface.co/datasets/MBZUAI/ClArTTS" target="_blank" rel="noopener"><title>ClArTTS · MBZUAI · 2K downloads</title><rect class="n dataset" x="374.2" y="958" width="145.4" height="28" rx="5"/><text class="nl" x="446.9" y="976" text-anchor="middle">ClArTTS</text></a>
 <a href="https://huggingface.co/datasets/MBZUAI/ArVoice" target="_blank" rel="noopener"><title>ArVoice · MBZUAI · 1K downloads</title><rect class="n dataset" x="376.7" y="991" width="140.3" height="28" rx="5"/><text class="nl" x="446.9" y="1009" text-anchor="middle">ArVoice</text></a>
 <a href="https://huggingface.co/datasets/MBZUAI-Paris/Darija-SFT-Mixture" target="_blank" rel="noopener"><title>Darija-SFT-Mixture · MBZUAI-Paris Lab · 1K downloads</title><rect class="n dataset" x="378.1" y="1024" width="137.6" height="28" rx="5"/><text class="nl" x="446.9" y="1042" text-anchor="middle">Darija-SFT-Mixture</text></a>
@@ -277,5 +277,5 @@ a:hover .n { opacity: 0.85; }
 <a href="https://huggingface.co/datasets/zaibihassan/Quranic-Translation-Audio-Data" target="_blank" rel="noopener"><title>Quranic Translation Audio Data · zaibihassan · 200K downloads</title><rect class="n dataset" x="1296.7" y="1057" width="184.1" height="28" rx="5"/><text class="nl" x="1388.8" y="1075" text-anchor="middle">Quranic Translation Audio Da…</text></a>
 <a href="https://huggingface.co/datasets/ieasybooks-org/shamela-waqfeya-library" target="_blank" rel="noopener"><title>shamela waqfeya library · ieasybooks · 161K downloads</title><rect class="n dataset" x="1259.2" y="1090" width="182.1" height="28" rx="5"/><text class="nl" x="1350.2" y="1108" text-anchor="middle">shamela waqfeya library</text></a>
 <a href="https://github.com/h9-tec/arabic-ai-atlas#-datasets" target="_blank" rel="noopener"><title>705 more in the README</title><rect class="n more" x="1446.3" y="1090" width="72" height="28" rx="5"/><text class="nl" x="1482.3" y="1108" text-anchor="middle">+705 more</text></a>
-<text class="footer" x="1560" y="1179" text-anchor="end">Generated 2026-12-18 from 3302 entries · github.com/h9-tec/arabic-ai-atlas</text>
+<text class="footer" x="1560" y="1179" text-anchor="end">Generated 2026-12-18 from 3303 entries · github.com/h9-tec/arabic-ai-atlas</text>
 </svg>

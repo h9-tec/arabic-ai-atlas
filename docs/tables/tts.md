@@ -4,16 +4,16 @@
 
 | Name | Org | Country | License | ⬇ Downloads | Updated | Links |
 | --- | --- | --- | --- | --- | --- | --- |
-| XTTS-v2 | Coqui | 🌍 INTL | coqui-public-model-license | 4.3M | 2023-12-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/coqui/XTTS-v2) |
-| Multilingual Chatterbox | Resemble AI | 🌍 INTL | mit | 4.2M | 2026-06-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ResembleAI/chatterbox) |
+| XTTS-v2 | Coqui | 🌍 INTL | coqui-public-model-license | 4.4M | 2023-12-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/coqui/XTTS-v2) |
+| Multilingual Chatterbox | Resemble AI | 🌍 INTL | mit | 4.3M | 2026-06-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ResembleAI/chatterbox) |
+| Nabra-82M-v0.1 | oddadmix | 🇪🇬 EG | apache-2.0 | 67K | 2026-07-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/Nabra-82M-v0.1) |
 | facebook/mms-tts-ara | Meta | 🌍 INTL | cc-by-nc-4.0 | 8K | 2023-09-01 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/facebook/mms-tts-ara) |
 | arabic-emirati-female-piper | Vadim Belsky | 🇦🇪 AE | mit | 6K | 2025-12-01 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/arabic-emirati-female-piper) |
-| Audar TTS V1 Flash | Audar AI | 🌍 INTL | other | 5K | 2026-07-07 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/audarai/Audar-TTS-V1-Flash) |
+| Audar TTS V1 Flash | Audar AI | 🌍 INTL | other | 6K | 2026-07-07 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/audarai/Audar-TTS-V1-Flash) |
 | habibi-tts-doda-darija | Jip7e | 🇲🇦 MA | apache-2.0 | 4K | 2026-08-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Jip7e/habibi-tts-doda-darija) |
 | Audar TTS V1 Turbo | Audar AI | 🌍 INTL | other | 3K | 2026-07-07 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/audarai/Audar-TTS-V1-Turbo) |
 | NAMAA-Saudi-TTS-V2 | NAMAA-Space | 🇸🇦 SA | cc-by-nc-sa-4.0 | 3K | 2026-04-21 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/NAMAA-Saudi-TTS-V2) |
 | Arabic-F5-TTS-v2 | IbrahimSalah | 🌍 INTL | fair-noncommercial-research-license | 2K | 2026-11-20 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IbrahimSalah/Arabic-F5-TTS-v2) |
-| Nabra-82M-v0.1 | oddadmix | 🇪🇬 EG | apache-2.0 | 2K | 2026-07-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/Nabra-82M-v0.1) |
 | f5tts-algerian-darja | Touati Kamel | 🇩🇿 DZ | apache-2.0 | 2K | 2026-09-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/touati-kamel/f5tts-algerian-darja) |
 | DarijaTTS-v0.1-500M | Kandir Research | 🇲🇦 MA | apache-2.0 | 1K | 2025-11-26 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/KandirResearch/DarijaTTS-v0.1-500M) |
 | NAMAA-Egyptian-TTS | NAMAA-Space | 🇸🇦 SA | mit | 1K | 2026-03-04 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS) |
@@ -21,47 +21,47 @@
 | SILMA TTS v1 | SILMA AI | 🌍 INTL | apache-2.0 | 1K | 2026-08-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/silma-ai/silma-tts) [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/SILMA-AI/silma-tts) |
 | KasbahTTS-V0 | MenaVoice | 🌍 INTL | mit | 1K | 2026-07-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MenaVoice/KasbahTTS-V0) |
 | Lahgtna OmniVoice v2 | oddadmix | 🇪🇬 EG | unknown | 1K | 2026-06-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/lahgtna-omnivoice-v2) |
-| F5-TTS-Arabic | IbrahimSalah | 🌍 INTL | unknown | 867 | 2025-11-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IbrahimSalah/F5-TTS-Arabic) |
-| LLMVoX | MBZUAI | 🇦🇪 AE | cc-by-nc-sa-4.0 | 818 | 2025-03-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MBZUAI/LLMVoX) |
-| Arabic-TTS-Spark | IbrahimSalah | 🌍 INTL | fair-noncommercial-research-license | 774 | 2025-11-27 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IbrahimSalah/Arabic-TTS-Spark) |
-| Fasih TTS V1 | NightPrince | 🌍 INTL | other | 653 | 2026-10-02 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NightPrince/Fasih-TTS-V1) |
-| NileTTS-XTTS | KickItLikeShika | 🌍 INTL | apache-2.0 | 583 | 2026-03-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/KickItLikeShika/NileTTS-XTTS) |
-| Nabra 7M Distill | oddadmix | 🇪🇬 EG | apache-2.0 | 544 | 2026-09-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/Nabra-7M-Distill) |
-| qwen3.5 TTS Emirati | Vadim Belsky | 🇦🇪 AE | apache-2.0 | 539 | 2026-03-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/qwen3.5-TTS-Emirati) |
-| NAMAA-Saudi-TTS | NAMAA-Space | 🇸🇦 SA | mit | 526 | 2026-01-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/NAMAA-Saudi-TTS) |
-| Hadra-TTS-f5 | Algerian NLP | 🇩🇿 DZ | apache-2.0 | 481 | 2026-11-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/algerian-nlp/Hadra-TTS-f5) |
-| speecht5_tts_clartts_ar | MBZUAI | 🇦🇪 AE | cc-by-nc-4.0 | 377 | 2025-09-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MBZUAI/speecht5_tts_clartts_ar) |
-| Magpie-TTS-Saudi-Arabic | Ahmed Eladl | 🇸🇦 SA | cc-by-nc-4.0 | 296 | 2026-08-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/AhmedEladl/Magpie-TTS-Saudi-Arabic) |
-| EGTTS V0.1 | OmarSamir | 🌍 INTL | other | 280 | 2025-03-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/OmarSamir/EGTTS-V0.1) |
-| qwen3 TTS KSA | Vadim Belsky | 🇦🇪 AE | apache-2.0 | 260 | 2026-03-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/qwen3-TTS-KSA) |
-| Lahgtna Chatterbox v1 | oddadmix | 🇪🇬 EG | mit | 235 | 2026-04-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/lahgtna-chatterbox-v1) |
-| chatterbox-egyptian-v0 | oddadmix | 🇪🇬 EG | mit | 215 | 2026-04-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/chatterbox-egyptian-v0) |
-| Egy Arabic Qwen3 TTS 12Hz 1.7B Base | itshamdi404 | 🌍 INTL | apache-2.0 | 202 | 2026-03-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/itshamdi404/Egy_Arabic_Qwen3-TTS-12Hz-1.7B-Base) |
-| leva tts | Mohammed Aly | 🌍 INTL | cc-by-nc-4.0 | 186 | 2026-06-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/mohammedaly22/leva-tts) |
-| lahja sa ahmad v1 | wasmdashai | 🌍 INTL | unknown | 175 | 2026-07-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/lahja-sa-ahmad-v1) |
-| Saudi tts v4 | khalidhabbash | 🌍 INTL | cc-by-nc-sa-4.0 | 142 | 2026-09-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/khalidhabbash/Saudi-tts-v4) |
-| f5-tts-egyptian-arabic | MAdel121 | 🌍 INTL | cc-by-nc-4.0 | 101 | 2026-02-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MAdel121/f5-tts-egyptian-arabic) |
-| vits ar | wasmdashai | 🌍 INTL | afl-3.0 | 96 | 2024-09-05 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/vits-ar) |
-| emirati fastpitch bilingual v1.0 | Vadim Belsky | 🇦🇪 AE | cc-by-4.0 | 78 | 2026-01-04 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/emirati-fastpitch-bilingual-v1.0) |
-| kani tts 400m ar | nineninesix | 🌍 INTL | other | 71 | 2026-02-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/nineninesix/kani-tts-400m-ar) |
-| vits ar sa huba | wasmdashai | 🌍 INTL | unknown | 69 | 2024-09-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/vits-ar-sa-huba) |
-| lahja sa huba v1 | wasmdashai | 🌍 INTL | unknown | 65 | 2026-07-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/lahja-sa-huba-v1) |
-| Sofelia TTS | hamdallah | 🌍 INTL | apache-2.0 | 63 | 2026-01-19 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/hamdallah/Sofelia-TTS) |
-| speecht5 tts Arabic | Reyouf | 🌍 INTL | mit | 55 | 2024-04-06 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Reyouf/speecht5_tts_Arabic) |
-| darija omnivoice kore v1 | ai-ssam | 🌍 INTL | cc-by-nc-4.0 | 52 | 2026-09-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ai-ssam/darija-omnivoice-kore-v1) |
-| arabic tts xtts v2 | Moeeldouma | 🌍 INTL | other | 37 | 2026-11-22 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Moeeldouma/arabic-tts-xtts-v2) |
-| Arabic MMS Speech Synthesis | SeyedAli | 🌍 INTL | cc-by-nc-4.0 | 35 | 2023-09-20 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/SeyedAli/Arabic-Speech-synthesis-MMS) |
-| voho-saudi-speak-0.6b | Voho AI | 🇸🇦 SA | cc-by-nc-sa-4.0 | 35 | 2026-09-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/VohoAI/voho-saudi-speak-0.6b) |
-| Orpheus-TTS-MediaSpeech-AR | kadirnar | 🌍 INTL | unknown | 31 | 2025-04-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/kadirnar/Orpheus-TTS-MediaSpeech-AR) |
+| F5-TTS-Arabic | IbrahimSalah | 🌍 INTL | unknown | 872 | 2025-11-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IbrahimSalah/F5-TTS-Arabic) |
+| Arabic-TTS-Spark | IbrahimSalah | 🌍 INTL | fair-noncommercial-research-license | 771 | 2025-11-27 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/IbrahimSalah/Arabic-TTS-Spark) |
+| Fasih TTS V1 | NightPrince | 🌍 INTL | other | 670 | 2026-10-02 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NightPrince/Fasih-TTS-V1) |
+| NileTTS-XTTS | KickItLikeShika | 🌍 INTL | apache-2.0 | 640 | 2026-03-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/KickItLikeShika/NileTTS-XTTS) |
+| Hadra-TTS-f5 | Algerian NLP | 🇩🇿 DZ | apache-2.0 | 606 | 2026-11-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/algerian-nlp/Hadra-TTS-f5) |
+| LLMVoX | MBZUAI | 🇦🇪 AE | cc-by-nc-sa-4.0 | 599 | 2025-03-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MBZUAI/LLMVoX) |
+| Nabra 7M Distill | oddadmix | 🇪🇬 EG | apache-2.0 | 578 | 2026-09-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/Nabra-7M-Distill) |
+| NAMAA-Saudi-TTS | NAMAA-Space | 🇸🇦 SA | mit | 551 | 2026-01-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/NAMAA-Saudi-TTS) |
+| qwen3.5 TTS Emirati | Vadim Belsky | 🇦🇪 AE | apache-2.0 | 538 | 2026-03-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/qwen3.5-TTS-Emirati) |
+| speecht5_tts_clartts_ar | MBZUAI | 🇦🇪 AE | cc-by-nc-4.0 | 456 | 2025-09-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MBZUAI/speecht5_tts_clartts_ar) |
+| EGTTS V0.1 | OmarSamir | 🌍 INTL | other | 289 | 2025-03-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/OmarSamir/EGTTS-V0.1) |
+| qwen3 TTS KSA | Vadim Belsky | 🇦🇪 AE | apache-2.0 | 272 | 2026-03-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/qwen3-TTS-KSA) |
+| Lahgtna Chatterbox v1 | oddadmix | 🇪🇬 EG | mit | 245 | 2026-04-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/lahgtna-chatterbox-v1) |
+| Saudi tts v4 | khalidhabbash | 🌍 INTL | cc-by-nc-sa-4.0 | 243 | 2026-09-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/khalidhabbash/Saudi-tts-v4) |
+| chatterbox-egyptian-v0 | oddadmix | 🇪🇬 EG | mit | 222 | 2026-04-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/chatterbox-egyptian-v0) |
+| Magpie-TTS-Saudi-Arabic | Ahmed Eladl | 🇸🇦 SA | cc-by-nc-4.0 | 221 | 2026-08-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/AhmedEladl/Magpie-TTS-Saudi-Arabic) |
+| Egy Arabic Qwen3 TTS 12Hz 1.7B Base | itshamdi404 | 🌍 INTL | apache-2.0 | 204 | 2026-03-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/itshamdi404/Egy_Arabic_Qwen3-TTS-12Hz-1.7B-Base) |
+| leva tts | Mohammed Aly | 🌍 INTL | cc-by-nc-4.0 | 187 | 2026-06-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/mohammedaly22/leva-tts) |
+| lahja sa ahmad v1 | wasmdashai | 🌍 INTL | unknown | 181 | 2026-07-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/lahja-sa-ahmad-v1) |
+| f5-tts-egyptian-arabic | MAdel121 | 🌍 INTL | cc-by-nc-4.0 | 107 | 2026-02-13 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MAdel121/f5-tts-egyptian-arabic) |
+| vits ar | wasmdashai | 🌍 INTL | afl-3.0 | 86 | 2024-09-05 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/vits-ar) |
+| emirati fastpitch bilingual v1.0 | Vadim Belsky | 🇦🇪 AE | cc-by-4.0 | 81 | 2026-01-04 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/vadimbelsky/emirati-fastpitch-bilingual-v1.0) |
+| kani tts 400m ar | nineninesix | 🌍 INTL | other | 80 | 2026-02-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/nineninesix/kani-tts-400m-ar) |
+| vits ar sa huba | wasmdashai | 🌍 INTL | unknown | 72 | 2024-09-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/vits-ar-sa-huba) |
+| lahja sa huba v1 | wasmdashai | 🌍 INTL | unknown | 69 | 2026-07-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/wasmdashai/lahja-sa-huba-v1) |
+| Sofelia TTS | hamdallah | 🌍 INTL | apache-2.0 | 64 | 2026-01-19 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/hamdallah/Sofelia-TTS) |
+| darija omnivoice kore v1 | ai-ssam | 🌍 INTL | cc-by-nc-4.0 | 62 | 2026-09-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ai-ssam/darija-omnivoice-kore-v1) |
+| speecht5 tts Arabic | Reyouf | 🌍 INTL | mit | 54 | 2024-04-06 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Reyouf/speecht5_tts_Arabic) |
+| voho-saudi-speak-0.6b | Voho AI | 🇸🇦 SA | cc-by-nc-sa-4.0 | 42 | 2026-09-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/VohoAI/voho-saudi-speak-0.6b) |
+| Arabic MMS Speech Synthesis | SeyedAli | 🌍 INTL | cc-by-nc-4.0 | 37 | 2023-09-20 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/SeyedAli/Arabic-Speech-synthesis-MMS) |
+| arabic tts xtts v2 | Moeeldouma | 🌍 INTL | other | 34 | 2026-11-22 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Moeeldouma/arabic-tts-xtts-v2) |
+| Orpheus-TTS-MediaSpeech-AR | kadirnar | 🌍 INTL | unknown | 32 | 2025-04-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/kadirnar/Orpheus-TTS-MediaSpeech-AR) |
+| tts transformer ar cv7 | Meta | 🌍 INTL | unknown | 27 | 2022-01-28 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/facebook/tts_transformer-ar-cv7) |
 | chatterbox multilingual finetuned arabic | juliardi | 🌍 INTL | mit | 20 | 2026-01-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/juliardi/chatterbox-multilingual-finetuned-arabic) |
-| tts transformer ar cv7 | Meta | 🌍 INTL | unknown | 20 | 2022-01-28 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/facebook/tts_transformer-ar-cv7) |
-| Spark TTS Arabic Complete | azeddinShr | 🌍 INTL | apache-2.0 | 16 | 2025-12-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/azeddinShr/Spark-TTS-Arabic-Complete) |
-| VibeVoice-Egy | MAdel121 | 🌍 INTL | mit | 15 | 2026-03-02 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MAdel121/VibeVoice-Egy) |
+| Spark TTS Arabic Complete | azeddinShr | 🌍 INTL | apache-2.0 | 17 | 2025-12-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/azeddinShr/Spark-TTS-Arabic-Complete) |
+| VibeVoice-Egy | MAdel121 | 🌍 INTL | mit | 17 | 2026-03-02 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MAdel121/VibeVoice-Egy) |
+| Tunisian-TTS | Oussema Nouira | 🇹🇳 TN | cc-by-nc-4.0 | 14 | 2026-06-19 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Nouira-Oussema/Tunisian-TTS) |
 | Spark TTS Arabic | MrEzzat | 🌍 INTL | cc-by-nc-sa-4.0 | 12 | 2025-09-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MrEzzat/Spark_TTS_Arabic) |
-| Tunisian-TTS | Oussema Nouira | 🇹🇳 TN | cc-by-nc-4.0 | 12 | 2026-06-19 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Nouira-Oussema/Tunisian-TTS) |
-| xtts-omani-qlora-merged | AhmedHamedElheity | 🌍 INTL | mit | 10 | 2025-09-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/AhmedHamedElheity/xtts-omani-qlora-merged) |
+| xtts-omani-qlora-merged | AhmedHamedElheity | 🌍 INTL | mit | 8 | 2025-09-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/AhmedHamedElheity/xtts-omani-qlora-merged) |
 | Seasmed Fine Tuned on Common Voice 17 Arabic | samehelalfi | 🌍 INTL | apache-2.0 | 7 | 2025-07-07 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/samehelalfi/Seasmed-Fine-Tuned-on-Common-Voice-17-Arabic) |
-| Magpie Saqr Najdi | mabahboh | 🌍 INTL | other | 4 | 2026-09-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/mabahboh/Magpie-Saqr-Najdi) |
+| Magpie Saqr Najdi | mabahboh | 🌍 INTL | other | 3 | 2026-09-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/mabahboh/Magpie-Saqr-Najdi) |
 | saudi tts | Ahmed Eladl | 🇸🇦 SA | apache-2.0 | 2 | 2025-12-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/AhmedEladl/saudi-tts) |
 | 3arab TTS 500M v2 | sherif1313 | 🌍 INTL | apache-2.0 | 0 | 2026-06-12 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/sherif1313/3arab-TTS-500M-v2) |
 | 3arab-TTS-500M-v2-VoiceDesign | sherif1313 | 🌍 INTL | apache-2.0 | 0 | 2026-06-22 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/sherif1313/3arab-TTS-500M-v2-VoiceDesign) |
@@ -92,4 +92,4 @@
 
 ---
 
-_Generated 2026-12-17. Do not edit by hand._
+_Generated 2026-12-18. Do not edit by hand._

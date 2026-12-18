@@ -1,4 +1,4 @@
-# Datasets (1163)
+# Datasets (1164)
 
 [← README](../../README.md) · [interactive map](https://h9-tec.github.io/arabic-ai-atlas/#type=dataset)
 
@@ -1118,6 +1118,7 @@
 | SAMER | CAMeL Lab, NYUAD | 🇦🇪 AE | — | unknown | — | — | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](http://samer.camel-lab.com/) |
 | SAMER readability lexicon | NYU Abu Dhabi | 🇦🇪 AE | 26,000 tokens | other | — | — | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://aclanthology.org/2020.lrec-1.373.pdf) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://camel.abudhabi.nyu.edu/samer-readability-lexicon/) |
 | SAtour | King AbdulAziz University | 🇸🇦 SA | 2,293 sentences | unknown | — | — | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sbasabain/SAtour-A-dataset-with-Zero-shot-automatic-labelling-for-Arabic-short-text-Sentiment-Analysis) [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://doi.org/10.1111/exsy.70030) |
+| Saudi Arabia AI Statistics 2026 | SaudiWe | 🇸🇦 SA | — | cc-by-4.0 | — | — | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/) |
 | Saudi Aswat Corpus | King Salman Global Academy for Arabic Language | 🌍 INTL | 2,500 hours | unknown | — | — | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.124.pdf) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://falak.ksaa.gov.sa/corpora) |
 | Saudi Dialect Corpus (SDC) | Taghreed Tarmom | 🌍 INTL | — | unknown | — | — | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/TaghreedT/SDC) |
 | Saudi Dialect Irony Dataset | iWAN research group (KSU) | 🇸🇦 SA | — | unknown | — | — | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/iwan-rg/Saudi-Dialect-Irony-Dataset) |

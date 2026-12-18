@@ -66653,18 +66653,22 @@
       "id": "kazma",
       "name": "Kazma",
       "type": "agent-skill",
-      "country": "INTL",
-      "org": "Mubder",
-      "license": "unknown",
-      "modality": "none",
+      "country": "KW",
+      "org": "KazmaAI",
+      "license": "mit",
+      "modality": "multimodal",
       "tasks": [
-        "agent-skill"
+        "agent-skill",
+        "chat",
+        "research",
+        "retrieval"
       ],
       "links": {
-        "github": "https://github.com/Mubder/kazma"
+        "github": "https://github.com/KazmaAI/kazma",
+        "website": "https://kazma.ai/"
       },
       "year": 2026,
-      "notes": "Self-hosted agent platform, bilingual English and Arabic by design.",
+      "notes": "Self-hosted AI agent for English and Arabic with persistent memory, web research and chat integrations. Created by Mubder.",
       "metrics": null
     },
     {

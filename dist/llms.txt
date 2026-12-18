@@ -1,11 +1,11 @@
 # Arabic AI Atlas
 
-> The Arabic AI ecosystem as a map, a list, and a skill your agent can install. 3303 entries, generated 2026-12-16.
+> The Arabic AI ecosystem as a map, a list, and a skill your agent can install. 3302 entries, generated 2026-12-18.
 
 ## Models
 
-- [whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo): 4x faster Whisper, Arabic support, MIT license
 - [XTTS-v2](https://huggingface.co/coqui/XTTS-v2): Coqui's multilingual voice cloning, Arabic support, 6s cloning
+- [whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo): 4x faster Whisper, Arabic support, MIT license
 - [Multilingual Chatterbox](https://huggingface.co/ResembleAI/chatterbox): Resemble AI Chatterbox multilingual TTS model covering 22 languages including Arabic.
 - [openai/whisper-large-v3](https://huggingface.co/openai/whisper-large-v3): Supports Arabic among many languages
 - [wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic): Fine-tuned on Common Voice & Arabic Speech Corpus
@@ -16,19 +16,19 @@
 - [MMS-1b-all](https://huggingface.co/facebook/mms-1b-all): Meta's Massively Multilingual Speech, ASR for 1100+ languages
 - [Phi-4](https://huggingface.co/microsoft/phi-4): Multilingual with Arabic, compact & efficient
 - [Qari-OCR-v0.3-VL-2B-Instruct](https://huggingface.co/NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct): Qari OCR v0.3, 2B Qwen2-VL based Arabic OCR with diacritics support.
-- [cohere-transcribe-arabic-07-2026](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026): Cohere Transcribe specialised for Arabic speech recognition.
 - [AraPoemBERT](https://huggingface.co/faisalq/bert-base-arapoembert): BERT model pretrained on Arabic poetry for meter, rhyme, sentiment classification.
+- [cohere-transcribe-arabic-07-2026](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026): Cohere Transcribe specialised for Arabic speech recognition.
 - [qwen3-asr-arabic-uae](https://huggingface.co/vadimbelsky/qwen3-asr-arabic-uae): Qwen3-ASR fine-tuned for Emirati Arabic.
 - [bert-base-arabic-camelbert-mix-sentiment](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment): CAMeLBERT-Mix fine-tuned for Arabic sentiment analysis.
 - [SentimentArEng](https://huggingface.co/qandos0/SentimentArEng): Fine-tune of cardiffnlp twitter-xlm-roberta-base-sentiment for Arabic-English sentiment classification.
 - [opus-mt-ar-en](https://huggingface.co/Helsinki-NLP/opus-mt-ar-en): Translation AR→EN - Helsinki-NLP (12.4M+ downloads)
+- [Nabra-82M-v0.1](https://huggingface.co/oddadmix/Nabra-82M-v0.1): Nabra 82M compact Arabic text-to-speech.
 - [muaalem model v3 2](https://huggingface.co/obadx/muaalem-model-v3_2): Arabic automatic speech recognition model fine-tuned from facebook/w2v-bert-2.0 trained on obadx/muaalem-annotated-v3.
 - [QwenCleo-ASR](https://huggingface.co/mohammedaly22/QwenCleo-ASR): Arabic automatic speech recognition model fine-tuned from Qwen/Qwen3-ASR-1.7B.
 - [arabic english bge m3](https://huggingface.co/sayed0am/arabic-english-bge-m3): This model is a 36.2% smaller version of BAAI/bge-m3 for the Arabic language.
 - [opus mt tc big ar en](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-ar-en): Neural machine translation model for translating from Arabic (ar) to English (en).
 - [Arabic-handwritten-OCR-4bit-Qwen2.5-VL-3B-v2](https://huggingface.co/sherif1313/Arabic-handwritten-OCR-4bit-Qwen2.5-VL-3B-v2): 4-bit Qwen2.5-VL 3B for Arabic handwritten OCR.
 - [Whisper Quran](https://huggingface.co/tarteel-ai/whisper-base-ar-quran): Whisper fine-tuned for Quranic recitation recognition
-- [Arabic SBERT 100K](https://huggingface.co/akhooli/Arabic-SBERT-100K): This is a sentence-transformers model finetuned from aubmindlab/bert-base-arabertv02.
 
 ## Datasets
 
@@ -42,10 +42,10 @@
 - [quranic universal ayahs](https://huggingface.co/datasets/QUD-Technologies/quranic-universal-ayahs): Qur'anic ayah recitation audio with forced-alignment word and letter timestamps for ASR and segmentation.
 - [Quranic Recitation Data](https://huggingface.co/datasets/zaibihassan/Quranic-Recitation-Data): Large Quran recitation audio dataset with 100K-1M clips.
 - [Global-MMLU Lite](https://huggingface.co/datasets/CohereLabs/Global-MMLU-Lite): Lite version of Global-MMLU with 200 culturally sensitive and 200 culturally agnostic samples per language across 16 languages, including Arabic.
-- [Masri 100h](https://huggingface.co/datasets/ehabnegm/100-hour-Egyptian-dataset-single-speaker): 100h Egyptian Arabic single-narrator speech corpus, 15.6k released clips.
 - [Arabic Books](https://huggingface.co/datasets/MohamedRashad/arabic-books): 8,500 rows of full Arabic book texts.
-- [Aya Dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset): The Aya Dataset is a multilingual instruction fine-tuning dataset curated by an open-science community via Aya Annotation Platform from Cohere For AI.
+- [Masri 100h](https://huggingface.co/datasets/ehabnegm/100-hour-Egyptian-dataset-single-speaker): 100h Egyptian Arabic single-narrator speech corpus, 15.6k released clips.
 - [Quranic Word By Word Audio Data](https://huggingface.co/datasets/zaibihassan/Quranic-Word-By-Word-Audio-Data): Two word-by-word Quran recitation sets, Muallim (teacher style) and Mujawwad (tajweed style), for ASR and TTS.
+- [Aya Dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset): The Aya Dataset is a multilingual instruction fine-tuning dataset curated by an open-science community via Aya Annotation Platform from Cohere For AI.
 - [MMMLU](https://huggingface.co/datasets/openai/MMMLU): Translated the MMLU’s test set into 14 languages using professional human translators.
 - [wikiann](https://huggingface.co/datasets/unimelb-nlp/wikiann): Name tagging and linking for 282 languages from Wikipedia, with an Arabic subset.
 - [arabic stem lexicon](https://huggingface.co/datasets/TigreGotico/arabic-stem-lexicon): An undiacritized Arabic surface form → its most frequent diacritized stem.
@@ -69,22 +69,22 @@
 - [ArabicMMLU](https://huggingface.co/datasets/MBZUAI/ArabicMMLU): Multi-task language understanding from school exams
 - [FLORES-101](https://huggingface.co/datasets/gsarti/flores_101): Low-resource machine translation benchmark of 101 languages, with Arabic as one of them.
 - [ASR Code Switch](https://huggingface.co/datasets/Perle-ai/ASR_Code_Switch): A curated benchmark of 1,200 code-switching utterances (300 per language pair) for evaluating commercial ASR systems on multilingual speech.
-- [MMLU Arabic (FreedomIntelligence)](https://huggingface.co/datasets/FreedomIntelligence/MMLU_Arabic): MMLU translated into Arabic by gpt-3.5-turbo.
 - [TunisianMMLU](https://huggingface.co/datasets/linagora/TunisianMMLU): MMLU translated into Tunisian Derja, LINAGORA (France); evaluated with lighteval.
-- [MIRACL-VISION](https://huggingface.co/datasets/nvidia/miracl-vision): Multilingual visual document retrieval benchmark extending MIRACL with Wikipedia page images for 18 languages.
+- [MMLU Arabic (FreedomIntelligence)](https://huggingface.co/datasets/FreedomIntelligence/MMLU_Arabic): MMLU translated into Arabic by gpt-3.5-turbo.
 - [fa en ar handwritten ocr v1](https://huggingface.co/datasets/saeid1999/fa-en-ar-handwritten-ocr-v1): A large, clean, augmentation-rich synthetic handwriting dataset for training and benchmarking OCR / HTR models on Persian (fa), Arabic (ar) and English (en).
+- [MIRACL-VISION](https://huggingface.co/datasets/nvidia/miracl-vision): Multilingual visual document retrieval benchmark extending MIRACL with Wikipedia page images for 18 languages.
 - [OALL Arabic MMLU](https://huggingface.co/datasets/OALL/Arabic_MMLU): GPT-translated Arabic MMLU copy from FreedomIntelligence, used as an OALL v1 task.
-- [AlGhafa Arabic LLM Benchmark (Native)](https://huggingface.co/datasets/OALL/AlGhafa-Arabic-LLM-Benchmark-Native): Native-Arabic multiple-choice evaluation tasks used as OALL leaderboard tasks.
-- [ImageEval-ArabicNLP26](https://huggingface.co/datasets/QCRI/ImageEval-ArabicNLP26): It covers both of the shared task's tasks: AynVQA (Task 1), a culturally grounded Arabic multimodal benchmark for spoken visual question answering.
 - [CAMEL-Bench](https://huggingface.co/datasets/MBZUAI/CAMEL-Bench): Arabic large multimodal model benchmark across eight domains: OCR, charts, medical, remote sensing, video.
 - [flair-arabic-dialects-codeswitch-egy-lev](https://huggingface.co/megantosh/flair-arabic-dialects-codeswitch-egy-lev): Flair and fastText part-of-speech tagger for Egyptian and Levantine code-switched Arabic.
 - [AraDICE ArabicMMLU Egyptian](https://huggingface.co/datasets/QCRI/AraDICE-ArabicMMLU-egy): Egyptian-dialect translation of ArabicMMLU from the QCRI AraDiCE benchmark suite.
+- [AlGhafa Arabic LLM Benchmark (Native)](https://huggingface.co/datasets/OALL/AlGhafa-Arabic-LLM-Benchmark-Native): Native-Arabic multiple-choice evaluation tasks used as OALL leaderboard tasks.
 - [Belebele-Fleurs](https://huggingface.co/datasets/WueNLP/belebele-fleurs): Belebele-Fleurs extends BeleBele into a spoken SLU benchmark with multilingual multiple-choice listening comprehension QA from speech.
 - [EgyMMLU](https://huggingface.co/datasets/UBC-NLP/EgyMMLU): MMLU translated into Egyptian Arabic from UBC (Canada), released with NileChat.
+- [ImageEval-ArabicNLP26](https://huggingface.co/datasets/QCRI/ImageEval-ArabicNLP26): It covers both of the shared task's tasks: AynVQA (Task 1), a culturally grounded Arabic multimodal benchmark for spoken visual question answering.
 - [IdiomX](https://huggingface.co/datasets/aymansharara/IdiomX): Dataset: 190K+ examples • 12K+ idioms • 3 languages • 4 benchmark tasks It supports four benchmark tasks: 1.
-- [Arabic EXAMS (OALL)](https://huggingface.co/datasets/OALL/Arabic_EXAMS): Arabic subset of the EXAMS multilingual school-exam benchmark, an OALL task.
-- [AlGhafa Arabic LLM Benchmark (Translated)](https://huggingface.co/datasets/OALL/AlGhafa-Arabic-LLM-Benchmark-Translated): Machine-translated companion tasks to AlGhafa native, used in OALL v1.
+- [AraDICE-ArabicMMLU-lev](https://huggingface.co/datasets/QCRI/AraDICE-ArabicMMLU-lev): The AraDiCE dataset is crafted to assess the dialectal and cultural understanding of large language models (LLMs) within Arabic-speaking contexts.
 - [Alyah Emirati Benchmark](https://huggingface.co/datasets/tiiuae/alyah-emirati-benchmark): Emirati dialect benchmark for Arabic LLMs released alongside Falcon-Arabic work.
+- [Arabic EXAMS (OALL)](https://huggingface.co/datasets/OALL/Arabic_EXAMS): Arabic subset of the EXAMS multilingual school-exam benchmark, an OALL task.
 
 ## Papers
 

@@ -369,16 +369,20 @@
 - id: kazma
   name: Kazma
   type: agent-skill
-  country: INTL
-  org: Mubder
-  license: unknown
-  modality: none
+  country: KW
+  org: KazmaAI
+  license: mit
+  modality: multimodal
   tasks:
   - agent-skill
+  - chat
+  - research
+  - retrieval
   links:
-    github: https://github.com/Mubder/kazma
+    github: https://github.com/KazmaAI/kazma
+    website: https://kazma.ai/
   year: 2026
-  notes: Self-hosted agent platform, bilingual English and Arabic by design.
+  notes: 'Self-hosted AI agent for English and Arabic with persistent memory, web research and chat integrations. Created by Mubder.'
 - id: claude-code-rtl-extension
   name: Claude Code RTL Extension
   type: agent-skill
@@ -443,3 +447,18 @@
     github: https://github.com/EngDawood/video-caption
   year: 2026
   notes: MCP server and skill that burns Arabic or translated captions into videos.
+
+- id: humanpen-skill
+  name: HumanPen Skill
+  org: HumanPen
+  country: INTL
+  type: agent-skill
+  license: apache-2.0
+  modality: text
+  tasks:
+    - writing
+  links:
+    github: https://github.com/humanpen/humanpen-skill
+    website: https://humanpen.net
+  year: 2026
+  notes: Rewrites DOCX and PPTX files in Arabic and 34 other languages using HumanPen's credit-based cloud service. Apache-2.0 covers the skill code.

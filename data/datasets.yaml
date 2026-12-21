@@ -18861,3 +18861,26 @@
   year: 2026
   size: 19 records
   notes: SaudiWe compilation of Saudi AI statistics and related events from government and media sources. DOI 10.5281/zenodo.25190857
+
+- id: darbuka-arabic
+  name: Darbuka Arabic
+  type: dataset
+  country: AE
+  org: Bitmanager.ai
+  license: custom-noncommercial
+  modality: speech
+  tasks:
+  - asr
+  - tts
+  links:
+    hf: https://huggingface.co/datasets/bitmanagerai-speech-lab/darbuka_arabic_tts_dataset
+  size: 1,944 hours
+  year: 2026
+  dialects:
+  - egy
+  - gulf
+  tags:
+  - webdataset
+  - speech-quality
+  - consensus-transcription
+  notes: 943,731 Egyptian and Saudi clips. Training competing general-purpose foundation models on Audar-derived labels requires AudarAI's prior written consent (§5).

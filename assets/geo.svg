@@ -84,7 +84,7 @@ a:hover .bubble { fill-opacity: 1; }
 </defs>
 <rect class="bg" x="0" y="0" width="1600" height="1055"/>
 <text class="title" x="24" y="42">Arabic AI Atlas</text>
-<text class="sub" x="24" y="66">Where Arabic AI is built · 3303 entries · 2026-12-21</text>
+<text class="sub" x="24" y="66">Where Arabic AI is built · 3305 entries · 2026-12-21</text>
 <circle cx="764.4" cy="61" r="6.5" fill="#4F46E5"/>
 <text class="lg" x="774.4" y="66">LLM</text>
 <circle cx="824.3" cy="61" r="6.5" fill="#0891B2"/>
@@ -196,19 +196,6 @@ a:hover .bubble { fill-opacity: 1; }
 <text class="halo l-n empty" x="1251" y="750" text-anchor="middle">no entries yet</text>
 </a>
 </g>
-<g class="mark" data-code="KW">
-<line class="leader" x1="1186.7" y1="234.5" x2="1183.4" y2="120.2"/>
-<circle class="leader-dot" cx="1186.7" cy="234.5" r="2.4"/>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=llm" target="_blank" rel="noopener"><title>Kuwait · LLM · 1 entry · 54 downloads · most downloaded: Kuwaiti-Qwen3-v3 (54)</title><circle class="bubble" cx="1183.4" cy="111.2" r="4.2" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=dataset" target="_blank" rel="noopener"><title>Kuwait · Dataset · 1 entry</title><circle class="bubble" cx="1191.1" cy="124.8" r="4" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=org" target="_blank" rel="noopener"><title>Kuwait · Organisation · 1 entry</title><circle class="bubble" cx="1175.6" cy="124.8" r="4" fill="#334155"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW" target="_blank" rel="noopener">
-<title>Kuwait, 3 entries</title>
-<text class="halo l-ar" x="1201.6" y="116.9" text-anchor="start" lang="ar">الكويت</text>
-<text class="halo l-en" x="1201.6" y="135.9" text-anchor="start">Kuwait</text>
-<text class="halo l-n" x="1201.6" y="153.9" text-anchor="start">3 entries</text>
-</a>
-</g>
 <g class="mark" data-code="LY">
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY&amp;type=llm" target="_blank" rel="noopener"><title>Libya · LLM · 1 entry</title><circle class="bubble" cx="706" cy="303" r="4" fill="#4F46E5"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY&amp;type=asr" target="_blank" rel="noopener"><title>Libya · ASR · 1 entry · 44 downloads · most downloaded: whisper-small-libyan (44)</title><circle class="bubble" cx="713.8" cy="316.6" r="4.2" fill="#0891B2"/></a>
@@ -228,6 +215,20 @@ a:hover .bubble { fill-opacity: 1; }
 <text class="halo l-ar" x="1036.1" y="177.1" text-anchor="middle" lang="ar">سوريا</text>
 <text class="halo l-en" x="1036.1" y="196.1" text-anchor="middle">Syria</text>
 <text class="halo l-n" x="1036.1" y="214.1" text-anchor="middle">3 entries</text>
+</a>
+</g>
+<g class="mark" data-code="KW">
+<line class="leader" x1="1186.7" y1="234.5" x2="1183.4" y2="120.2"/>
+<circle class="leader-dot" cx="1186.7" cy="234.5" r="2.4"/>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=llm" target="_blank" rel="noopener"><title>Kuwait · LLM · 1 entry · 54 downloads · most downloaded: Kuwaiti-Qwen3-v3 (54)</title><circle class="bubble" cx="1183.4" cy="111.2" r="4.2" fill="#4F46E5"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=dataset" target="_blank" rel="noopener"><title>Kuwait · Dataset · 1 entry</title><circle class="bubble" cx="1192.4" cy="120.3" r="4" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=org" target="_blank" rel="noopener"><title>Kuwait · Organisation · 1 entry</title><circle class="bubble" cx="1183.4" cy="129.2" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW&amp;type=agent-skill" target="_blank" rel="noopener"><title>Kuwait · Agent skill · 1 entry</title><circle class="bubble" cx="1174.4" cy="120.3" r="4" fill="#9D174D"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=KW" target="_blank" rel="noopener">
+<title>Kuwait, 4 entries</title>
+<text class="halo l-ar" x="1201.6" y="116.9" text-anchor="start" lang="ar">الكويت</text>
+<text class="halo l-en" x="1201.6" y="135.9" text-anchor="start">Kuwait</text>
+<text class="halo l-n" x="1201.6" y="153.9" text-anchor="start">4 entries</text>
 </a>
 </g>
 <g class="mark" data-code="BH">
@@ -406,13 +407,13 @@ a:hover .bubble { fill-opacity: 1; }
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=tts" target="_blank" rel="noopener"><title>UAE · TTS · 6 entries · 9K downloads · most downloaded: arabic-emirati-female-piper (7K), LLMVoX (599), qwen3.5 TTS Emirati (538)</title><circle class="bubble" cx="1370.7" cy="227.4" r="6.7" fill="#0E7490"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=tool" target="_blank" rel="noopener"><title>UAE · Tool · 12 entries</title><circle class="bubble" cx="1356.8" cy="232.6" r="4" fill="#475569"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=benchmark" target="_blank" rel="noopener"><title>UAE · Benchmark · 31 entries · 23K downloads · most downloaded: EgyptianMMLU (6K), DarijaMMLU (6K), ArabicMMLU (3K)</title><circle class="bubble" cx="1340.9" cy="227.6" r="8.5" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=dataset" target="_blank" rel="noopener"><title>UAE · Dataset · 43 entries · 9K downloads · most downloaded: ClArTTS (3K), ArVoice (2K), Darija-SFT-Mixture (1K)</title><circle class="bubble" cx="1331.4" cy="210.6" r="6.8" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=dataset" target="_blank" rel="noopener"><title>UAE · Dataset · 44 entries · 9K downloads · most downloaded: ClArTTS (3K), ArVoice (2K), Darija-SFT-Mixture (1K)</title><circle class="bubble" cx="1331.4" cy="210.6" r="6.8" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=org" target="_blank" rel="noopener"><title>UAE · Organisation · 21 entries</title><circle class="bubble" cx="1334.5" cy="196" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE" target="_blank" rel="noopener">
-<title>UAE, 167 entries</title>
+<title>UAE, 168 entries</title>
 <text class="halo l-ar" x="1355.7" y="272.5" text-anchor="middle" lang="ar">الإمارات</text>
 <text class="halo l-en" x="1355.7" y="291.5" text-anchor="middle">UAE</text>
-<text class="halo l-n" x="1355.7" y="309.5" text-anchor="middle">167 entries</text>
+<text class="halo l-n" x="1355.7" y="309.5" text-anchor="middle">168 entries</text>
 </a>
 </g>
 <g class="mark" data-code="EG">
@@ -488,5 +489,5 @@ a:hover .bubble { fill-opacity: 1; }
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=org" target="_blank" rel="noopener"><title>International · Organisation · 23 entries</title><circle class="over" cx="650.7" cy="965" r="7"/><circle class="bubble" cx="650.7" cy="965" r="4" fill="#334155"/><text class="di-t" x="688.7" y="962">Organisation</text><text class="di-n" x="688.7" y="980">23 entries</text></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=agent-skill" target="_blank" rel="noopener"><title>International · Agent skill · 34 entries</title><circle class="over" cx="846.7" cy="965" r="7"/><circle class="bubble" cx="846.7" cy="965" r="4" fill="#9D174D"/><text class="di-t" x="884.7" y="962">Agent skill</text><text class="di-n" x="884.7" y="980">34 entries</text></a>
 <line class="rule" x1="24" y1="1021" x2="1576" y2="1021"/>
-<text class="footer" x="1576" y="1041" text-anchor="end">Generated 2026-12-21 from 3303 entries · github.com/h9-tec/arabic-ai-atlas</text>
+<text class="footer" x="1576" y="1041" text-anchor="end">Generated 2026-12-21 from 3305 entries · github.com/h9-tec/arabic-ai-atlas</text>
 </svg>

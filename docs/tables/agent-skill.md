@@ -1,4 +1,4 @@
-# Arabic Agent Skills (35)
+# Arabic Agent Skills (36)
 
 [← README](../../README.md) · [interactive map](https://h9-tec.github.io/arabic-ai-atlas/#type=agent-skill)
 
@@ -23,10 +23,11 @@
 | Dorar Hadith MCP | ibnsaleem29 | Claude extension and MCP server for Hadith research including isnad and takhrij via Dorar. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ibnsaleem29/dorar-hadith-mcp) |
 | Fanar MCP Server | danijeun | MCP server exposing Fanar API tools such as Islamic RAG and image generation. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/danijeun/fanar-mcp-server) |
 | Hadith MCP (ovehbe) | ovehbe | MCP server for searchable, citation-safe hadith text. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ovehbe/hadith-mcp) |
+| HumanPen Skill | HumanPen | Rewrites DOCX and PPTX files in Arabic and 34 other languages using HumanPen's credit-based cloud service. Apache-2.0 covers the skill code. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/humanpen/humanpen-skill) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://humanpen.net) |
 | Hurmoz | Moshe-ship | Collection of 63 Arabic skills for the Hermes Agent framework. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/Moshe-ship/hurmoz) |
 | Islamic Knowledge Skill | shadysalman | RAG-powered Claude skill over the Quran (6,236 ayat) and Sahih Bukhari. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/shadysalman/islamic-knowledge-skill) |
 | karem-arabic-presentation | karem505 | Claude Code skill for Arabic/English bilingual RTL HTML presentations | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/karem505/karem-arabic-presentation) |
-| Kazma | Mubder | Self-hosted agent platform, bilingual English and Arabic by design. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/Mubder/kazma) |
+| Kazma | KazmaAI | Self-hosted AI agent for English and Arabic with persistent memory, web research and chat integrations. Created by Mubder. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/KazmaAI/kazma) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://kazma.ai/) |
 | Kivun Terminal WSL | noambrand | Claude Code in WSL with Hebrew, Arabic and Persian rendered correctly. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/noambrand/kivun-terminal-wsl) |
 | MasrKit | asasemahmed | Open skills for coding agents to build products that feel Egyptian. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/asasemahmed/MasrKit) |
 | mcp.quran.ai Skills and Docs | Quran Foundation | Public skills, documentation and static assets for the hosted mcp.quran.ai Quran server. | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/quran/mcp.quran.ai) |

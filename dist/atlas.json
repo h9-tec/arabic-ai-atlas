@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-21",
-  "count": 3303,
+  "count": 3305,
   "entries": [
     {
       "id": "whisper-large-v3-turbo",
@@ -62901,6 +62901,35 @@
       "metrics": null
     },
     {
+      "id": "darbuka-arabic",
+      "name": "Darbuka Arabic",
+      "type": "dataset",
+      "country": "AE",
+      "org": "Bitmanager.ai",
+      "license": "custom-noncommercial",
+      "modality": "speech",
+      "tasks": [
+        "asr",
+        "tts"
+      ],
+      "links": {
+        "hf": "https://huggingface.co/datasets/bitmanagerai-speech-lab/darbuka_arabic_tts_dataset"
+      },
+      "size": "1,944 hours",
+      "year": 2026,
+      "dialects": [
+        "egy",
+        "gulf"
+      ],
+      "tags": [
+        "webdataset",
+        "speech-quality",
+        "consensus-transcription"
+      ],
+      "notes": "943,731 Egyptian and Saudi clips. Training competing general-purpose foundation models on Audar-derived labels requires AudarAI's prior written consent (§5).",
+      "metrics": null
+    },
+    {
       "id": "dares",
       "name": "DARES",
       "type": "dataset",
@@ -65545,6 +65574,25 @@
       "metrics": null
     },
     {
+      "id": "humanpen-skill",
+      "name": "HumanPen Skill",
+      "org": "HumanPen",
+      "country": "INTL",
+      "type": "agent-skill",
+      "license": "apache-2.0",
+      "modality": "text",
+      "tasks": [
+        "writing"
+      ],
+      "links": {
+        "github": "https://github.com/humanpen/humanpen-skill",
+        "website": "https://humanpen.net"
+      },
+      "year": 2026,
+      "notes": "Rewrites DOCX and PPTX files in Arabic and 34 other languages using HumanPen's credit-based cloud service. Apache-2.0 covers the skill code.",
+      "metrics": null
+    },
+    {
       "id": "hurmoz",
       "name": "Hurmoz",
       "type": "agent-skill",
@@ -66653,18 +66701,22 @@
       "id": "kazma",
       "name": "Kazma",
       "type": "agent-skill",
-      "country": "INTL",
-      "org": "Mubder",
-      "license": "unknown",
-      "modality": "none",
+      "country": "KW",
+      "org": "KazmaAI",
+      "license": "mit",
+      "modality": "multimodal",
       "tasks": [
-        "agent-skill"
+        "agent-skill",
+        "chat",
+        "research",
+        "retrieval"
       ],
       "links": {
-        "github": "https://github.com/Mubder/kazma"
+        "github": "https://github.com/KazmaAI/kazma",
+        "website": "https://kazma.ai/"
       },
       "year": 2026,
-      "notes": "Self-hosted agent platform, bilingual English and Arabic by design.",
+      "notes": "Self-hosted AI agent for English and Arabic with persistent memory, web research and chat integrations. Created by Mubder.",
       "metrics": null
     },
     {

@@ -5,14 +5,14 @@
 | Name | Org | Country | Size | License | ⬇ Downloads | Updated | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AraBERTv02 | AUB MIND Lab | 🇱🇧 LB | — | unknown | 554K | 2024-03-26 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/bert-base-arabertv02) |
-| Llama 3.3 | Meta | 🌍 INTL | 70B | llama3.3 | 355K | 2024-12-21 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) |
 | Phi-4 | Microsoft | 🌍 INTL | 4B | mit | 273K | 2026-07-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/microsoft/phi-4) |
+| Llama 3.3 | Meta | 🌍 INTL | 70B | llama3.3 | 253K | 2024-12-21 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) |
 | AraPoemBERT | King Saud University | 🇸🇦 SA | — | cc-by-nc-4.0 | 112K | 2024-05-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/faisalq/bert-base-arapoembert) |
 | bert-base-arabic-camelbert-mix-sentiment | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 99K | 2021-10-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment) |
 | SentimentArEng | qandos0 | 🌍 INTL | — | unknown | 95K | 2023-12-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/qandos0/SentimentArEng) |
 | opus-mt-ar-en | Helsinki-NLP | 🌍 INTL | — | apache-2.0 | 84K | 2023-08-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Helsinki-NLP/opus-mt-ar-en) |
 | opus mt tc big ar en | Helsinki-NLP | 🌍 INTL | — | cc-by-4.0 | 54K | 2023-08-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-ar-en) |
-| Falcon Arabic | TII (UAE) | 🇦🇪 AE | 7B | falcon-llm-license | 21K | 2025-05-31 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/tiiuae/Falcon3-7B-Instruct) |
+| Falcon Arabic | TII (UAE) | 🇦🇪 AE | 7B | falcon-llm-license | 19K | 2025-05-31 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/tiiuae/Falcon3-7B-Instruct) |
 | MARBERTv2 | UBC-NLP | 🌍 INTL | — | unknown | 17K | 2022-03-30 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/UBC-NLP/MARBERTv2) |
 | opus-mt-en-ar | Helsinki-NLP | 🌍 INTL | — | apache-2.0 | 13K | 2023-08-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Helsinki-NLP/opus-mt-en-ar) |
 | bert-base-arabic-camelbert-msa-ner | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 12K | 2021-10-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-msa-ner) |
@@ -24,8 +24,8 @@
 | jais 13b | Inception AI (G42) | 🇦🇪 AE | 13B | apache-2.0 | 7K | 2024-09-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/inception42/jais-13b) |
 | bert-base-arabic-camelbert-da-sentiment | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 5K | 2021-10-17 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment) |
 | bert-base-arabertv02-twitter | AUB MIND Lab | 🇱🇧 LB | 135M | unknown | 5K | 2023-03-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/bert-base-arabertv02-twitter) |
-| Fanar-1-9B | QCRI | 🇶🇦 QA | 9B | apache-2.0 | 4K | 2025-07-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) |
 | Ara-Prompt-Guard_V0 | NAMAA-Space | 🇸🇦 SA | 279M | apache-2.0 | 4K | 2026-03-08 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/Ara-Prompt-Guard_V0) |
+| Fanar-1-9B | QCRI | 🇶🇦 QA | 9B | apache-2.0 | 4K | 2025-07-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/QCRI/Fanar-1-9B-Instruct) |
 | bert-base-arabic-camelbert-da | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 3K | 2021-09-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-da) |
 | bert-base-arabic-camelbert-mix | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 3K | 2021-09-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix) |
 | Jais 2 8B Chat | Inception AI (G42) | 🇦🇪 AE | 8B | apache-2.0 | 3K | 2026-08-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/inception42/Jais-2-8B-Chat) [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.13580) |
@@ -45,16 +45,16 @@
 | Jais-adapted (Llama-2 based) | Inception AI (G42) | 🇦🇪 AE | 7B-70B | apache-2.0 | 1K | 2024-09-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/inception42/jais-adapted-13b-chat) |
 | SILMA 1.0 | SILMA AI | 🌍 INTL | 9B | gemma | 1K | 2025-06-25 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0) |
 | opus mt ar fr | Helsinki-NLP | 🌍 INTL | — | apache-2.0 | 1K | 2023-08-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Helsinki-NLP/opus-mt-ar-fr) |
-| Ar-stablelm-2-chat | Stability AI | 🇸🇦 SA | 1.6B | other | 1K | 2024-06-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/stabilityai/stablelm-2-1_6b-chat) |
 | Jais 2 70B Chat | Inception AI (G42) | 🇦🇪 AE | 70B | apache-2.0 | 1K | 2026-08-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/inception42/Jais-2-70B-Chat) [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.13580) |
 | Command R7B Arabic | Cohere | 🌍 INTL | 7B | cc-by-nc-4.0 | 1K | 2025-10-30 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025) |
+| Ar-stablelm-2-chat | Stability AI | 🇸🇦 SA | 1.6B | other | 1K | 2024-06-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/stabilityai/stablelm-2-1_6b-chat) |
 | DarijaBERT-arabizi | SI2M Lab (INSEA) | 🇲🇦 MA | 255M | unknown | 1K | 2024-09-25 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/SI2M-Lab/DarijaBERT-arabizi) |
 | mT5_m2o_arabic_crossSum | csebuetnlp | 🌍 INTL | — | unknown | 1K | 2023-11-15 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/csebuetnlp/mT5_m2o_arabic_crossSum) |
 | bert-base-arabic-camelbert-mix-did-madar-corpus26 | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 1K | 2025-10-27 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix-did-madar-corpus26) |
 | Karnak 40B v1.0 | Applied Innovation Center (MCIT Egypt) | 🇪🇬 EG | 40B | apache-2.0 | 1K | 2026-04-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Applied-Innovation-Center/Karnak-40B-v1.0) |
 | Karnak LLM | Applied Innovation Center (MCIT Egypt) | 🇪🇬 EG | — | apache-2.0 | 1K | 2026-04-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Applied-Innovation-Center/Karnak) [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://itida.gov.eg/Arabic/PressReleases/Pages/egypt-national-ai-karnak-llm-launch-Ai-Everything-MEA-2026.aspx) |
-| flair arabic multi ner | megantosh | 🌍 INTL | — | apache-2.0 | 1K | 2022-03-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/megantosh/flair-arabic-multi-ner) |
 | SILMA Kashif | SILMA AI | 🌍 INTL | 2B | gemma | 1K | 2025-06-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/silma-ai/SILMA-Kashif-2B-Instruct-v1.0) |
+| flair arabic multi ner | megantosh | 🌍 INTL | — | apache-2.0 | 1K | 2022-03-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/megantosh/flair-arabic-multi-ner) |
 | bert-base-arabic-camelbert-ca | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 1K | 2021-09-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-ca) |
 | arabic tashkeel flan t5 small | Abdou | 🌍 INTL | — | unknown | 1K | 2024-10-22 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Abdou/arabic-tashkeel-flan-t5-small) |
 | bert-large-arabertv02 | AUB MIND Lab | 🇱🇧 LB | 371M | unknown | 1K | 2023-08-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/bert-large-arabertv02) |
@@ -72,7 +72,6 @@
 | AraT5v2-base-1024 | UBC-NLP | 🌍 INTL | — | unknown | 720 | 2024-05-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/UBC-NLP/AraT5v2-base-1024) |
 | Jais-family-590M | Inception AI (G42) | 🇦🇪 AE | 590M | apache-2.0 | 711 | 2024-09-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/inception42/jais-family-590m) |
 | AraELECTRA | AUB MIND Lab | 🇱🇧 LB | — | unknown | 702 | 2024-10-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/araelectra-base-discriminator) |
-| Yehia | Navid-AI | 🌍 INTL | 7B | apache-2.0 | 694 | 2026-10-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Navid-AI/Yehia-7B) |
 | Yehia 7B preview | Navid-AI | 🌍 INTL | 7B | apache-2.0 | 694 | 2026-10-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Navid-AI/Yehia-7B-preview) |
 | ayncoding qwen3 8b slim | enver | 🌍 INTL | 8B | other | 686 | 2026-12-07 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/enver/ayncoding-qwen3-8b-slim) |
 | Fasee7-Najdi-Small | Wittify.ai | 🇸🇦 SA | — | apache-2.0 | 682 | 2026-06-28 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Wittify/Fasee7-Najdi-Small) |
@@ -91,8 +90,7 @@
 | SaudiBERT | King Saud University | 🇸🇦 SA | — | cc-by-nc-4.0 | 488 | 2024-05-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/faisalq/SaudiBERT) |
 | AraModernBert-Base-V1.0 | NAMAA-Space | 🇸🇦 SA | 150M | apache-2.0 | 481 | 2026-03-30 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/AraModernBert-Base-V1.0) |
 | t5 arabic base | bakrianoo | 🌍 INTL | — | apache-2.0 | 479 | 2021-06-26 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/bakrianoo/t5-arabic-base) |
-| ArabianGPT | Prince Sultan University | 🇸🇦 SA | 0.1B | apache-2.0 | 468 | 2024-02-27 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/riotu-lab/ArabianGPT-01B) |
-| AraGPT2 | AUB MIND Lab | 🇱🇧 LB | 1.5B | other | 456 | 2024-10-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/aragpt2-mega) |
+| AraGPT2 | AUB MIND Lab | 🇱🇧 LB | 1.5B | other | 428 | 2024-10-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/aragpt2-mega) |
 | ARBERT | UBC-NLP | 🌍 INTL | — | unknown | 415 | 2022-01-19 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/UBC-NLP/ARBERT) |
 | bert-large-arabertv2 | AUB MIND Lab | 🇱🇧 LB | 371M | unknown | 414 | 2023-03-20 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aubmindlab/bert-large-arabertv2) |
 | arabic t5 small | Flax Community | 🌍 INTL | — | unknown | 412 | 2023-11-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/flax-community/arabic-t5-small) |
@@ -102,12 +100,15 @@
 | personachat arabic | akhooli | 🌍 INTL | — | mit | 371 | 2023-03-20 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/akhooli/personachat-arabic) |
 | livekit turn detector arabic | Moustafa3092 | 🌍 INTL | — | apache-2.0 | 365 | 2025-12-14 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Moustafa3092/livekit-turn-detector-arabic) |
 | AraT5-msa-base | UBC-NLP | 🌍 INTL | — | unknown | 363 | 2023-08-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/UBC-NLP/AraT5-msa-base) |
+| ArabianGPT | Prince Sultan University | 🇸🇦 SA | 0.1B | apache-2.0 | 351 | 2024-02-27 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/riotu-lab/ArabianGPT-01B) |
 | mbert2mbert arabic text summarization | malmarjeh | 🌍 INTL | — | unknown | 310 | 2023-07-01 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/malmarjeh/mbert2mbert-arabic-text-summarization) |
 | fibonacci 2 14B | fibonacciai | 🌍 INTL | 14B | mit | 299 | 2025-04-02 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/fibonacciai/fibonacci-2-14B) |
 | fasttext ar vectors | Meta | 🌍 INTL | — | cc-by-sa-3.0 | 295 | 2023-06-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/facebook/fasttext-ar-vectors) |
 | DarijaBERT-mix | SI2M Lab, INSEA | 🇲🇦 MA | — | unknown | 283 | 2024-09-25 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/SI2M-Lab/DarijaBERT-mix) |
+| Yehia | Navid-AI | 🌍 INTL | 7B | apache-2.0 | 271 | 2026-10-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Navid-AI/Yehia-7B) |
 | Naqta | Mostafa Maroof | 🌍 INTL | — | apache-2.0 | 270 | 2026-11-06 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MostafaMaroof/Naqta) |
 | arabic poem gen | usama98 | 🌍 INTL | — | apache-2.0 | 267 | 2022-05-31 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/usama98/arabic_poem_gen) |
+| NileChat-3B | UBC-NLP | 🌍 INTL | 3B | qwen-research | 265 | 2026-05-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/UBC-NLP/NileChat-3B) |
 | Meraj Mini | Arcee AI | 🌍 INTL | — | apache-2.0 | 262 | 2026-01-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/arcee-ai/Meraj-Mini) |
 | spark tts normazlied masri mega | Mohamed Gomaa | 🇪🇬 EG | — | unknown | 255 | 2026-02-03 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MohamedGomaa30/spark-tts-normazlied-masri-mega) |
 | ivis 400m gpu | nepetai | 🌍 INTL | 451M | apache-2.0 | 247 | 2026-10-29 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/nepetai/ivis-400m-gpu) |
@@ -120,7 +121,6 @@
 | arabart-qalb14-gec-ged-13 | CAMeL Lab, NYUAD | 🇦🇪 AE | — | mit | 220 | 2024-01-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/arabart-qalb14-gec-ged-13) |
 | Qwen2.5-7B Jordanian | Kareem Bb | 🇯🇴 JO | — | apache-2.0 | 217 | 2026-05-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/KareemBb/Qwen2.5-7B-Instruct-Jordanian) |
 | arabic MARBERT sentiment | Ammar-alhaj-ali | 🌍 INTL | — | unknown | 210 | 2022-08-09 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Ammar-alhaj-ali/arabic-MARBERT-sentiment) |
-| NileChat-3B | UBC-NLP | 🌍 INTL | 3B | qwen-research | 208 | 2026-05-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/UBC-NLP/NileChat-3B) |
 | bert2bert | malmarjeh | 🌍 INTL | — | unknown | 201 | 2023-07-01 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/malmarjeh/bert2bert) |
 | english to darija 2 | Youssef Chafiqui | 🌍 INTL | — | cc-by-4.0 | 183 | 2024-02-12 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ychafiqui/english-to-darija-2) |
 | ESPRIT-Derja-Qwen3-8B | ESPRIT Group | 🇹🇳 TN | 8.2B | apache-2.0 | 178 | 2026-06-08 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ESPRIT-Group/ESPRIT-Derja-Qwen3-8B-v2) |
@@ -164,7 +164,6 @@
 | arabic relation extraction | ychenNLP | 🌍 INTL | — | mit | 101 | 2022-07-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ychenNLP/arabic-relation-extraction) |
 | Nawah Dialect BERT 6M | oddadmix | 🇪🇬 EG | 6M | apache-2.0 | 101 | 2026-09-10 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/oddadmix/Nawah-Dialect-BERT-6M) |
 | bert base arabic camelbert mix pos egy | CAMeL Lab, NYUAD | 🇦🇪 AE | — | apache-2.0 | 100 | 2021-10-18 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix-pos-egy) |
-| SambaLingo-Arabic | SambaNova | 🌍 INTL | 7B, 70B | llama2 | 99 | 2024-04-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/sambanovasystems/SambaLingo-Arabic-Chat) |
 | english-egyptian-arabic-translator | Omar-youssef | 🌍 INTL | — | apache-2.0 | 98 | 2026-06-04 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Omar-youssef/english-egyptian-arabic-translator) |
 | jais family 30b 8k | Inception AI (G42) | 🇦🇪 AE | 30B | apache-2.0 | 93 | 2024-09-11 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/inception42/jais-family-30b-8k) |
 | DziriBERT Sentiment | alger-ia | 🇩🇿 DZ | 124M | unknown | 92 | 2023-04-02 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/alger-ia/dziribert_sentiment) |
@@ -181,6 +180,7 @@
 | Atlas-Chat-27B | MBZUAI-Paris Lab | 🇦🇪 AE | 27.2B | gemma | 83 | 2024-10-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MBZUAI-Paris/Atlas-Chat-27B) |
 | dehatebert mono arabic | Hate-speech-CNERG | 🌍 INTL | — | apache-2.0 | 83 | 2021-09-25 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Hate-speech-CNERG/dehatebert-mono-arabic) |
 | laya ara rag | Wouze | 🌍 INTL | — | apache-2.0 | 83 | 2026-09-23 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Wouze/laya-ara-rag) |
+| SambaLingo-Arabic | SambaNova | 🌍 INTL | 7B, 70B | llama2 | 82 | 2024-04-16 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/sambanovasystems/SambaLingo-Arabic-Chat) |
 | Fanar-2-Diwan | QCRI | 🇶🇦 QA | — | apache-2.0 | 81 | 2026-03-25 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/QCRI/Fanar-2-Diwan) |
 | Al-Atlas-0.5B | atlasia | 🇲🇦 MA | 494M | unknown | 80 | 2026-05-22 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/atlasia/Al-Atlas-0.5B) |
 | roberta large eng ara 128k | jhu-clsp | 🌍 INTL | — | mit | 80 | 2023-06-24 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/jhu-clsp/roberta-large-eng-ara-128k) |
@@ -400,4 +400,4 @@
 
 ---
 
-_Generated 2026-12-31. Do not edit by hand._
+_Generated 2027-01-01. Do not edit by hand._

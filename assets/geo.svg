@@ -84,7 +84,7 @@ a:hover .bubble { fill-opacity: 1; }
 </defs>
 <rect class="bg" x="0" y="0" width="1600" height="1055"/>
 <text class="title" x="24" y="42">Arabic AI Atlas</text>
-<text class="sub" x="24" y="66">Where Arabic AI is built · 3302 entries · 2026-12-31</text>
+<text class="sub" x="24" y="66">Where Arabic AI is built · 3302 entries · 2027-01-01</text>
 <circle cx="764.4" cy="61" r="6.5" fill="#4F46E5"/>
 <text class="lg" x="774.4" y="66">LLM</text>
 <circle cx="824.3" cy="61" r="6.5" fill="#0891B2"/>
@@ -211,7 +211,7 @@ a:hover .bubble { fill-opacity: 1; }
 </g>
 <g class="mark" data-code="LY">
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY&amp;type=llm" target="_blank" rel="noopener"><title>Libya · LLM · 1 entry</title><circle class="bubble" cx="706" cy="303" r="4" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY&amp;type=asr" target="_blank" rel="noopener"><title>Libya · ASR · 1 entry · 85 downloads · most downloaded: whisper-small-libyan (85)</title><circle class="bubble" cx="713.7" cy="316.7" r="4.2" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY&amp;type=asr" target="_blank" rel="noopener"><title>Libya · ASR · 1 entry · 89 downloads · most downloaded: whisper-small-libyan (89)</title><circle class="bubble" cx="713.7" cy="316.7" r="4.2" fill="#0891B2"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY&amp;type=org" target="_blank" rel="noopener"><title>Libya · Organisation · 1 entry</title><circle class="bubble" cx="698.1" cy="316.3" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LY" target="_blank" rel="noopener">
 <title>Libya, 3 entries</title>
@@ -234,7 +234,7 @@ a:hover .bubble { fill-opacity: 1; }
 <line class="leader" x1="1245.6" y1="283.4" x2="1212.6" y2="186.1"/>
 <circle class="leader-dot" cx="1245.6" cy="283.4" r="2.4"/>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=BH&amp;type=llm" target="_blank" rel="noopener"><title>Bahrain · LLM · 1 entry · 11 downloads · most downloaded: Bahraini Dialect LLM (11)</title><circle class="bubble" cx="1212.6" cy="177.1" r="4.1" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=BH&amp;type=asr" target="_blank" rel="noopener"><title>Bahrain · ASR · 2 entries · 34 downloads · most downloaded: Whisper-base Bahraini (20), bahraini-arabic ASR (14)</title><circle class="bubble" cx="1221.6" cy="186.2" r="4.1" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=BH&amp;type=asr" target="_blank" rel="noopener"><title>Bahrain · ASR · 2 entries · 34 downloads · most downloaded: Whisper-base Bahraini (19), bahraini-arabic ASR (15)</title><circle class="bubble" cx="1221.6" cy="186.2" r="4.1" fill="#0891B2"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=BH&amp;type=dataset" target="_blank" rel="noopener"><title>Bahrain · Dataset · 1 entry</title><circle class="bubble" cx="1212.5" cy="195.1" r="4" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=BH&amp;type=org" target="_blank" rel="noopener"><title>Bahrain · Organisation · 1 entry</title><circle class="bubble" cx="1203.6" cy="186" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=BH" target="_blank" rel="noopener">
@@ -245,26 +245,26 @@ a:hover .bubble { fill-opacity: 1; }
 </a>
 </g>
 <g class="mark" data-code="SD">
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD&amp;type=asr" target="_blank" rel="noopener"><title>Sudan · ASR · 1 entry · 142 downloads · most downloaded: Whisper-Sudanese-Dialect-small (142)</title><circle class="bubble" cx="920" cy="508.2" r="4.3" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD&amp;type=dataset" target="_blank" rel="noopener"><title>Sudan · Dataset · 3 entries · 2K downloads · most downloaded: Sudan-MM (2K), Sudanese Dialect tweets about telecommunication companies (80)</title><circle class="bubble" cx="927.4" cy="522.4" r="5.1" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD&amp;type=org" target="_blank" rel="noopener"><title>Sudan · Organisation · 2 entries</title><circle class="bubble" cx="911.7" cy="520.8" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD&amp;type=asr" target="_blank" rel="noopener"><title>Sudan · ASR · 1 entry · 140 downloads · most downloaded: Whisper-Sudanese-Dialect-small (140)</title><circle class="bubble" cx="920" cy="508.2" r="4.3" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD&amp;type=dataset" target="_blank" rel="noopener"><title>Sudan · Dataset · 3 entries · 2K downloads · most downloaded: Sudan-MM (2K), Sudanese Dialect tweets about telecommunication companies (93)</title><circle class="bubble" cx="927.3" cy="522.4" r="5.3" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD&amp;type=org" target="_blank" rel="noopener"><title>Sudan · Organisation · 2 entries</title><circle class="bubble" cx="911.7" cy="520.7" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SD" target="_blank" rel="noopener">
 <title>Sudan, 6 entries</title>
-<text class="halo l-ar" x="920" y="555.1" text-anchor="middle" lang="ar">السودان</text>
-<text class="halo l-en" x="920" y="574.1" text-anchor="middle">Sudan</text>
-<text class="halo l-n" x="920" y="592.1" text-anchor="middle">6 entries</text>
+<text class="halo l-ar" x="920" y="555.2" text-anchor="middle" lang="ar">السودان</text>
+<text class="halo l-en" x="920" y="574.2" text-anchor="middle">Sudan</text>
+<text class="halo l-n" x="920" y="592.2" text-anchor="middle">6 entries</text>
 </a>
 </g>
 <g class="mark" data-code="IQ">
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=llm" target="_blank" rel="noopener"><title>Iraq · LLM · 2 entries · 27 downloads · most downloaded: Shako Iraqi 4B (14), gemma iraqi finetune v2 (13)</title><circle class="bubble" cx="1112.7" cy="169.1" r="4.1" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=benchmark" target="_blank" rel="noopener"><title>Iraq · Benchmark · 1 entry · 135 downloads · most downloaded: Mizan Iraqi Arabic Benchmark (135)</title><circle class="bubble" cx="1121.7" cy="177.9" r="4.3" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=dataset" target="_blank" rel="noopener"><title>Iraq · Dataset · 4 entries · 948 downloads · most downloaded: Iraqi Arabic Sales Dialogue (499), QADT (427), Arabic Textual Entailment Dataset (22)</title><circle class="bubble" cx="1112.3" cy="187.1" r="4.9" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=org" target="_blank" rel="noopener"><title>Iraq · Organisation · 1 entry</title><circle class="bubble" cx="1103.7" cy="177.5" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=benchmark" target="_blank" rel="noopener"><title>Iraq · Benchmark · 1 entry · 129 downloads · most downloaded: Mizan Iraqi Arabic Benchmark (129)</title><circle class="bubble" cx="1121.7" cy="177.7" r="4.3" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=dataset" target="_blank" rel="noopener"><title>Iraq · Dataset · 4 entries · 1K downloads · most downloaded: QADT (887), Iraqi Arabic Sales Dialogue (508), Arabic Textual Entailment Dataset (36)</title><circle class="bubble" cx="1112.4" cy="187.1" r="5.1" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ&amp;type=org" target="_blank" rel="noopener"><title>Iraq · Organisation · 1 entry</title><circle class="bubble" cx="1103.8" cy="177.4" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=IQ" target="_blank" rel="noopener">
 <title>Iraq, 8 entries</title>
-<text class="halo l-ar" x="1112.7" y="215.7" text-anchor="middle" lang="ar">العراق</text>
-<text class="halo l-en" x="1112.7" y="234.7" text-anchor="middle">Iraq</text>
-<text class="halo l-n" x="1112.7" y="252.7" text-anchor="middle">8 entries</text>
+<text class="halo l-ar" x="1112.7" y="215.9" text-anchor="middle" lang="ar">العراق</text>
+<text class="halo l-en" x="1112.7" y="234.9" text-anchor="middle">Iraq</text>
+<text class="halo l-n" x="1112.7" y="252.9" text-anchor="middle">8 entries</text>
 </a>
 </g>
 <g class="mark" data-code="OM">
@@ -281,42 +281,42 @@ a:hover .bubble { fill-opacity: 1; }
 </g>
 <g class="mark" data-code="YE">
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=llm" target="_blank" rel="noopener"><title>Yemen · LLM · 1 entry · 3K downloads · most downloaded: Gemma-4 E2B Yemeni Arabic Assistant (3K)</title><circle class="bubble" cx="1233.8" cy="471.3" r="5.5" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=asr" target="_blank" rel="noopener"><title>Yemen · ASR · 2 entries · 4K downloads · most downloaded: wav2vec2 xls r 300m iqraeval (4K), Whisper Yemeni (44)</title><circle class="bubble" cx="1243.2" cy="481.8" r="5.9" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=benchmark" target="_blank" rel="noopener"><title>Yemen · Benchmark · 1 entry · 84 downloads · most downloaded: IslamicEval2026-Subtask2-Submission (84)</title><circle class="bubble" cx="1233.3" cy="490.3" r="4.2" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=dataset" target="_blank" rel="noopener"><title>Yemen · Dataset · 4 entries · 3K downloads · most downloaded: cafe algerian codeswitch speech (2K), Yemeni Speech Emotion Dataset (546), Gutenberg Arabic OCR HTML Pages (403)</title><circle class="bubble" cx="1224.3" cy="481.3" r="5.5" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=asr" target="_blank" rel="noopener"><title>Yemen · ASR · 2 entries · 4K downloads · most downloaded: wav2vec2 xls r 300m iqraeval (4K), Whisper Yemeni (47)</title><circle class="bubble" cx="1243.3" cy="481.7" r="5.9" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=benchmark" target="_blank" rel="noopener"><title>Yemen · Benchmark · 1 entry · 97 downloads · most downloaded: IslamicEval2026-Subtask2-Submission (97)</title><circle class="bubble" cx="1233.4" cy="490.4" r="4.3" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE&amp;type=dataset" target="_blank" rel="noopener"><title>Yemen · Dataset · 4 entries · 3K downloads · most downloaded: cafe algerian codeswitch speech (2K), Gutenberg Arabic OCR HTML Pages (564), Yemeni Speech Emotion Dataset (552)</title><circle class="bubble" cx="1224.2" cy="481.4" r="5.6" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=YE" target="_blank" rel="noopener">
 <title>Yemen, 8 entries</title>
-<text class="halo l-ar" x="1233.8" y="519.9" text-anchor="middle" lang="ar">اليمن</text>
-<text class="halo l-en" x="1233.8" y="538.9" text-anchor="middle">Yemen</text>
-<text class="halo l-n" x="1233.8" y="556.9" text-anchor="middle">8 entries</text>
+<text class="halo l-ar" x="1233.8" y="520" text-anchor="middle" lang="ar">اليمن</text>
+<text class="halo l-en" x="1233.8" y="539" text-anchor="middle">Yemen</text>
+<text class="halo l-n" x="1233.8" y="557" text-anchor="middle">8 entries</text>
 </a>
 </g>
 <g class="mark" data-code="TN">
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=llm" target="_blank" rel="noopener"><title>Tunisia · LLM · 2 entries · 422 downloads · most downloaded: TunBERT (244), ESPRIT-Derja-Qwen3-8B (178)</title><circle class="bubble" cx="585.4" cy="163.3" r="4.6" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=asr" target="_blank" rel="noopener"><title>Tunisia · ASR · 1 entry · 607 downloads · most downloaded: whisper-tunisian-dialect (607)</title><circle class="bubble" cx="596.4" cy="169.9" r="4.7" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=tts" target="_blank" rel="noopener"><title>Tunisia · TTS · 1 entry · 14 downloads · most downloaded: Tunisian-TTS (14)</title><circle class="bubble" cx="596" cy="182.3" r="4.1" fill="#0E7490"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=benchmark" target="_blank" rel="noopener"><title>Tunisia · Benchmark · 1 entry · 83 downloads · most downloaded: tunisian msa parallel corpus evaluated (83)</title><circle class="bubble" cx="585.7" cy="188.2" r="4.2" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=dataset" target="_blank" rel="noopener"><title>Tunisia · Dataset · 11 entries · 1K downloads · most downloaded: TEDxTN (429), TunSwitch (363), TSAC (263)</title><circle class="bubble" cx="574.6" cy="181.9" r="5" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=org" target="_blank" rel="noopener"><title>Tunisia · Organisation · 3 entries</title><circle class="bubble" cx="574.8" cy="169.3" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=asr" target="_blank" rel="noopener"><title>Tunisia · ASR · 1 entry · 615 downloads · most downloaded: whisper-tunisian-dialect (615)</title><circle class="bubble" cx="596.4" cy="169.9" r="4.7" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=tts" target="_blank" rel="noopener"><title>Tunisia · TTS · 1 entry · 14 downloads · most downloaded: Tunisian-TTS (14)</title><circle class="bubble" cx="596.1" cy="182.3" r="4.1" fill="#0E7490"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=benchmark" target="_blank" rel="noopener"><title>Tunisia · Benchmark · 1 entry · 84 downloads · most downloaded: tunisian msa parallel corpus evaluated (84)</title><circle class="bubble" cx="585.7" cy="188.3" r="4.2" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=dataset" target="_blank" rel="noopener"><title>Tunisia · Dataset · 11 entries · 1K downloads · most downloaded: TEDxTN (429), TunSwitch (398), TSAC (276)</title><circle class="bubble" cx="574.5" cy="181.9" r="5.1" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN&amp;type=org" target="_blank" rel="noopener"><title>Tunisia · Organisation · 3 entries</title><circle class="bubble" cx="574.8" cy="169.2" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=TN" target="_blank" rel="noopener">
 <title>Tunisia, 19 entries</title>
-<text class="halo l-ar" x="585.4" y="216.9" text-anchor="middle" lang="ar">تونس</text>
-<text class="halo l-en" x="585.4" y="235.9" text-anchor="middle">Tunisia</text>
-<text class="halo l-n" x="585.4" y="253.9" text-anchor="middle">19 entries</text>
+<text class="halo l-ar" x="585.4" y="217" text-anchor="middle" lang="ar">تونس</text>
+<text class="halo l-en" x="585.4" y="236" text-anchor="middle">Tunisia</text>
+<text class="halo l-n" x="585.4" y="254" text-anchor="middle">19 entries</text>
 </a>
 </g>
 <g class="mark" data-code="LB">
 <line class="leader" x1="992.6" y1="176.9" x2="919.1" y2="160.5"/>
 <circle class="leader-dot" cx="992.6" cy="176.9" r="2.4"/>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=llm" target="_blank" rel="noopener"><title>Lebanon · LLM · 14 entries · 571K downloads · most downloaded: AraBERTv02 (554K), bert-base-arabertv02-twitter (5K), bert-base-arabertv2 (3K)</title><circle class="bubble" cx="919.1" cy="144.8" r="26" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=tool" target="_blank" rel="noopener"><title>Lebanon · Tool · 1 entry</title><circle class="bubble" cx="930.5" cy="171.1" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=dataset" target="_blank" rel="noopener"><title>Lebanon · Dataset · 6 entries · 534 downloads · most downloaded: qasr arabic speech continuations (327), orca parquet (144), ARAFA (34)</title><circle class="bubble" cx="919.1" cy="176.1" r="4.6" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=org" target="_blank" rel="noopener"><title>Lebanon · Organisation · 1 entry</title><circle class="bubble" cx="907.7" cy="171.1" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=tool" target="_blank" rel="noopener"><title>Lebanon · Tool · 1 entry</title><circle class="bubble" cx="930.6" cy="171.1" r="4" fill="#475569"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=dataset" target="_blank" rel="noopener"><title>Lebanon · Dataset · 6 entries · 650 downloads · most downloaded: qasr arabic speech continuations (327), orca parquet (244), ArSenL (54)</title><circle class="bubble" cx="919.1" cy="176.1" r="4.7" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB&amp;type=org" target="_blank" rel="noopener"><title>Lebanon · Organisation · 1 entry</title><circle class="bubble" cx="907.6" cy="171.1" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=LB" target="_blank" rel="noopener">
 <title>Lebanon, 22 entries</title>
-<text class="halo l-ar" x="872.5" y="157.2" text-anchor="end" lang="ar">لبنان</text>
-<text class="halo l-en" x="872.5" y="176.2" text-anchor="end">Lebanon</text>
-<text class="halo l-n" x="872.5" y="194.2" text-anchor="end">22 entries</text>
+<text class="halo l-ar" x="872.4" y="157.2" text-anchor="end" lang="ar">لبنان</text>
+<text class="halo l-en" x="872.4" y="176.2" text-anchor="end">Lebanon</text>
+<text class="halo l-n" x="872.4" y="194.2" text-anchor="end">22 entries</text>
 </a>
 </g>
 <g class="mark" data-code="JO">
@@ -325,38 +325,38 @@ a:hover .bubble { fill-opacity: 1; }
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO&amp;type=ocr" target="_blank" rel="noopener"><title>Jordan · OCR · 1 entry</title><circle class="bubble" cx="1024.8" cy="239.6" r="4" fill="#B45309"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO&amp;type=tool" target="_blank" rel="noopener"><title>Jordan · Tool · 2 entries</title><circle class="bubble" cx="1017.4" cy="248.8" r="4" fill="#475569"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO&amp;type=benchmark" target="_blank" rel="noopener"><title>Jordan · Benchmark · 2 entries</title><circle class="bubble" cx="1005.7" cy="249.1" r="4" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO&amp;type=dataset" target="_blank" rel="noopener"><title>Jordan · Dataset · 15 entries · 497 downloads · most downloaded: ATAR (214), ArEntail (106), APCD2 (84)</title><circle class="bubble" cx="997.7" cy="239.6" r="4.6" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO&amp;type=dataset" target="_blank" rel="noopener"><title>Jordan · Dataset · 15 entries · 557 downloads · most downloaded: ATAR (167), ArEntail (152), APCD2 (87)</title><circle class="bubble" cx="997.7" cy="239.7" r="4.7" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO&amp;type=org" target="_blank" rel="noopener"><title>Jordan · Organisation · 2 entries</title><circle class="bubble" cx="1000.3" cy="227.6" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=JO" target="_blank" rel="noopener">
 <title>Jordan, 24 entries</title>
-<text class="halo l-ar" x="1011.2" y="278.5" text-anchor="middle" lang="ar">الأردن</text>
-<text class="halo l-en" x="1011.2" y="297.5" text-anchor="middle">Jordan</text>
-<text class="halo l-n" x="1011.2" y="315.5" text-anchor="middle">24 entries</text>
+<text class="halo l-ar" x="1011.2" y="278.6" text-anchor="middle" lang="ar">الأردن</text>
+<text class="halo l-en" x="1011.2" y="297.6" text-anchor="middle">Jordan</text>
+<text class="halo l-n" x="1011.2" y="315.6" text-anchor="middle">24 entries</text>
 </a>
 </g>
 <g class="mark" data-code="PS">
 <line class="leader" x1="985.3" y1="214.7" x2="916.6" y2="220"/>
 <circle class="leader-dot" cx="985.3" cy="214.7" r="2.4"/>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=llm" target="_blank" rel="noopener"><title>Palestine · LLM · 3 entries · 111 downloads · most downloaded: ArabicNER-Wojood (47), ArabGlossBERT (34), ArBanking77 (30)</title><circle class="bubble" cx="916.6" cy="210.2" r="4.3" fill="#4F46E5"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=llm" target="_blank" rel="noopener"><title>Palestine · LLM · 3 entries · 111 downloads · most downloaded: ArabicNER-Wojood (47), ArabGlossBERT (34), ArBanking77 (30)</title><circle class="bubble" cx="916.6" cy="210.1" r="4.3" fill="#4F46E5"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=tool" target="_blank" rel="noopener"><title>Palestine · Tool · 6 entries</title><circle class="bubble" cx="926" cy="217" r="4" fill="#475569"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=benchmark" target="_blank" rel="noopener"><title>Palestine · Benchmark · 1 entry</title><circle class="bubble" cx="922.6" cy="227.8" r="4" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=dataset" target="_blank" rel="noopener"><title>Palestine · Dataset · 17 entries · 242 downloads · most downloaded: Comparable Wikipedia Coprus (97), Author Attribution Tweets (53), Arabic - Egyptian comparable Wikipedia corpus (36)</title><circle class="bubble" cx="910.9" cy="228.1" r="4.4" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=dataset" target="_blank" rel="noopener"><title>Palestine · Dataset · 17 entries · 272 downloads · most downloaded: Author Attribution Tweets (84), OSAC (65), Comparable Wikipedia Coprus (59)</title><circle class="bubble" cx="910.9" cy="228.1" r="4.5" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS&amp;type=org" target="_blank" rel="noopener"><title>Palestine · Organisation · 2 entries</title><circle class="bubble" cx="907.2" cy="217" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=PS" target="_blank" rel="noopener">
 <title>Palestine, 29 entries</title>
-<text class="halo l-ar" x="897.3" y="216.7" text-anchor="end" lang="ar">فلسطين</text>
-<text class="halo l-en" x="897.3" y="235.7" text-anchor="end">Palestine</text>
-<text class="halo l-n" x="897.3" y="253.7" text-anchor="end">29 entries</text>
+<text class="halo l-ar" x="897.2" y="216.7" text-anchor="end" lang="ar">فلسطين</text>
+<text class="halo l-en" x="897.2" y="235.7" text-anchor="end">Palestine</text>
+<text class="halo l-n" x="897.2" y="253.7" text-anchor="end">29 entries</text>
 </a>
 </g>
 <g class="mark" data-code="DZ">
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=llm" target="_blank" rel="noopener"><title>Algeria · LLM · 3 entries · 1K downloads · most downloaded: DziriBERT (993), DZAIR (176), DziriBERT Sentiment (92)</title><circle class="bubble" cx="465.3" cy="250.7" r="5" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=asr" target="_blank" rel="noopener"><title>Algeria · ASR · 1 entry · 2K downloads · most downloaded: Hadra-ASR-whisper-medium (2K)</title><circle class="bubble" cx="477.6" cy="257.1" r="5.1" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=asr" target="_blank" rel="noopener"><title>Algeria · ASR · 1 entry · 2K downloads · most downloaded: Hadra-ASR-whisper-medium (2K)</title><circle class="bubble" cx="477.7" cy="257" r="5.1" fill="#0891B2"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=tts" target="_blank" rel="noopener"><title>Algeria · TTS · 3 entries · 3K downloads · most downloaded: f5tts-algerian-darja (2K), Hadra-TTS-f5 (606)</title><circle class="bubble" cx="479.6" cy="271.3" r="5.5" fill="#0E7490"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=tool" target="_blank" rel="noopener"><title>Algeria · Tool · 15 entries</title><circle class="bubble" cx="470" cy="280.5" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=benchmark" target="_blank" rel="noopener"><title>Algeria · Benchmark · 1 entry · 174 downloads · most downloaded: DziriEval (174)</title><circle class="bubble" cx="457.9" cy="279.4" r="4.4" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=dataset" target="_blank" rel="noopener"><title>Algeria · Dataset · 18 entries · 2K downloads · most downloaded: ACQAD (363), Algerian Darija (298), Algerian Arabic-English 50K (290)</title><circle class="bubble" cx="450.2" cy="268.5" r="5.1" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=org" target="_blank" rel="noopener"><title>Algeria · Organisation · 1 entry</title><circle class="bubble" cx="453.7" cy="256.1" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=benchmark" target="_blank" rel="noopener"><title>Algeria · Benchmark · 1 entry · 182 downloads · most downloaded: DziriEval (182)</title><circle class="bubble" cx="457.9" cy="279.4" r="4.4" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=dataset" target="_blank" rel="noopener"><title>Algeria · Dataset · 18 entries · 2K downloads · most downloaded: ACQAD (372), Algerian Darija (320), Algerian Arabic-English 50K (296)</title><circle class="bubble" cx="450.2" cy="268.6" r="5.2" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ&amp;type=org" target="_blank" rel="noopener"><title>Algeria · Organisation · 1 entry</title><circle class="bubble" cx="453.6" cy="256.1" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=DZ" target="_blank" rel="noopener">
 <title>Algeria, 42 entries</title>
 <text class="halo l-ar" x="465.3" y="310.5" text-anchor="middle" lang="ar">الجزائر</text>
@@ -365,14 +365,14 @@ a:hover .bubble { fill-opacity: 1; }
 </a>
 </g>
 <g class="mark" data-code="MA">
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=llm" target="_blank" rel="noopener"><title>Morocco · LLM · 13 entries · 2K downloads · most downloaded: DarijaBERT-arabizi (1K), DarijaBERT (596), DarijaBERT-mix (283)</title><circle class="bubble" cx="339" cy="151.1" r="5.4" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=asr" target="_blank" rel="noopener"><title>Morocco · ASR · 5 entries · 15K downloads · most downloaded: whisper-large-v3-turbo-darija (7K), moulsot.v0.3 (6K), wav2vec2-large-xlsr-moroccan-darija (1K)</title><circle class="bubble" cx="354.6" cy="158" r="7.5" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=tts" target="_blank" rel="noopener"><title>Morocco · TTS · 2 entries · 6K downloads · most downloaded: habibi-tts-doda-darija (4K), DarijaTTS-v0.1-500M (2K)</title><circle class="bubble" cx="359.9" cy="175" r="6.2" fill="#0E7490"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=ocr" target="_blank" rel="noopener"><title>Morocco · OCR · 2 entries</title><circle class="bubble" cx="353.4" cy="187.7" r="4" fill="#B45309"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=embedding" target="_blank" rel="noopener"><title>Morocco · Embedding · 1 entry</title><circle class="bubble" cx="342.7" cy="193.1" r="4" fill="#7C3AED"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=tool" target="_blank" rel="noopener"><title>Morocco · Tool · 4 entries</title><circle class="bubble" cx="330.9" cy="191.8" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=benchmark" target="_blank" rel="noopener"><title>Morocco · Benchmark · 7 entries · 542 downloads · most downloaded: TerjamaBench (200), MizanQA (120), darija lid benchmark v1 (119)</title><circle class="bubble" cx="321.2" cy="183.7" r="4.7" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=dataset" target="_blank" rel="noopener"><title>Morocco · Dataset · 29 entries · 11K downloads · most downloaded: MoulSot-Full (5K), DODa Audio (1K), Darija-English (DODa) (1K)</title><circle class="bubble" cx="318.2" cy="168.2" r="7.1" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=llm" target="_blank" rel="noopener"><title>Morocco · LLM · 13 entries · 2K downloads · most downloaded: DarijaBERT-arabizi (1K), DarijaBERT (596), DarijaBERT-mix (283)</title><circle class="bubble" cx="339" cy="151.2" r="5.4" fill="#4F46E5"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=asr" target="_blank" rel="noopener"><title>Morocco · ASR · 5 entries · 15K downloads · most downloaded: whisper-large-v3-turbo-darija (7K), moulsot.v0.3 (6K), wav2vec2-large-xlsr-moroccan-darija (1K)</title><circle class="bubble" cx="354.6" cy="158.1" r="7.5" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=tts" target="_blank" rel="noopener"><title>Morocco · TTS · 2 entries · 6K downloads · most downloaded: habibi-tts-doda-darija (4K), DarijaTTS-v0.1-500M (2K)</title><circle class="bubble" cx="359.9" cy="175.1" r="6.2" fill="#0E7490"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=ocr" target="_blank" rel="noopener"><title>Morocco · OCR · 2 entries</title><circle class="bubble" cx="353.3" cy="187.7" r="4" fill="#B45309"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=embedding" target="_blank" rel="noopener"><title>Morocco · Embedding · 1 entry</title><circle class="bubble" cx="342.6" cy="193" r="4" fill="#7C3AED"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=tool" target="_blank" rel="noopener"><title>Morocco · Tool · 4 entries</title><circle class="bubble" cx="330.8" cy="191.7" r="4" fill="#475569"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=benchmark" target="_blank" rel="noopener"><title>Morocco · Benchmark · 7 entries · 563 downloads · most downloaded: TerjamaBench (210), darija lid benchmark v1 (121), MizanQA (121)</title><circle class="bubble" cx="321.1" cy="183.5" r="4.7" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=dataset" target="_blank" rel="noopener"><title>Morocco · Dataset · 29 entries · 10K downloads · most downloaded: MoulSot-Full (4K), DODa Audio (2K), Darija-English (DODa) (1K)</title><circle class="bubble" cx="318.3" cy="168.1" r="6.9" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA&amp;type=org" target="_blank" rel="noopener"><title>Morocco · Organisation · 5 entries</title><circle class="bubble" cx="326.2" cy="155.4" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=MA" target="_blank" rel="noopener">
 <title>Morocco, 68 entries</title>
@@ -384,35 +384,35 @@ a:hover .bubble { fill-opacity: 1; }
 <g class="mark" data-code="QA">
 <line class="leader" x1="1259" y1="294.6" x2="1294.5" y2="113.7"/>
 <circle class="leader-dot" cx="1259" cy="294.6" r="2.4"/>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=llm" target="_blank" rel="noopener"><title>Qatar · LLM · 9 entries · 11K downloads · most downloaded: Fanar-1-9B (5K), Fanar-2-27B-Instruct (4K), Fanar-2-Oryx-IVU (2K)</title><circle class="bubble" cx="1294.5" cy="96.4" r="7.1" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=asr" target="_blank" rel="noopener"><title>Qatar · ASR · 3 entries</title><circle class="bubble" cx="1308" cy="102.9" r="4" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=ocr" target="_blank" rel="noopener"><title>Qatar · OCR · 2 entries</title><circle class="bubble" cx="1311.8" cy="114.1" r="4" fill="#B45309"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=tool" target="_blank" rel="noopener"><title>Qatar · Tool · 10 entries</title><circle class="bubble" cx="1307.5" cy="125.2" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=benchmark" target="_blank" rel="noopener"><title>Qatar · Benchmark · 17 entries · 14K downloads · most downloaded: MMCQA-SemEval27 (10K), AraDICE ArabicMMLU Egyptian (1K), AraDICE-ArabicMMLU-lev (835)</title><circle class="bubble" cx="1293.3" cy="131" r="7.4" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=dataset" target="_blank" rel="noopener"><title>Qatar · Dataset · 63 entries · 23K downloads · most downloaded: M2CQA (7K), MemeXplain (4K), MENASpeechBank (4K)</title><circle class="bubble" cx="1278" cy="118.9" r="8.4" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=org" target="_blank" rel="noopener"><title>Qatar · Organisation · 5 entries</title><circle class="bubble" cx="1281" cy="102.9" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=llm" target="_blank" rel="noopener"><title>Qatar · LLM · 9 entries · 11K downloads · most downloaded: Fanar-1-9B (4K), Fanar-2-27B-Instruct (4K), Fanar-2-Oryx-IVU (2K)</title><circle class="bubble" cx="1294.5" cy="96.4" r="7" fill="#4F46E5"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=asr" target="_blank" rel="noopener"><title>Qatar · ASR · 3 entries</title><circle class="bubble" cx="1308" cy="102.8" r="4" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=ocr" target="_blank" rel="noopener"><title>Qatar · OCR · 2 entries</title><circle class="bubble" cx="1311.9" cy="114" r="4" fill="#B45309"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=tool" target="_blank" rel="noopener"><title>Qatar · Tool · 10 entries</title><circle class="bubble" cx="1307.6" cy="125.1" r="4" fill="#475569"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=benchmark" target="_blank" rel="noopener"><title>Qatar · Benchmark · 17 entries · 14K downloads · most downloaded: MMCQA-SemEval27 (10K), AraDICE ArabicMMLU Egyptian (1K), AraDICE-ArabicMMLU-lev (813)</title><circle class="bubble" cx="1293.4" cy="131" r="7.5" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=dataset" target="_blank" rel="noopener"><title>Qatar · Dataset · 63 entries · 24K downloads · most downloaded: M2CQA (7K), MemeXplain (4K), MENASpeechBank (4K)</title><circle class="bubble" cx="1278" cy="118.9" r="8.5" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA&amp;type=org" target="_blank" rel="noopener"><title>Qatar · Organisation · 5 entries</title><circle class="bubble" cx="1281.1" cy="102.8" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=QA" target="_blank" rel="noopener">
 <title>Qatar, 109 entries</title>
-<text class="halo l-ar" x="1325.2" y="110.4" text-anchor="start" lang="ar">قطر</text>
-<text class="halo l-en" x="1325.2" y="129.4" text-anchor="start">Qatar</text>
-<text class="halo l-n" x="1325.2" y="147.4" text-anchor="start">109 entries</text>
+<text class="halo l-ar" x="1325.3" y="110.4" text-anchor="start" lang="ar">قطر</text>
+<text class="halo l-en" x="1325.3" y="129.4" text-anchor="start">Qatar</text>
+<text class="halo l-n" x="1325.3" y="147.4" text-anchor="start">109 entries</text>
 </a>
 </g>
 <g class="mark" data-code="AE">
 <line class="leader" x1="1315.7" y1="309.7" x2="1355.7" y2="208.2"/>
 <circle class="leader-dot" cx="1315.7" cy="309.7" r="2.4"/>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=llm" target="_blank" rel="noopener"><title>UAE · LLM · 49 entries · 188K downloads · most downloaded: bert-base-arabic-camelbert-mix-sentiment (99K), Falcon Arabic (21K), bert-base-arabic-camelbert-msa-ner (12K)</title><circle class="bubble" cx="1355.7" cy="184.1" r="16.6" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=asr" target="_blank" rel="noopener"><title>UAE · ASR · 5 entries · 57K downloads · most downloaded: qwen3-asr-arabic-uae (56K), artst asr v2 (177), artst_asr_v3 (100)</title><circle class="bubble" cx="1379.4" cy="203.9" r="10.9" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=tts" target="_blank" rel="noopener"><title>UAE · TTS · 6 entries · 9K downloads · most downloaded: arabic-emirati-female-piper (7K), LLMVoX (599), qwen3.5 TTS Emirati (538)</title><circle class="bubble" cx="1373.1" cy="224.8" r="6.7" fill="#0E7490"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=tool" target="_blank" rel="noopener"><title>UAE · Tool · 12 entries</title><circle class="bubble" cx="1360.1" cy="231.9" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=benchmark" target="_blank" rel="noopener"><title>UAE · Benchmark · 31 entries · 30K downloads · most downloaded: DarijaMMLU (9K), EgyptianMMLU (7K), ArabicMMLU (4K)</title><circle class="bubble" cx="1343.2" cy="228.8" r="9" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=dataset" target="_blank" rel="noopener"><title>UAE · Dataset · 43 entries · 12K downloads · most downloaded: ClArTTS (5K), ArVoice (3K), Egyptian SFT Mixture (547)</title><circle class="bubble" cx="1331.8" cy="211.8" r="7.2" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=org" target="_blank" rel="noopener"><title>UAE · Organisation · 21 entries</title><circle class="bubble" cx="1334.4" cy="196.7" r="4" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=llm" target="_blank" rel="noopener"><title>UAE · LLM · 49 entries · 187K downloads · most downloaded: bert-base-arabic-camelbert-mix-sentiment (99K), Falcon Arabic (19K), bert-base-arabic-camelbert-msa-ner (12K)</title><circle class="bubble" cx="1355.7" cy="184.1" r="16.6" fill="#4F46E5"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=asr" target="_blank" rel="noopener"><title>UAE · ASR · 5 entries · 53K downloads · most downloaded: qwen3-asr-arabic-uae (53K), artst asr v2 (198), artst_asr_v3 (86)</title><circle class="bubble" cx="1379.3" cy="203.7" r="10.7" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=tts" target="_blank" rel="noopener"><title>UAE · TTS · 6 entries · 9K downloads · most downloaded: arabic-emirati-female-piper (7K), LLMVoX (599), qwen3.5 TTS Emirati (538)</title><circle class="bubble" cx="1373.4" cy="224.5" r="6.7" fill="#0E7490"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=tool" target="_blank" rel="noopener"><title>UAE · Tool · 12 entries</title><circle class="bubble" cx="1360.5" cy="231.7" r="4" fill="#475569"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=benchmark" target="_blank" rel="noopener"><title>UAE · Benchmark · 31 entries · 31K downloads · most downloaded: DarijaMMLU (10K), EgyptianMMLU (7K), ArabicMMLU (4K)</title><circle class="bubble" cx="1343.5" cy="228.9" r="9.1" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=dataset" target="_blank" rel="noopener"><title>UAE · Dataset · 43 entries · 12K downloads · most downloaded: ClArTTS (6K), ArVoice (3K), Egyptian SFT Mixture (528)</title><circle class="bubble" cx="1331.9" cy="211.9" r="7.2" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE&amp;type=org" target="_blank" rel="noopener"><title>UAE · Organisation · 21 entries</title><circle class="bubble" cx="1334.5" cy="196.8" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=AE" target="_blank" rel="noopener">
 <title>UAE, 167 entries</title>
-<text class="halo l-ar" x="1355.7" y="272.6" text-anchor="middle" lang="ar">الإمارات</text>
-<text class="halo l-en" x="1355.7" y="291.6" text-anchor="middle">UAE</text>
-<text class="halo l-n" x="1355.7" y="309.6" text-anchor="middle">167 entries</text>
+<text class="halo l-ar" x="1355.7" y="272.5" text-anchor="middle" lang="ar">الإمارات</text>
+<text class="halo l-en" x="1355.7" y="291.5" text-anchor="middle">UAE</text>
+<text class="halo l-n" x="1355.7" y="309.5" text-anchor="middle">167 entries</text>
 </a>
 </g>
 <g class="mark" data-code="EG">
@@ -420,34 +420,34 @@ a:hover .bubble { fill-opacity: 1; }
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=asr" target="_blank" rel="noopener"><title>Egypt · ASR · 22 entries · 79K downloads · most downloaded: QwenCleo-ASR (39K), Whisper Turbo Egyptian Code-Switch (28K), egyptian-arabic-wav2vec2-xlsr-53 (4K)</title><circle class="bubble" cx="923.9" cy="301.1" r="12.2" fill="#0891B2"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=tts" target="_blank" rel="noopener"><title>Egypt · TTS · 6 entries · 70K downloads · most downloaded: Nabra-82M-v0.1 (67K), Lahgtna OmniVoice v2 (1K), Nabra 7M Distill (578)</title><circle class="bubble" cx="932" cy="328.3" r="11.7" fill="#0E7490"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=ocr" target="_blank" rel="noopener"><title>Egypt · OCR · 5 entries · 422 downloads · most downloaded: arabic-legal-documents-ocr-1.0 (147), Katib-Qwen3.5-0.8B-0.1 (142), waqf ocr hand written v1 (133)</title><circle class="bubble" cx="920.9" cy="345.8" r="4.6" fill="#B45309"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=embedding" target="_blank" rel="noopener"><title>Egypt · Embedding · 7 entries · 8K downloads · most downloaded: Arabic-STS-Matryoshka-V2 (5K), Arabic-Retrieval-v1.0 (2K), arabic english sts matryoshka v2.0 (134)</title><circle class="bubble" cx="906.7" cy="351.6" r="6.6" fill="#7C3AED"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=tool" target="_blank" rel="noopener"><title>Egypt · Tool · 5 entries</title><circle class="bubble" cx="892" cy="349.8" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=benchmark" target="_blank" rel="noopener"><title>Egypt · Benchmark · 3 entries · 502 downloads · most downloaded: ArabicRAGB (407), MasriSwitch-Bench (95)</title><circle class="bubble" cx="881.5" cy="342.7" r="4.6" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=dataset" target="_blank" rel="noopener"><title>Egypt · Dataset · 73 entries · 80K downloads · most downloaded: Masri 100h (47K), Lahgtna v3 Small (5K), Dialectal Arabic Lahgtna v2 (4K)</title><circle class="bubble" cx="873.2" cy="323.1" r="12.2" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=embedding" target="_blank" rel="noopener"><title>Egypt · Embedding · 7 entries · 7K downloads · most downloaded: Arabic-STS-Matryoshka-V2 (5K), Arabic-Retrieval-v1.0 (2K), arabic english sts matryoshka v2.0 (140)</title><circle class="bubble" cx="906.9" cy="351.6" r="6.4" fill="#7C3AED"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=tool" target="_blank" rel="noopener"><title>Egypt · Tool · 5 entries</title><circle class="bubble" cx="892.4" cy="349.9" r="4" fill="#475569"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=benchmark" target="_blank" rel="noopener"><title>Egypt · Benchmark · 3 entries · 517 downloads · most downloaded: ArabicRAGB (420), MasriSwitch-Bench (97)</title><circle class="bubble" cx="881.8" cy="343" r="4.6" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=dataset" target="_blank" rel="noopener"><title>Egypt · Dataset · 73 entries · 83K downloads · most downloaded: Masri 100h (49K), Lahgtna v3 Small (5K), Dialectal Arabic Lahgtna v2 (4K)</title><circle class="bubble" cx="873.2" cy="323.3" r="12.4" fill="#047857"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=org" target="_blank" rel="noopener"><title>Egypt · Organisation · 18 entries</title><circle class="bubble" cx="879.8" cy="303.5" r="4" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG&amp;type=agent-skill" target="_blank" rel="noopener"><title>Egypt · Agent skill · 1 entry</title><circle class="bubble" cx="889.1" cy="295.8" r="4" fill="#9D174D"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=EG" target="_blank" rel="noopener">
 <title>Egypt, 173 entries</title>
-<text class="halo l-ar" x="902.9" y="387.8" text-anchor="middle" lang="ar">مصر</text>
-<text class="halo l-en" x="902.9" y="406.8" text-anchor="middle">Egypt</text>
-<text class="halo l-n" x="902.9" y="424.8" text-anchor="middle">173 entries</text>
+<text class="halo l-ar" x="902.9" y="388" text-anchor="middle" lang="ar">مصر</text>
+<text class="halo l-en" x="902.9" y="407" text-anchor="middle">Egypt</text>
+<text class="halo l-n" x="902.9" y="425" text-anchor="middle">173 entries</text>
 </a>
 </g>
 <g class="mark" data-code="SA">
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=llm" target="_blank" rel="noopener"><title>Saudi Arabia · LLM · 46 entries · 139K downloads · most downloaded: AraPoemBERT (112K), ALLaM (8K), ALLaM-7B-Instruct-preview (8K)</title><circle class="bubble" cx="1149.9" cy="316.1" r="14.8" fill="#4F46E5"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=asr" target="_blank" rel="noopener"><title>Saudi Arabia · ASR · 11 entries · 3K downloads · most downloaded: Cohere-Speech-Tashkeel-2B (732), EgypTalk-ASR-v2 (701), voho saudi stt small (400)</title><circle class="bubble" cx="1172.9" cy="326.1" r="5.6" fill="#0891B2"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=tts" target="_blank" rel="noopener"><title>Saudi Arabia · TTS · 8 entries · 6K downloads · most downloaded: NAMAA-Saudi-TTS-V2 (3K), NAMAA-Egyptian-TTS (2K), NAMAA-Saudi-TTS (551)</title><circle class="bubble" cx="1180.4" cy="340.3" r="6.2" fill="#0E7490"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=ocr" target="_blank" rel="noopener"><title>Saudi Arabia · OCR · 9 entries · 219K downloads · most downloaded: Qari-OCR-v0.3-VL-2B-Instruct (216K), Qari-OCR-0.4.0-VL-4B-Instruct (1K), Qari OCR 0.2.2.1 VL 2B Instruct (1K)</title><circle class="bubble" cx="1173.5" cy="367.9" r="17.6" fill="#B45309"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=embedding" target="_blank" rel="noopener"><title>Saudi Arabia · Embedding · 28 entries · 10K downloads · most downloaded: GATE-AraBert-v1 (3K), Arabic-Triplet-Matryoshka-V2 (2K), ARA-Reranker-V1 (746)</title><circle class="bubble" cx="1146.5" cy="378.4" r="6.9" fill="#7C3AED"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=tool" target="_blank" rel="noopener"><title>Saudi Arabia · Tool · 19 entries</title><circle class="bubble" cx="1132.3" cy="373.2" r="4" fill="#475569"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=benchmark" target="_blank" rel="noopener"><title>Saudi Arabia · Benchmark · 25 entries · 4K downloads · most downloaded: KITAB PDF-to-Markdown (reviewed) (716), AOSED (283), SadeedDiac-25 (282)</title><circle class="bubble" cx="1122.9" cy="363" r="5.7" fill="#B91C1C"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=dataset" target="_blank" rel="noopener"><title>Saudi Arabia · Dataset · 163 entries · 48K downloads · most downloaded: SARD (25K), SARD Extended (2K), CIDAR (2K)</title><circle class="bubble" cx="1119" cy="342.7" r="10.4" fill="#047857"/></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=org" target="_blank" rel="noopener"><title>Saudi Arabia · Organisation · 35 entries · 488 downloads · most downloaded: King Saud University (488)</title><circle class="bubble" cx="1127.7" cy="325.4" r="4.6" fill="#334155"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=llm" target="_blank" rel="noopener"><title>Saudi Arabia · LLM · 46 entries · 139K downloads · most downloaded: AraPoemBERT (112K), ALLaM (8K), ALLaM-7B-Instruct-preview (8K)</title><circle class="bubble" cx="1149.9" cy="316" r="14.8" fill="#4F46E5"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=asr" target="_blank" rel="noopener"><title>Saudi Arabia · ASR · 11 entries · 3K downloads · most downloaded: Cohere-Speech-Tashkeel-2B (750), EgypTalk-ASR-v2 (652), voho saudi stt small (409)</title><circle class="bubble" cx="1172.9" cy="326" r="5.6" fill="#0891B2"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=tts" target="_blank" rel="noopener"><title>Saudi Arabia · TTS · 8 entries · 6K downloads · most downloaded: NAMAA-Saudi-TTS-V2 (3K), NAMAA-Egyptian-TTS (2K), NAMAA-Saudi-TTS (551)</title><circle class="bubble" cx="1180.5" cy="340.1" r="6.2" fill="#0E7490"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=ocr" target="_blank" rel="noopener"><title>Saudi Arabia · OCR · 9 entries · 219K downloads · most downloaded: Qari-OCR-v0.3-VL-2B-Instruct (216K), Qari-OCR-0.4.0-VL-4B-Instruct (1K), Qari OCR 0.2.2.1 VL 2B Instruct (1K)</title><circle class="bubble" cx="1173.8" cy="367.7" r="17.6" fill="#B45309"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=embedding" target="_blank" rel="noopener"><title>Saudi Arabia · Embedding · 28 entries · 10K downloads · most downloaded: GATE-AraBert-v1 (3K), Arabic-Triplet-Matryoshka-V2 (3K), bojji (639)</title><circle class="bubble" cx="1146.7" cy="378.5" r="6.9" fill="#7C3AED"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=tool" target="_blank" rel="noopener"><title>Saudi Arabia · Tool · 19 entries</title><circle class="bubble" cx="1132.5" cy="373.4" r="4" fill="#475569"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=benchmark" target="_blank" rel="noopener"><title>Saudi Arabia · Benchmark · 25 entries · 4K downloads · most downloaded: KITAB PDF-to-Markdown (reviewed) (738), LC-Eval (384), SadeedDiac-25 (291)</title><circle class="bubble" cx="1122.9" cy="363.2" r="5.8" fill="#B91C1C"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=dataset" target="_blank" rel="noopener"><title>Saudi Arabia · Dataset · 163 entries · 51K downloads · most downloaded: SARD (25K), SARD Extended (2K), SmolKalam (2K)</title><circle class="bubble" cx="1118.9" cy="342.8" r="10.5" fill="#047857"/></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA&amp;type=org" target="_blank" rel="noopener"><title>Saudi Arabia · Organisation · 35 entries · 488 downloads · most downloaded: King Saud University (488)</title><circle class="bubble" cx="1127.7" cy="325.2" r="4.6" fill="#334155"/></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=SA" target="_blank" rel="noopener">
 <title>Saudi Arabia, 344 entries</title>
-<text class="halo l-ar" x="1149.9" y="419.9" text-anchor="middle" lang="ar">السعودية</text>
-<text class="halo l-en" x="1149.9" y="438.9" text-anchor="middle">Saudi Arabia</text>
-<text class="halo l-n" x="1149.9" y="456.9" text-anchor="middle">344 entries</text>
+<text class="halo l-ar" x="1149.9" y="420" text-anchor="middle" lang="ar">السعودية</text>
+<text class="halo l-en" x="1149.9" y="439" text-anchor="middle">Saudi Arabia</text>
+<text class="halo l-n" x="1149.9" y="457" text-anchor="middle">344 entries</text>
 </a>
 </g>
 <g class="legend" transform="translate(14,565)">
@@ -477,16 +477,16 @@ a:hover .bubble { fill-opacity: 1; }
 </g>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL" target="_blank" rel="noopener"><title>Built outside the region, or by global teams. Not placed on the map; bubbles use their own scale.</title><text class="dock-ar" x="24" y="893" lang="ar">دولي</text><text class="dock-en" x="24" y="921">International · 1529</text></a>
 <text class="dock-note" x="24" y="941">Own bubble scale, dashed</text>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=llm" target="_blank" rel="noopener"><title>International · LLM · 210 entries · 964K downloads · most downloaded: Llama 3.3 (355K), Phi-4 (274K), SentimentArEng (96K)</title><circle class="over" cx="248" cy="893" r="13.9"/><circle class="bubble" cx="248" cy="893" r="10.9" fill="#4F46E5"/><text class="di-t" x="286" y="881">LLM</text><text class="di-n" x="286" y="899">210 entries</text><text class="di-n" x="286" y="917">964K downloads</text></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=asr" target="_blank" rel="noopener"><title>International · ASR · 119 entries · 9.7M downloads · most downloaded: whisper-large-v3-turbo (4.8M), openai/whisper-large-v3 (2.9M), wav2vec2-large-xlsr-53-arabic (824K)</title><circle class="over" cx="451.6" cy="893" r="29"/><circle class="bubble" cx="451.6" cy="893" r="26" fill="#0891B2"/><text class="di-t" x="489.6" y="881">ASR</text><text class="di-n" x="489.6" y="899">119 entries</text><text class="di-n" x="489.6" y="917">9.7M downloads</text></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=tts" target="_blank" rel="noopener"><title>International · TTS · 58 entries · 8.7M downloads · most downloaded: XTTS-v2 (4.4M), Multilingual Chatterbox (4.3M), facebook/mms-tts-ara (9K)</title><circle class="over" cx="650.7" cy="893" r="27.8"/><circle class="bubble" cx="650.7" cy="893" r="24.8" fill="#0E7490"/><text class="di-t" x="688.7" y="881">TTS</text><text class="di-n" x="688.7" y="899">58 entries</text><text class="di-n" x="688.7" y="917">8.7M downloads</text></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=llm" target="_blank" rel="noopener"><title>International · LLM · 210 entries · 862K downloads · most downloaded: Phi-4 (274K), Llama 3.3 (254K), SentimentArEng (96K)</title><circle class="over" cx="248" cy="893" r="13.6"/><circle class="bubble" cx="248" cy="893" r="10.6" fill="#4F46E5"/><text class="di-t" x="286" y="881">LLM</text><text class="di-n" x="286" y="899">210 entries</text><text class="di-n" x="286" y="917">862K downloads</text></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=asr" target="_blank" rel="noopener"><title>International · ASR · 119 entries · 9.6M downloads · most downloaded: whisper-large-v3-turbo (4.8M), openai/whisper-large-v3 (2.9M), wav2vec2-large-xlsr-53-arabic (825K)</title><circle class="over" cx="451.6" cy="893" r="29"/><circle class="bubble" cx="451.6" cy="893" r="26" fill="#0891B2"/><text class="di-t" x="489.6" y="881">ASR</text><text class="di-n" x="489.6" y="899">119 entries</text><text class="di-n" x="489.6" y="917">9.6M downloads</text></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=tts" target="_blank" rel="noopener"><title>International · TTS · 58 entries · 8.7M downloads · most downloaded: XTTS-v2 (4.4M), Multilingual Chatterbox (4.3M), facebook/mms-tts-ara (9K)</title><circle class="over" cx="650.7" cy="893" r="27.9"/><circle class="bubble" cx="650.7" cy="893" r="24.9" fill="#0E7490"/><text class="di-t" x="688.7" y="881">TTS</text><text class="di-n" x="688.7" y="899">58 entries</text><text class="di-n" x="688.7" y="917">8.7M downloads</text></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=ocr" target="_blank" rel="noopener"><title>International · OCR · 32 entries · 20K downloads · most downloaded: Arabic-handwritten-OCR-4bit-Qwen2.5-VL-3B-v2 (14K), arabic_PP-OCRv5_mobile_rec (3K), Arabic-English-handwritten-OCR-v3 (989)</title><circle class="over" cx="849.8" cy="893" r="8"/><circle class="bubble" cx="849.8" cy="893" r="5" fill="#B45309"/><text class="di-t" x="887.8" y="881">OCR</text><text class="di-n" x="887.8" y="899">32 entries</text><text class="di-n" x="887.8" y="917">20K downloads</text></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=embedding" target="_blank" rel="noopener"><title>International · Embedding · 30 entries · 53K downloads · most downloaded: arabic english bge m3 (24K), Arabic SBERT 100K (18K), asafaya/bert-base-arabic (8K)</title><circle class="over" cx="1044.1" cy="893" r="8.6"/><circle class="bubble" cx="1044.1" cy="893" r="5.6" fill="#7C3AED"/><text class="di-t" x="1082.1" y="881">Embedding</text><text class="di-n" x="1082.1" y="899">30 entries</text><text class="di-n" x="1082.1" y="917">53K downloads</text></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=embedding" target="_blank" rel="noopener"><title>International · Embedding · 30 entries · 30K downloads · most downloaded: Arabic SBERT 100K (17K), asafaya/bert-base-arabic (8K), arabic english bge m3 (2K)</title><circle class="over" cx="1044.1" cy="893" r="8.2"/><circle class="bubble" cx="1044.1" cy="893" r="5.2" fill="#7C3AED"/><text class="di-t" x="1082.1" y="881">Embedding</text><text class="di-n" x="1082.1" y="899">30 entries</text><text class="di-n" x="1082.1" y="917">30K downloads</text></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=tool" target="_blank" rel="noopener"><title>International · Tool · 238 entries · 1K downloads · most downloaded: flair-arabic-dialects-codeswitch-egy-lev (1K), voxlect-arabic-dialect-whisper-large-v3 (88), OSMAN readability metric (25)</title><circle class="over" cx="1238.4" cy="893" r="7.2"/><circle class="bubble" cx="1238.4" cy="893" r="4.2" fill="#475569"/><text class="di-t" x="1276.4" y="881">Tool</text><text class="di-n" x="1276.4" y="899">238 entries</text><text class="di-n" x="1276.4" y="917">1K downloads</text></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=benchmark" target="_blank" rel="noopener"><title>International · Benchmark · 75 entries · 389K downloads · most downloaded: Global-MMLU (324K), xquad (9K), TunisianMMLU (7K)</title><circle class="over" cx="248" cy="965" r="11.4"/><circle class="bubble" cx="248" cy="965" r="8.4" fill="#B91C1C"/><text class="di-t" x="286" y="953">Benchmark</text><text class="di-n" x="286" y="971">75 entries</text><text class="di-n" x="286" y="989">389K downloads</text></a>
-<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=dataset" target="_blank" rel="noopener"><title>International · Dataset · 710 entries · 6.6M downloads · most downloaded: Waqfeya Library (3.2M), prophet mosque library (1.4M), Quranic Translation Audio Data (322K)</title><circle class="over" cx="451.6" cy="965" r="25.2"/><circle class="bubble" cx="451.6" cy="965" r="22.2" fill="#047857"/><text class="di-t" x="489.6" y="953">Dataset</text><text class="di-n" x="489.6" y="971">710 entries</text><text class="di-n" x="489.6" y="989">6.6M downloads</text></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=benchmark" target="_blank" rel="noopener"><title>International · Benchmark · 75 entries · 398K downloads · most downloaded: Global-MMLU (328K), xquad (10K), TunisianMMLU (8K)</title><circle class="over" cx="248" cy="965" r="11.5"/><circle class="bubble" cx="248" cy="965" r="8.5" fill="#B91C1C"/><text class="di-t" x="286" y="953">Benchmark</text><text class="di-n" x="286" y="971">75 entries</text><text class="di-n" x="286" y="989">398K downloads</text></a>
+<a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=dataset" target="_blank" rel="noopener"><title>International · Dataset · 710 entries · 7.3M downloads · most downloaded: Waqfeya Library (3.8M), prophet mosque library (1.4M), Quranic Translation Audio Data (348K)</title><circle class="over" cx="451.6" cy="965" r="26.2"/><circle class="bubble" cx="451.6" cy="965" r="23.2" fill="#047857"/><text class="di-t" x="489.6" y="953">Dataset</text><text class="di-n" x="489.6" y="971">710 entries</text><text class="di-n" x="489.6" y="989">7.3M downloads</text></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=org" target="_blank" rel="noopener"><title>International · Organisation · 23 entries</title><circle class="over" cx="650.7" cy="965" r="7"/><circle class="bubble" cx="650.7" cy="965" r="4" fill="#334155"/><text class="di-t" x="688.7" y="962">Organisation</text><text class="di-n" x="688.7" y="980">23 entries</text></a>
 <a href="https://h9-tec.github.io/arabic-ai-atlas/#country=INTL&amp;type=agent-skill" target="_blank" rel="noopener"><title>International · Agent skill · 34 entries</title><circle class="over" cx="846.7" cy="965" r="7"/><circle class="bubble" cx="846.7" cy="965" r="4" fill="#9D174D"/><text class="di-t" x="884.7" y="962">Agent skill</text><text class="di-n" x="884.7" y="980">34 entries</text></a>
 <line class="rule" x1="24" y1="1021" x2="1576" y2="1021"/>
-<text class="footer" x="1576" y="1041" text-anchor="end">Generated 2026-12-31 from 3302 entries · github.com/h9-tec/arabic-ai-atlas</text>
+<text class="footer" x="1576" y="1041" text-anchor="end">Generated 2027-01-01 from 3302 entries · github.com/h9-tec/arabic-ai-atlas</text>
 </svg>
